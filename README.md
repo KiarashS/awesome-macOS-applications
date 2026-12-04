@@ -5,7 +5,7 @@
 
 **[Browse it as a macOS desktop →](https://kiarashs.github.io/awesome-macOS-applications/)**
 
-`422 apps` · `26 categories` · `69 tags` · `4,257,944 stars`
+`423 apps` · `26 categories` · `69 tags` · `4,257,944 stars`
 
 Last updated 2026-12-03. Nothing here is edited by hand: star a repo
 into the list and it shows up on the next run.
@@ -36,7 +36,7 @@ into the list and it shows up on the next run.
 - 🗂️ [Files & Sync](#cat-files) (18)
 - 🧩 [Web & Templates](#cat-web) (2)
 - 🛠️ [Developer Tools](#cat-devtools) (4)
-- 🎈 [Fun & Desktop Toys](#cat-fun) (9)
+- 🎈 [Fun & Desktop Toys](#cat-fun) (10)
 - ⚙️ [System & Maintenance](#cat-system) (50)
 
 <a id="cat-notch"></a>
@@ -957,6 +957,8 @@ _Purely delightful, mostly useless, entirely worth installing._
   <sub>★ 27 · harryfrzz · Swift · `Fun` `Swift`</sub>
 - **[macOS-Wallpapers](https://github.com/acer51-doctom/macOS-Wallpapers)** — MacOS Wallpapers from High Sierra and later.  
   <sub>★ 22 · acer51-doctom · `Fun & Desktop Toys`</sub>
+- **[Frostline](https://github.com/Yvsleyen00941/Frostline)** — Snow piles up on your windows. A little red plow comes to clear it. For Mac and Windows.  
+  <sub>★ 0 · Yvsleyen00941 · JavaScript · `Fun` `Menu Bar` `Cross-platform` `JavaScript`</sub>
 
 <a id="cat-system"></a>
 
