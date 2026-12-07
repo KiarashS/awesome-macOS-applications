@@ -337,6 +337,8 @@ _Flashcards, spaced repetition, dictionaries and translation._
 
 _Local and hosted models, assistants and speech tooling._
 
+- **[VoxtMini](https://github.com/hehehai/VoxtMini)** — Open-source native macOS voice-to-text dictation app with local Whisper/MLX transcription and context-aware rewriting.  
+  <sub>★ 931 · hehehai · Swift · `AI` `Speech` `Swift`</sub>
 - **[opencode](https://github.com/anomalyco/opencode)** — The open source coding agent.  
   <sub>★ 231,405 · anomalyco · TypeScript · `AI` `TypeScript`</sub>
 - **[cc-switch](https://github.com/farion1231/cc-switch)** — A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io  
