@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:01:43Z",
+  "generated_at": "2026-12-10T05:16:18Z",
   "source": {
     "user": "KiarashS",
     "list": "app",
@@ -9,7 +9,7 @@
     "apps": 447,
     "categories": 26,
     "tags": 69,
-    "stars": 4308171
+    "stars": 4313997
   },
   "categories": [
     {
@@ -26,7 +26,7 @@
       "icon": "clipboard",
       "color": "#ff9f0a",
       "blurb": "Clipboard managers and paste history.",
-      "count": 16
+      "count": 17
     },
     {
       "id": "packages",
@@ -90,7 +90,7 @@
       "icon": "magnifier",
       "color": "#0a84ff",
       "blurb": "App launchers, command palettes and Launchpad replacements.",
-      "count": 14
+      "count": 13
     },
     {
       "id": "focus",
@@ -228,7 +228,7 @@
     },
     {
       "name": "SwiftUI",
-      "count": 99
+      "count": 100
     },
     {
       "name": "Menu Bar",
@@ -311,12 +311,12 @@
       "count": 19
     },
     {
-      "name": "Proxy",
+      "name": "Clipboard",
       "count": 18
     },
     {
-      "name": "Clipboard",
-      "count": 17
+      "name": "Proxy",
+      "count": 18
     },
     {
       "name": "Cleanup",
@@ -516,11 +516,11 @@
       ],
       "topics": [],
       "language": "TypeScript",
-      "stars": 231867,
-      "forks": 31731,
+      "stars": 232110,
+      "forks": 31793,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-09T00:52:17Z"
+      "pushed_at": "2026-12-10T05:12:23Z"
     },
     {
       "full_name": "clash-verge-rev/clash-verge-rev",
@@ -549,11 +549,11 @@
         "windows"
       ],
       "language": "TypeScript",
-      "stars": 163236,
-      "forks": 11730,
+      "stars": 163477,
+      "forks": 11738,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T23:51:52Z"
+      "pushed_at": "2026-12-10T04:17:24Z"
     },
     {
       "full_name": "farion1231/cc-switch",
@@ -582,11 +582,11 @@
         "hermes"
       ],
       "language": "Rust",
-      "stars": 159935,
-      "forks": 10424,
+      "stars": 160223,
+      "forks": 10431,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T15:38:03Z"
+      "pushed_at": "2026-12-10T04:12:00Z"
     },
     {
       "full_name": "2dust/v2rayN",
@@ -614,11 +614,11 @@
         "vmess"
       ],
       "language": "C#",
-      "stars": 122404,
-      "forks": 16485,
+      "stars": 122501,
+      "forks": 16491,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T18:45:22Z"
+      "pushed_at": "2026-12-10T02:38:11Z"
     },
     {
       "full_name": "localsend/localsend",
@@ -642,11 +642,11 @@
         "flutter-apps"
       ],
       "language": "Dart",
-      "stars": 102911,
-      "forks": 5995,
+      "stars": 103093,
+      "forks": 6010,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-05T23:43:23Z"
+      "pushed_at": "2026-12-10T02:19:42Z"
     },
     {
       "full_name": "zed-industries/zed",
@@ -670,11 +670,11 @@
         "zed"
       ],
       "language": "Rust",
-      "stars": 96574,
-      "forks": 12067,
+      "stars": 96625,
+      "forks": 12077,
       "license": "",
       "archived": false,
-      "pushed_at": "2026-12-08T21:23:23Z"
+      "pushed_at": "2026-12-10T02:59:02Z"
     },
     {
       "full_name": "cheaper-inference/OmniRoute",
@@ -704,11 +704,11 @@
         "codex"
       ],
       "language": "TypeScript",
-      "stars": 93018,
-      "forks": 14707,
+      "stars": 93257,
+      "forks": 14751,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T23:53:47Z"
+      "pushed_at": "2026-12-10T03:58:08Z"
     },
     {
       "full_name": "storytold/photocraft",
@@ -734,11 +734,11 @@
         "rust"
       ],
       "language": "Rust",
-      "stars": 83723,
-      "forks": 14626,
+      "stars": 83908,
+      "forks": 14633,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-09T00:50:48Z"
+      "pushed_at": "2026-12-10T05:12:19Z"
     },
     {
       "full_name": "obsproject/obs-studio",
@@ -766,11 +766,11 @@
         "screen-capture"
       ],
       "language": "C",
-      "stars": 80739,
-      "forks": 11531,
+      "stars": 80717,
+      "forks": 11548,
       "license": "GPL-2.0",
       "archived": false,
-      "pushed_at": "2026-12-04T01:14:03Z"
+      "pushed_at": "2026-12-10T03:08:01Z"
     },
     {
       "full_name": "AppFlowy-IO/AppFlowy",
@@ -799,8 +799,8 @@
         "notion-alternative"
       ],
       "language": "Dart",
-      "stars": 80155,
-      "forks": 6457,
+      "stars": 80198,
+      "forks": 6461,
       "license": "AGPL-3.0",
       "archived": false,
       "pushed_at": "2026-12-07T04:06:47Z"
@@ -831,11 +831,11 @@
         "deepseek-harness"
       ],
       "language": "Shell",
-      "stars": 77603,
-      "forks": 2830,
+      "stars": 77723,
+      "forks": 2828,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-09T00:02:01Z"
+      "pushed_at": "2026-12-09T16:57:07Z"
     },
     {
       "full_name": "Eugeny/tabby",
@@ -859,11 +859,11 @@
         "terminal-emulators"
       ],
       "language": "TypeScript",
-      "stars": 75765,
-      "forks": 4377,
+      "stars": 75791,
+      "forks": 4378,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T04:02:30Z"
+      "pushed_at": "2026-12-10T04:02:36Z"
     },
     {
       "full_name": "warpdotdev/warp",
@@ -891,11 +891,11 @@
         "zsh"
       ],
       "language": "Rust",
-      "stars": 66248,
-      "forks": 5827,
+      "stars": 66269,
+      "forks": 5829,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-09T00:13:51Z"
+      "pushed_at": "2026-12-10T04:36:36Z"
     },
     {
       "full_name": "ghostty-org/ghostty",
@@ -914,11 +914,11 @@
       ],
       "topics": [],
       "language": "Zig",
-      "stars": 65068,
-      "forks": 4037,
+      "stars": 65115,
+      "forks": 4041,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T20:09:53Z"
+      "pushed_at": "2026-12-10T04:49:45Z"
     },
     {
       "full_name": "jgraph/drawio-desktop",
@@ -942,8 +942,8 @@
         "javascript-applications"
       ],
       "language": "JavaScript",
-      "stars": 64340,
-      "forks": 5820,
+      "stars": 64360,
+      "forks": 5819,
       "license": "GPL-3.0",
       "archived": false,
       "pushed_at": "2026-12-03T08:36:01Z"
@@ -974,11 +974,11 @@
         "shell-prompt"
       ],
       "language": "Rust",
-      "stars": 61265,
-      "forks": 2868,
+      "stars": 61277,
+      "forks": 2864,
       "license": "ISC",
       "archived": false,
-      "pushed_at": "2026-12-08T18:32:51Z"
+      "pushed_at": "2026-12-10T00:18:14Z"
     },
     {
       "full_name": "lyswhut/lx-music-desktop",
@@ -1003,8 +1003,8 @@
         "vue"
       ],
       "language": "TypeScript",
-      "stars": 56137,
-      "forks": 7202,
+      "stars": 56189,
+      "forks": 7207,
       "license": "Apache-2.0",
       "archived": false,
       "pushed_at": "2026-12-01T14:18:39Z"
@@ -1027,11 +1027,11 @@
         "zsh"
       ],
       "language": "Shell",
-      "stars": 55438,
-      "forks": 2444,
+      "stars": 55445,
+      "forks": 2446,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-06T06:35:19Z"
+      "pushed_at": "2026-12-09T07:13:22Z"
     },
     {
       "full_name": "CherryHQ/cherry-studio",
@@ -1058,11 +1058,11 @@
         "computer-use"
       ],
       "language": "TypeScript",
-      "stars": 54248,
-      "forks": 5349,
+      "stars": 54295,
+      "forks": 5354,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-09T00:23:47Z"
+      "pushed_at": "2026-12-10T05:09:26Z"
     },
     {
       "full_name": "upscayl/upscayl",
@@ -1091,11 +1091,32 @@
         "topaz"
       ],
       "language": "TypeScript",
-      "stars": 54042,
-      "forks": 2889,
+      "stars": 54105,
+      "forks": 2892,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T07:32:51Z"
+      "pushed_at": "2026-12-10T03:20:47Z"
+    },
+    {
+      "full_name": "storytold/craft-anything",
+      "name": "craft-anything",
+      "owner": "storytold",
+      "avatar": "https://avatars.githubusercontent.com/u/76897702?v=4",
+      "icon": "",
+      "url": "https://github.com/storytold/craft-anything",
+      "homepage": "",
+      "description": "Craft Anything: understand how any software works, and craft your own.",
+      "category": "system",
+      "tags": [
+        "Rust"
+      ],
+      "topics": [],
+      "language": "Rust",
+      "stars": 51145,
+      "forks": 10092,
+      "license": "Apache-2.0",
+      "archived": false,
+      "pushed_at": "2026-12-10T04:56:54Z"
     },
     {
       "full_name": "tmux/tmux",
@@ -1113,32 +1134,11 @@
       ],
       "topics": [],
       "language": "C",
-      "stars": 50934,
-      "forks": 3081,
+      "stars": 50953,
+      "forks": 3084,
       "license": "ISC",
       "archived": false,
-      "pushed_at": "2026-12-08T18:20:57Z"
-    },
-    {
-      "full_name": "storytold/craft-anything",
-      "name": "craft-anything",
-      "owner": "storytold",
-      "avatar": "https://avatars.githubusercontent.com/u/76897702?v=4",
-      "icon": "",
-      "url": "https://github.com/storytold/craft-anything",
-      "homepage": "",
-      "description": "Craft Anything: understand how any software works, and craft your own.",
-      "category": "system",
-      "tags": [
-        "Rust"
-      ],
-      "topics": [],
-      "language": "Rust",
-      "stars": 50574,
-      "forks": 9990,
-      "license": "Apache-2.0",
-      "archived": false,
-      "pushed_at": "2026-12-08T17:44:44Z"
+      "pushed_at": "2026-12-09T17:58:42Z"
     },
     {
       "full_name": "iina/iina",
@@ -1163,11 +1163,11 @@
         "video-player"
       ],
       "language": "Swift",
-      "stars": 47481,
+      "stars": 47502,
       "forks": 3029,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T18:34:13Z"
+      "pushed_at": "2026-12-09T21:45:05Z"
     },
     {
       "full_name": "yetone/magpie",
@@ -1197,11 +1197,11 @@
         "github-copilot"
       ],
       "language": "Go",
-      "stars": 46932,
-      "forks": 4362,
+      "stars": 47331,
+      "forks": 4415,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-09T00:48:12Z"
+      "pushed_at": "2026-12-10T05:09:40Z"
     },
     {
       "full_name": "mifi/lossless-cut",
@@ -1231,11 +1231,11 @@
         "video"
       ],
       "language": "TypeScript",
-      "stars": 46862,
-      "forks": 2419,
+      "stars": 46898,
+      "forks": 2426,
       "license": "GPL-2.0",
       "archived": false,
-      "pushed_at": "2026-12-07T11:46:29Z"
+      "pushed_at": "2026-12-09T15:07:02Z"
     },
     {
       "full_name": "vercel/hyper",
@@ -1264,8 +1264,8 @@
         "terminal"
       ],
       "language": "TypeScript",
-      "stars": 44732,
-      "forks": 3565,
+      "stars": 44731,
+      "forks": 3564,
       "license": "MIT",
       "archived": true,
       "pushed_at": "2026-11-04T19:31:46Z"
@@ -1296,11 +1296,11 @@
         "macos"
       ],
       "language": "Swift",
-      "stars": 43916,
-      "forks": 1687,
+      "stars": 43943,
+      "forks": 1691,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T15:46:38Z"
+      "pushed_at": "2026-12-09T16:29:19Z"
     },
     {
       "full_name": "GyulyVGC/sniffnet",
@@ -1329,8 +1329,8 @@
         "linux"
       ],
       "language": "Rust",
-      "stars": 43753,
-      "forks": 2050,
+      "stars": 43783,
+      "forks": 2051,
       "license": "Apache-2.0",
       "archived": false,
       "pushed_at": "2026-12-05T03:13:22Z"
@@ -1360,8 +1360,8 @@
         "self-learning"
       ],
       "language": "TypeScript",
-      "stars": 42629,
-      "forks": 4916,
+      "stars": 42687,
+      "forks": 4929,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-12-08T18:58:12Z"
@@ -1389,11 +1389,11 @@
         "tauri-v2"
       ],
       "language": "Rust",
-      "stars": 41835,
-      "forks": 3974,
+      "stars": 41999,
+      "forks": 3986,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T02:37:23Z"
+      "pushed_at": "2026-12-09T21:32:26Z"
     },
     {
       "full_name": "RSSNext/Folo",
@@ -1419,44 +1419,11 @@
         "rsshub"
       ],
       "language": "TypeScript",
-      "stars": 39461,
-      "forks": 2172,
+      "stars": 39472,
+      "forks": 2173,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-07T15:23:43Z"
-    },
-    {
-      "full_name": "webadderallorg/Recordly",
-      "name": "Recordly",
-      "owner": "webadderallorg",
-      "avatar": "https://avatars.githubusercontent.com/u/278603407?v=4",
-      "icon": "icons/webadderallorg__Recordly.png",
-      "url": "https://github.com/webadderallorg/Recordly",
-      "homepage": "https://recordly.dev",
-      "description": "Create polished demo videos without editing skills. Mac/Windows/Linux",
-      "category": "capture",
-      "tags": [
-        "Capture",
-        "Electron",
-        "Cross-platform",
-        "TypeScript"
-      ],
-      "topics": [
-        "electron",
-        "free",
-        "linux",
-        "macos",
-        "open-source",
-        "screen-recorder",
-        "screen-studio",
-        "windows"
-      ],
-      "language": "TypeScript",
-      "stars": 38190,
-      "forks": 3177,
-      "license": "AGPL-3.0",
-      "archived": false,
-      "pushed_at": "2026-12-08T10:25:42Z"
+      "pushed_at": "2026-12-09T14:07:21Z"
     },
     {
       "full_name": "vorssaint/vorssaint-utils",
@@ -1487,11 +1454,44 @@
         "menu-bar"
       ],
       "language": "Swift",
-      "stars": 38152,
-      "forks": 2077,
+      "stars": 38320,
+      "forks": 2090,
       "license": "GPL-3.0",
       "archived": false,
       "pushed_at": "2026-12-06T03:06:57Z"
+    },
+    {
+      "full_name": "webadderallorg/Recordly",
+      "name": "Recordly",
+      "owner": "webadderallorg",
+      "avatar": "https://avatars.githubusercontent.com/u/278603407?v=4",
+      "icon": "icons/webadderallorg__Recordly.png",
+      "url": "https://github.com/webadderallorg/Recordly",
+      "homepage": "https://recordly.dev",
+      "description": "Create polished demo videos without editing skills. Mac/Windows/Linux",
+      "category": "capture",
+      "tags": [
+        "Capture",
+        "Electron",
+        "Cross-platform",
+        "TypeScript"
+      ],
+      "topics": [
+        "electron",
+        "free",
+        "linux",
+        "macos",
+        "open-source",
+        "screen-recorder",
+        "screen-studio",
+        "windows"
+      ],
+      "language": "TypeScript",
+      "stars": 38273,
+      "forks": 3189,
+      "license": "AGPL-3.0",
+      "archived": false,
+      "pushed_at": "2026-12-10T04:32:41Z"
     },
     {
       "full_name": "utmapp/UTM",
@@ -1519,7 +1519,7 @@
         "virtual-machines"
       ],
       "language": "Swift",
-      "stars": 37248,
+      "stars": 37266,
       "forks": 1942,
       "license": "Apache-2.0",
       "archived": false,
@@ -1553,8 +1553,8 @@
         "keyboard"
       ],
       "language": "Swift",
-      "stars": 34958,
-      "forks": 1059,
+      "stars": 34970,
+      "forks": 1058,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-10-14T15:14:19Z"
@@ -1584,7 +1584,7 @@
         "hidpi"
       ],
       "language": "",
-      "stars": 34882,
+      "stars": 34905,
       "forks": 660,
       "license": "",
       "archived": false,
@@ -1612,7 +1612,7 @@
         "redis-gui"
       ],
       "language": "JavaScript",
-      "stars": 34866,
+      "stars": 34869,
       "forks": 2721,
       "license": "MIT",
       "archived": false,
@@ -1639,7 +1639,7 @@
         "usb-drives"
       ],
       "language": "TypeScript",
-      "stars": 34831,
+      "stars": 34844,
       "forks": 2452,
       "license": "Apache-2.0",
       "archived": false,
@@ -1673,8 +1673,8 @@
         "mac"
       ],
       "language": "Dart",
-      "stars": 33959,
-      "forks": 4686,
+      "stars": 33988,
+      "forks": 4687,
       "license": "GPL-3.0",
       "archived": false,
       "pushed_at": "2026-12-06T08:53:52Z"
@@ -1694,11 +1694,11 @@
       ],
       "topics": [],
       "language": "Rust",
-      "stars": 33367,
-      "forks": 3486,
+      "stars": 33390,
+      "forks": 3485,
       "license": "",
       "archived": false,
-      "pushed_at": "2026-12-08T17:24:58Z"
+      "pushed_at": "2026-12-09T18:00:01Z"
     },
     {
       "full_name": "barry-ran/QtScrcpy",
@@ -1719,8 +1719,8 @@
         "qt"
       ],
       "language": "C++",
-      "stars": 33214,
-      "forks": 3936,
+      "stars": 33234,
+      "forks": 3939,
       "license": "Apache-2.0",
       "archived": false,
       "pushed_at": "2026-10-15T06:25:19Z"
@@ -1752,7 +1752,7 @@
         "qq"
       ],
       "language": "Go",
-      "stars": 31882,
+      "stars": 31881,
       "forks": 3333,
       "license": "MIT",
       "archived": false,
@@ -1774,8 +1774,8 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 30477,
-      "forks": 1059,
+      "stars": 30488,
+      "forks": 1061,
       "license": "",
       "archived": false,
       "pushed_at": "2026-12-07T22:31:09Z"
@@ -1806,11 +1806,44 @@
         "swift"
       ],
       "language": "Swift",
-      "stars": 30185,
-      "forks": 1075,
+      "stars": 30192,
+      "forks": 1079,
       "license": "GPL-3.0",
       "archived": false,
       "pushed_at": "2026-10-06T20:43:59Z"
+    },
+    {
+      "full_name": "manaflow-ai/cmux",
+      "name": "cmux",
+      "owner": "manaflow-ai",
+      "avatar": "https://avatars.githubusercontent.com/u/171392238?v=4",
+      "icon": "icons/manaflow-ai__cmux.png",
+      "url": "https://github.com/manaflow-ai/cmux",
+      "homepage": "https://cmux.com",
+      "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
+      "category": "ai",
+      "tags": [
+        "AI",
+        "Terminal",
+        "Notifications",
+        "Swift"
+      ],
+      "topics": [
+        "amp",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "gemini",
+        "ghostty",
+        "macos"
+      ],
+      "language": "Swift",
+      "stars": 29131,
+      "forks": 2740,
+      "license": "",
+      "archived": false,
+      "pushed_at": "2026-12-10T05:12:40Z"
     },
     {
       "full_name": "koodo-reader/koodo-reader",
@@ -1841,44 +1874,11 @@
         "ebook"
       ],
       "language": "JavaScript",
-      "stars": 29118,
-      "forks": 2185,
+      "stars": 29128,
+      "forks": 2184,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-09T00:46:55Z"
-    },
-    {
-      "full_name": "manaflow-ai/cmux",
-      "name": "cmux",
-      "owner": "manaflow-ai",
-      "avatar": "https://avatars.githubusercontent.com/u/171392238?v=4",
-      "icon": "icons/manaflow-ai__cmux.png",
-      "url": "https://github.com/manaflow-ai/cmux",
-      "homepage": "https://cmux.com",
-      "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
-      "category": "ai",
-      "tags": [
-        "AI",
-        "Terminal",
-        "Notifications",
-        "Swift"
-      ],
-      "topics": [
-        "amp",
-        "claude-code",
-        "cli",
-        "codex",
-        "coding-agents",
-        "gemini",
-        "ghostty",
-        "macos"
-      ],
-      "language": "Swift",
-      "stars": 29117,
-      "forks": 2735,
-      "license": "",
-      "archived": false,
-      "pushed_at": "2026-12-09T00:56:56Z"
+      "pushed_at": "2026-12-10T01:12:49Z"
     },
     {
       "full_name": "Molunerfinn/PicGo",
@@ -1907,11 +1907,11 @@
         "image"
       ],
       "language": "TypeScript",
-      "stars": 27555,
-      "forks": 2339,
+      "stars": 27561,
+      "forks": 2340,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-05T03:25:54Z"
+      "pushed_at": "2026-12-09T07:49:53Z"
     },
     {
       "full_name": "oldj/SwitchHosts",
@@ -1936,11 +1936,11 @@
         "switchhosts"
       ],
       "language": "TypeScript",
-      "stars": 27532,
+      "stars": 27539,
       "forks": 2693,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-02T02:10:58Z"
+      "pushed_at": "2026-12-09T15:25:03Z"
     },
     {
       "full_name": "mihomo-party-org/clash-party",
@@ -1964,11 +1964,11 @@
         "mihomo"
       ],
       "language": "TypeScript",
-      "stars": 27510,
+      "stars": 27527,
       "forks": 2157,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-07T19:57:11Z"
+      "pushed_at": "2026-12-09T12:59:59Z"
     },
     {
       "full_name": "readest/readest",
@@ -1998,11 +1998,11 @@
         "foliate"
       ],
       "language": "TypeScript",
-      "stars": 27139,
-      "forks": 2004,
+      "stars": 27182,
+      "forks": 2006,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T18:36:28Z"
+      "pushed_at": "2026-12-10T04:36:20Z"
     },
     {
       "full_name": "mattermost-community/focalboard",
@@ -2031,7 +2031,7 @@
         "project"
       ],
       "language": "TypeScript",
-      "stars": 26579,
+      "stars": 26575,
       "forks": 2587,
       "license": "",
       "archived": false,
@@ -2063,11 +2063,11 @@
         "open-source"
       ],
       "language": "Rust",
-      "stars": 26102,
-      "forks": 2518,
+      "stars": 26148,
+      "forks": 2526,
       "license": "",
       "archived": false,
-      "pushed_at": "2026-12-09T00:55:11Z"
+      "pushed_at": "2026-12-10T01:16:51Z"
     },
     {
       "full_name": "XiaoYouChR/Ghost-Downloader-3",
@@ -2096,8 +2096,8 @@
         "fluent-design"
       ],
       "language": "Python",
-      "stars": 25188,
-      "forks": 1665,
+      "stars": 25287,
+      "forks": 1662,
       "license": "GPL-3.0",
       "archived": false,
       "pushed_at": "2026-12-08T08:55:23Z"
@@ -2129,8 +2129,8 @@
         "pet"
       ],
       "language": "Rust",
-      "stars": 25127,
-      "forks": 1267,
+      "stars": 25148,
+      "forks": 1269,
       "license": "Apache-2.0",
       "archived": false,
       "pushed_at": "2026-10-28T00:13:07Z"
@@ -2164,11 +2164,11 @@
         "local-first"
       ],
       "language": "TypeScript",
-      "stars": 24466,
-      "forks": 2438,
+      "stars": 24499,
+      "forks": 2443,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-09T00:10:15Z"
+      "pushed_at": "2026-12-09T20:49:50Z"
     },
     {
       "full_name": "obsidianmd/obsidian-releases",
@@ -2193,11 +2193,11 @@
         "obsidian-md"
       ],
       "language": "",
-      "stars": 24021,
-      "forks": 8035,
+      "stars": 24072,
+      "forks": 8038,
       "license": "",
       "archived": false,
-      "pushed_at": "2026-12-09T00:15:07Z"
+      "pushed_at": "2026-12-10T04:28:28Z"
     },
     {
       "full_name": "pqrs-org/Karabiner-Elements",
@@ -2218,8 +2218,8 @@
         "macos"
       ],
       "language": "C++",
-      "stars": 23224,
-      "forks": 971,
+      "stars": 23231,
+      "forks": 970,
       "license": "Unlicense",
       "archived": false,
       "pushed_at": "2026-12-08T00:32:19Z"
@@ -2250,11 +2250,11 @@
         "rust"
       ],
       "language": "Rust",
-      "stars": 22782,
-      "forks": 8000,
+      "stars": 22854,
+      "forks": 8009,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-08T23:55:05Z"
+      "pushed_at": "2026-12-09T17:33:40Z"
     },
     {
       "full_name": "p0deje/Maccy",
@@ -2276,8 +2276,8 @@
         "macos"
       ],
       "language": "Swift",
-      "stars": 22628,
-      "forks": 1336,
+      "stars": 22645,
+      "forks": 1341,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-12-06T15:50:16Z"
@@ -2308,33 +2308,11 @@
         "smooth-scrolling"
       ],
       "language": "Swift",
-      "stars": 22103,
-      "forks": 728,
+      "stars": 22113,
+      "forks": 726,
       "license": "",
       "archived": false,
-      "pushed_at": "2026-12-08T07:08:30Z"
-    },
-    {
-      "full_name": "refactoringhq/tolaria",
-      "name": "tolaria",
-      "owner": "refactoringhq",
-      "avatar": "https://avatars.githubusercontent.com/u/263141683?v=4",
-      "icon": "icons/refactoringhq__tolaria.png",
-      "url": "https://github.com/refactoringhq/tolaria",
-      "homepage": "https://tolaria.md",
-      "description": "Desktop app to manage markdown knowledge bases",
-      "category": "notes",
-      "tags": [
-        "Markdown",
-        "TypeScript"
-      ],
-      "topics": [],
-      "language": "TypeScript",
-      "stars": 20688,
-      "forks": 1438,
-      "license": "AGPL-3.0",
-      "archived": false,
-      "pushed_at": "2026-12-09T00:04:16Z"
+      "pushed_at": "2026-12-09T04:17:22Z"
     },
     {
       "full_name": "tangency-labs/solidcraft",
@@ -2360,11 +2338,33 @@
         "step"
       ],
       "language": "Rust",
-      "stars": 20577,
-      "forks": 2957,
+      "stars": 20784,
+      "forks": 2994,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-09T00:57:16Z"
+      "pushed_at": "2026-12-10T05:08:28Z"
+    },
+    {
+      "full_name": "refactoringhq/tolaria",
+      "name": "tolaria",
+      "owner": "refactoringhq",
+      "avatar": "https://avatars.githubusercontent.com/u/263141683?v=4",
+      "icon": "icons/refactoringhq__tolaria.png",
+      "url": "https://github.com/refactoringhq/tolaria",
+      "homepage": "https://tolaria.md",
+      "description": "Desktop app to manage markdown knowledge bases",
+      "category": "notes",
+      "tags": [
+        "Markdown",
+        "TypeScript"
+      ],
+      "topics": [],
+      "language": "TypeScript",
+      "stars": 20704,
+      "forks": 1438,
+      "license": "AGPL-3.0",
+      "archived": false,
+      "pushed_at": "2026-12-10T03:50:36Z"
     },
     {
       "full_name": "amir1376/ab-download-manager",
@@ -2392,11 +2392,11 @@
         "download-manager"
       ],
       "language": "Kotlin",
-      "stars": 19786,
-      "forks": 1055,
+      "stars": 19797,
+      "forks": 1056,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-02T15:48:24Z"
+      "pushed_at": "2026-12-10T03:21:57Z"
     },
     {
       "full_name": "storytold/filmcraft",
@@ -2422,11 +2422,11 @@
         "video-processing"
       ],
       "language": "Rust",
-      "stars": 19684,
-      "forks": 7817,
+      "stars": 19726,
+      "forks": 7821,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-09T00:22:41Z"
+      "pushed_at": "2026-12-10T05:05:42Z"
     },
     {
       "full_name": "storytold/wordcraft",
@@ -2444,11 +2444,11 @@
       ],
       "topics": [],
       "language": "Rust",
-      "stars": 19118,
-      "forks": 5311,
+      "stars": 19148,
+      "forks": 5322,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-09T00:56:42Z"
+      "pushed_at": "2026-12-10T03:38:25Z"
     },
     {
       "full_name": "sindresorhus/quick-look-plugins",
@@ -2465,7 +2465,7 @@
       ],
       "topics": [],
       "language": "",
-      "stars": 18834,
+      "stars": 18835,
       "forks": 549,
       "license": "",
       "archived": false,
@@ -2488,11 +2488,11 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 18364,
-      "forks": 1592,
+      "stars": 18365,
+      "forks": 1594,
       "license": "GPL-2.0",
       "archived": false,
-      "pushed_at": "2026-12-09T00:17:00Z"
+      "pushed_at": "2026-12-10T02:14:44Z"
     },
     {
       "full_name": "storytold/lightcraft",
@@ -2517,11 +2517,11 @@
         "rust"
       ],
       "language": "Rust",
-      "stars": 16837,
-      "forks": 6309,
+      "stars": 16870,
+      "forks": 6317,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-08T19:46:29Z"
+      "pushed_at": "2026-12-10T05:02:07Z"
     },
     {
       "full_name": "lwouis/alt-tab-macos",
@@ -2549,8 +2549,8 @@
         "window-manager"
       ],
       "language": "Swift",
-      "stars": 16635,
-      "forks": 950,
+      "stars": 16638,
+      "forks": 953,
       "license": "GPL-3.0",
       "archived": false,
       "pushed_at": "2026-12-03T19:27:40Z"
@@ -2576,7 +2576,7 @@
         "xmonad"
       ],
       "language": "Swift",
-      "stars": 16357,
+      "stars": 16360,
       "forks": 551,
       "license": "MIT",
       "archived": false,
@@ -2608,11 +2608,11 @@
         "macos"
       ],
       "language": "Swift",
-      "stars": 15567,
-      "forks": 839,
+      "stars": 15584,
+      "forks": 841,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T10:10:47Z"
+      "pushed_at": "2026-12-09T12:23:01Z"
     },
     {
       "full_name": "lra/mackup",
@@ -2652,7 +2652,7 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 15263,
+      "stars": 15268,
       "forks": 413,
       "license": "",
       "archived": false,
@@ -2674,7 +2674,7 @@
       ],
       "topics": [],
       "language": "Objective-C",
-      "stars": 15224,
+      "stars": 15226,
       "forks": 586,
       "license": "BSD-3-Clause",
       "archived": false,
@@ -2706,11 +2706,11 @@
         "video-editor"
       ],
       "language": "Swift",
-      "stars": 14839,
-      "forks": 1170,
+      "stars": 14845,
+      "forks": 1168,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-07T17:22:22Z"
+      "pushed_at": "2026-12-09T21:03:10Z"
     },
     {
       "full_name": "chthollyphile/folia-major",
@@ -2740,11 +2740,11 @@
         "typescript"
       ],
       "language": "TypeScript",
-      "stars": 14233,
-      "forks": 1519,
+      "stars": 14304,
+      "forks": 1524,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T10:50:04Z"
+      "pushed_at": "2026-12-10T04:33:01Z"
     },
     {
       "full_name": "Zettlr/Zettlr",
@@ -2774,11 +2774,11 @@
         "macos"
       ],
       "language": "TypeScript",
-      "stars": 14004,
-      "forks": 884,
+      "stars": 14012,
+      "forks": 883,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T08:01:33Z"
+      "pushed_at": "2026-12-09T21:46:46Z"
     },
     {
       "full_name": "objective-see/LuLu",
@@ -2796,8 +2796,8 @@
       ],
       "topics": [],
       "language": "Objective-C",
-      "stars": 13820,
-      "forks": 641,
+      "stars": 13828,
+      "forks": 643,
       "license": "GPL-3.0",
       "archived": false,
       "pushed_at": "2026-12-04T06:26:42Z"
@@ -2828,11 +2828,40 @@
         "utility"
       ],
       "language": "Swift",
-      "stars": 13080,
-      "forks": 375,
+      "stars": 13102,
+      "forks": 377,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T16:31:45Z"
+      "pushed_at": "2026-12-09T09:59:10Z"
+    },
+    {
+      "full_name": "storytold/vectorcraft",
+      "name": "vectorcraft",
+      "owner": "storytold",
+      "avatar": "https://avatars.githubusercontent.com/u/76897702?v=4",
+      "icon": "",
+      "url": "https://github.com/storytold/vectorcraft",
+      "homepage": "https://getartcraft.com/apps/vectorcraft",
+      "description": "VectorCraft: An open-source vector art tool written from scratch in pure Rust",
+      "category": "notes",
+      "tags": [
+        "Editor",
+        "Rust"
+      ],
+      "topics": [
+        "art",
+        "rust",
+        "rust-lang",
+        "svg",
+        "svg-editor",
+        "vector-graphics"
+      ],
+      "language": "Rust",
+      "stars": 12454,
+      "forks": 5839,
+      "license": "Apache-2.0",
+      "archived": false,
+      "pushed_at": "2026-12-10T05:05:38Z"
     },
     {
       "full_name": "mas-cli/mas",
@@ -2867,35 +2896,6 @@
       "pushed_at": "2026-12-04T12:43:46Z"
     },
     {
-      "full_name": "storytold/vectorcraft",
-      "name": "vectorcraft",
-      "owner": "storytold",
-      "avatar": "https://avatars.githubusercontent.com/u/76897702?v=4",
-      "icon": "",
-      "url": "https://github.com/storytold/vectorcraft",
-      "homepage": "https://getartcraft.com/apps/vectorcraft",
-      "description": "VectorCraft: An open-source vector art tool written from scratch in pure Rust",
-      "category": "notes",
-      "tags": [
-        "Editor",
-        "Rust"
-      ],
-      "topics": [
-        "art",
-        "rust",
-        "rust-lang",
-        "svg",
-        "svg-editor",
-        "vector-graphics"
-      ],
-      "language": "Rust",
-      "stars": 12426,
-      "forks": 5833,
-      "license": "Apache-2.0",
-      "archived": false,
-      "pushed_at": "2026-12-09T00:07:23Z"
-    },
-    {
       "full_name": "git-up/GitUp",
       "name": "GitUp",
       "owner": "git-up",
@@ -2911,8 +2911,8 @@
       ],
       "topics": [],
       "language": "Objective-C",
-      "stars": 12190,
-      "forks": 1519,
+      "stars": 12191,
+      "forks": 1520,
       "license": "GPL-3.0",
       "archived": false,
       "pushed_at": "2026-12-07T18:11:47Z"
@@ -2943,7 +2943,7 @@
         "window-management"
       ],
       "language": "Swift",
-      "stars": 12106,
+      "stars": 12114,
       "forks": 295,
       "license": "GPL-3.0",
       "archived": false,
@@ -2978,11 +2978,11 @@
         "menubar"
       ],
       "language": "TypeScript",
-      "stars": 12052,
-      "forks": 933,
+      "stars": 12065,
+      "forks": 934,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T15:25:43Z"
+      "pushed_at": "2026-12-09T19:37:39Z"
     },
     {
       "full_name": "AnInsomniacy/rayburst",
@@ -3000,8 +3000,8 @@
       ],
       "topics": [],
       "language": "TypeScript",
-      "stars": 11907,
-      "forks": 374,
+      "stars": 11917,
+      "forks": 376,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-12-07T11:08:30Z"
@@ -3022,11 +3022,11 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 11564,
-      "forks": 1305,
+      "stars": 11570,
+      "forks": 1306,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T03:16:51Z"
+      "pushed_at": "2026-12-10T03:24:01Z"
     },
     {
       "full_name": "noah-nuebling/mac-mouse-fix",
@@ -3053,11 +3053,11 @@
         "remapping"
       ],
       "language": "Objective-C",
-      "stars": 11343,
+      "stars": 11347,
       "forks": 485,
       "license": "",
       "archived": false,
-      "pushed_at": "2026-12-08T23:25:40Z"
+      "pushed_at": "2026-12-10T04:58:20Z"
     },
     {
       "full_name": "Ranchero-Software/NetNewsWire",
@@ -3086,10 +3086,10 @@
       ],
       "language": "Swift",
       "stars": 10602,
-      "forks": 802,
+      "forks": 803,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T22:16:52Z"
+      "pushed_at": "2026-12-09T01:38:46Z"
     },
     {
       "full_name": "ronitsingh10/FineTune",
@@ -3118,8 +3118,8 @@
         "menu-bar"
       ],
       "language": "Swift",
-      "stars": 10406,
-      "forks": 441,
+      "stars": 10421,
+      "forks": 445,
       "license": "GPL-3.0",
       "archived": false,
       "pushed_at": "2026-07-09T07:54:56Z"
@@ -3152,11 +3152,11 @@
         "swift"
       ],
       "language": "Swift",
-      "stars": 10330,
-      "forks": 669,
+      "stars": 10357,
+      "forks": 671,
       "license": "",
       "archived": false,
-      "pushed_at": "2026-12-08T21:44:48Z"
+      "pushed_at": "2026-12-09T19:02:16Z"
     },
     {
       "full_name": "jely2002/youtube-dl-gui",
@@ -3186,7 +3186,7 @@
         "youtube-dl-gui"
       ],
       "language": "Rust",
-      "stars": 9841,
+      "stars": 9848,
       "forks": 705,
       "license": "AGPL-3.0",
       "archived": false,
@@ -3220,7 +3220,7 @@
         "windows"
       ],
       "language": "TypeScript",
-      "stars": 9830,
+      "stars": 9834,
       "forks": 555,
       "license": "BSD-3-Clause",
       "archived": false,
@@ -3247,11 +3247,11 @@
         "rust"
       ],
       "language": "Rust",
-      "stars": 9670,
+      "stars": 9706,
       "forks": 4813,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-08T22:56:21Z"
+      "pushed_at": "2026-12-10T03:22:39Z"
     },
     {
       "full_name": "insidegui/VirtualBuddy",
@@ -3272,7 +3272,7 @@
         "virtual-machine"
       ],
       "language": "Swift",
-      "stars": 9124,
+      "stars": 9128,
       "forks": 278,
       "license": "BSD-2-Clause",
       "archived": false,
@@ -3294,11 +3294,11 @@
       ],
       "topics": [],
       "language": "Rust",
-      "stars": 8880,
-      "forks": 3660,
+      "stars": 8905,
+      "forks": 3664,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-08T19:47:01Z"
+      "pushed_at": "2026-12-10T01:59:16Z"
     },
     {
       "full_name": "tw93/MiaoYan",
@@ -3329,11 +3329,11 @@
         "markdown-editor"
       ],
       "language": "Swift",
-      "stars": 8874,
-      "forks": 534,
+      "stars": 8879,
+      "forks": 533,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-07T14:44:07Z"
+      "pushed_at": "2026-12-09T10:28:09Z"
     },
     {
       "full_name": "coteditor/CotEditor",
@@ -3360,11 +3360,11 @@
         "texteditor"
       ],
       "language": "Swift",
-      "stars": 8750,
-      "forks": 554,
+      "stars": 8754,
+      "forks": 555,
       "license": "",
       "archived": false,
-      "pushed_at": "2026-12-05T08:40:19Z"
+      "pushed_at": "2026-12-09T22:40:13Z"
     },
     {
       "full_name": "sindresorhus/Gifski",
@@ -3393,7 +3393,7 @@
         "macos-app"
       ],
       "language": "Swift",
-      "stars": 8625,
+      "stars": 8628,
       "forks": 326,
       "license": "MIT",
       "archived": false,
@@ -3426,11 +3426,11 @@
         "macos"
       ],
       "language": "Swift",
-      "stars": 8381,
-      "forks": 485,
+      "stars": 8412,
+      "forks": 486,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T04:46:06Z"
+      "pushed_at": "2026-12-10T04:49:23Z"
     },
     {
       "full_name": "osaurus-ai/osaurus",
@@ -3458,11 +3458,11 @@
         "mlx"
       ],
       "language": "Swift",
-      "stars": 8280,
+      "stars": 8284,
       "forks": 506,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-09T00:37:12Z"
+      "pushed_at": "2026-12-10T04:26:15Z"
     },
     {
       "full_name": "peazip/PeaZip",
@@ -3492,8 +3492,8 @@
         "rar"
       ],
       "language": "Pascal",
-      "stars": 8267,
-      "forks": 435,
+      "stars": 8270,
+      "forks": 436,
       "license": "LGPL-3.0",
       "archived": false,
       "pushed_at": "2026-12-07T08:45:48Z"
@@ -3523,11 +3523,11 @@
         "virtualization-framework"
       ],
       "language": "Swift",
-      "stars": 8215,
-      "forks": 468,
+      "stars": 8232,
+      "forks": 466,
       "license": "",
       "archived": false,
-      "pushed_at": "2026-12-08T18:02:31Z"
+      "pushed_at": "2026-12-09T23:53:50Z"
     },
     {
       "full_name": "storytold/gridcraft",
@@ -3545,11 +3545,11 @@
       ],
       "topics": [],
       "language": "Rust",
-      "stars": 8092,
-      "forks": 3728,
+      "stars": 8102,
+      "forks": 3733,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-08T11:11:45Z"
+      "pushed_at": "2026-12-10T05:01:11Z"
     },
     {
       "full_name": "4gray/iptvnator",
@@ -3579,11 +3579,11 @@
         "iptv-player-application"
       ],
       "language": "TypeScript",
-      "stars": 7974,
-      "forks": 1119,
+      "stars": 7985,
+      "forks": 1122,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-09T00:14:43Z"
+      "pushed_at": "2026-12-10T03:52:54Z"
     },
     {
       "full_name": "binaricat/Netcatty",
@@ -3612,11 +3612,11 @@
         "terminal"
       ],
       "language": "TypeScript",
-      "stars": 7935,
-      "forks": 749,
+      "stars": 7950,
+      "forks": 754,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T23:41:14Z"
+      "pushed_at": "2026-12-10T01:17:02Z"
     },
     {
       "full_name": "NickvisionApps/Parabolic",
@@ -3645,8 +3645,8 @@
         "videos"
       ],
       "language": "C#",
-      "stars": 7923,
-      "forks": 396,
+      "stars": 7935,
+      "forks": 397,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-12-06T14:02:43Z"
@@ -3701,7 +3701,7 @@
         "macos"
       ],
       "language": "PHP",
-      "stars": 7761,
+      "stars": 7769,
       "forks": 308,
       "license": "",
       "archived": false,
@@ -3733,11 +3733,11 @@
         "ai-employee"
       ],
       "language": "JavaScript",
-      "stars": 7707,
-      "forks": 509,
+      "stars": 7715,
+      "forks": 510,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T22:59:59Z"
+      "pushed_at": "2026-12-09T22:33:01Z"
     },
     {
       "full_name": "ayangweb/EcoPaste",
@@ -3766,11 +3766,11 @@
         "macos"
       ],
       "language": "Rust",
-      "stars": 7686,
-      "forks": 420,
+      "stars": 7696,
+      "forks": 421,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-09T00:13:34Z"
+      "pushed_at": "2026-12-09T16:17:18Z"
     },
     {
       "full_name": "glushchenko/fsnotes",
@@ -3799,7 +3799,7 @@
         "swift"
       ],
       "language": "Swift",
-      "stars": 7632,
+      "stars": 7637,
       "forks": 595,
       "license": "MIT",
       "archived": false,
@@ -3829,7 +3829,7 @@
         "sequelpro"
       ],
       "language": "Objective-C",
-      "stars": 7570,
+      "stars": 7571,
       "forks": 349,
       "license": "",
       "archived": false,
@@ -3862,7 +3862,7 @@
         "macos"
       ],
       "language": "Swift",
-      "stars": 7555,
+      "stars": 7560,
       "forks": 479,
       "license": "MIT",
       "archived": false,
@@ -3888,8 +3888,8 @@
         "swift"
       ],
       "language": "Swift",
-      "stars": 7310,
-      "forks": 1045,
+      "stars": 7326,
+      "forks": 1044,
       "license": "",
       "archived": false,
       "pushed_at": "2026-12-08T14:43:13Z"
@@ -3919,11 +3919,11 @@
         "sensitivity"
       ],
       "language": "Swift",
-      "stars": 7305,
+      "stars": 7310,
       "forks": 211,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-01T16:10:20Z"
+      "pushed_at": "2026-12-10T02:44:20Z"
     },
     {
       "full_name": "milanvarady/Applite",
@@ -3949,7 +3949,7 @@
         "swiftui"
       ],
       "language": "Swift",
-      "stars": 7189,
+      "stars": 7190,
       "forks": 190,
       "license": "MIT",
       "archived": false,
@@ -3972,8 +3972,8 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 7069,
-      "forks": 325,
+      "stars": 7070,
+      "forks": 326,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-12-05T10:48:31Z"
@@ -4002,7 +4002,7 @@
         "swift"
       ],
       "language": "Swift",
-      "stars": 7021,
+      "stars": 7022,
       "forks": 233,
       "license": "MIT",
       "archived": false,
@@ -4036,11 +4036,11 @@
         "screen-extension"
       ],
       "language": "Rust",
-      "stars": 6816,
-      "forks": 498,
+      "stars": 6832,
+      "forks": 502,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-07T10:12:59Z"
+      "pushed_at": "2026-12-09T11:27:29Z"
     },
     {
       "full_name": "kando-menu/kando",
@@ -4069,11 +4069,11 @@
         "ux-design"
       ],
       "language": "TypeScript",
-      "stars": 6756,
-      "forks": 260,
+      "stars": 6763,
+      "forks": 261,
       "license": "",
       "archived": false,
-      "pushed_at": "2026-12-07T05:18:19Z"
+      "pushed_at": "2026-12-10T04:35:54Z"
     },
     {
       "full_name": "hovancik/stretchly",
@@ -4102,8 +4102,8 @@
         "windows"
       ],
       "language": "JavaScript",
-      "stars": 6684,
-      "forks": 598,
+      "stars": 6688,
+      "forks": 597,
       "license": "BSD-2-Clause",
       "archived": false,
       "pushed_at": "2026-11-26T14:55:18Z"
@@ -4126,7 +4126,7 @@
       "topics": [],
       "language": "Swift",
       "stars": 6676,
-      "forks": 261,
+      "forks": 262,
       "license": "",
       "archived": false,
       "pushed_at": "2026-12-06T00:05:38Z"
@@ -4158,11 +4158,11 @@
         "linux"
       ],
       "language": "Swift",
-      "stars": 6617,
+      "stars": 6619,
       "forks": 455,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T19:38:17Z"
+      "pushed_at": "2026-12-10T05:02:33Z"
     },
     {
       "full_name": "MetaCubeX/ClashX.Meta",
@@ -4179,7 +4179,7 @@
       ],
       "topics": [],
       "language": "",
-      "stars": 6401,
+      "stars": 6403,
       "forks": 670,
       "license": "AGPL-3.0",
       "archived": false,
@@ -4201,7 +4201,7 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 6373,
+      "stars": 6375,
       "forks": 249,
       "license": "Unlicense",
       "archived": false,
@@ -4231,7 +4231,7 @@
         "swiftui"
       ],
       "language": "",
-      "stars": 6348,
+      "stars": 6351,
       "forks": 262,
       "license": "",
       "archived": false,
@@ -4264,7 +4264,7 @@
         "vibe-coding"
       ],
       "language": "Rust",
-      "stars": 6295,
+      "stars": 6300,
       "forks": 333,
       "license": "MIT",
       "archived": false,
@@ -4299,11 +4299,11 @@
         "macos"
       ],
       "language": "Swift",
-      "stars": 6100,
+      "stars": 6103,
       "forks": 257,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-07T11:49:51Z"
+      "pushed_at": "2026-12-09T22:53:54Z"
     },
     {
       "full_name": "MarkEdit-app/MarkEdit",
@@ -4331,11 +4331,11 @@
         "swift"
       ],
       "language": "Swift",
-      "stars": 6086,
+      "stars": 6093,
       "forks": 264,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T11:08:17Z"
+      "pushed_at": "2026-12-10T02:14:35Z"
     },
     {
       "full_name": "storytold/figcraft",
@@ -4357,11 +4357,11 @@
         "tools"
       ],
       "language": "Rust",
-      "stars": 5866,
-      "forks": 2085,
+      "stars": 5892,
+      "forks": 2089,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-09T00:49:20Z"
+      "pushed_at": "2026-12-10T05:10:04Z"
     },
     {
       "full_name": "feschber/lan-mouse",
@@ -4391,7 +4391,7 @@
         "linux"
       ],
       "language": "Rust",
-      "stars": 5557,
+      "stars": 5562,
       "forks": 356,
       "license": "GPL-3.0",
       "archived": false,
@@ -4418,11 +4418,11 @@
         "rust"
       ],
       "language": "Rust",
-      "stars": 5542,
-      "forks": 3716,
+      "stars": 5544,
+      "forks": 3719,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-09T00:53:31Z"
+      "pushed_at": "2026-12-10T03:15:17Z"
     },
     {
       "full_name": "Ebullioscopic/Atoll",
@@ -4445,11 +4445,11 @@
         "macos"
       ],
       "language": "Swift",
-      "stars": 5447,
-      "forks": 415,
+      "stars": 5455,
+      "forks": 416,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-09T00:12:09Z"
+      "pushed_at": "2026-12-10T00:14:39Z"
     },
     {
       "full_name": "storytold/deckcraft",
@@ -4468,11 +4468,11 @@
       ],
       "topics": [],
       "language": "Rust",
-      "stars": 5129,
-      "forks": 2918,
+      "stars": 5140,
+      "forks": 2924,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-09T00:33:18Z"
+      "pushed_at": "2026-12-10T02:39:22Z"
     },
     {
       "full_name": "nguyenphutrong/quotio",
@@ -4499,38 +4499,11 @@
         "quota-monitor"
       ],
       "language": "Rust",
-      "stars": 4922,
+      "stars": 4923,
       "forks": 334,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-11-26T14:02:43Z"
-    },
-    {
-      "full_name": "XcodesOrg/xcodes",
-      "name": "xcodes",
-      "owner": "XcodesOrg",
-      "avatar": "https://avatars.githubusercontent.com/u/96437613?v=4",
-      "icon": "",
-      "url": "https://github.com/XcodesOrg/xcodes",
-      "homepage": "",
-      "description": "The best command-line tool to install and switch between multiple versions of Xcode.",
-      "category": "terminal",
-      "tags": [
-        "Terminal",
-        "Swift"
-      ],
-      "topics": [
-        "hacktoberfest",
-        "macos",
-        "swift",
-        "xcode"
-      ],
-      "language": "Swift",
-      "stars": 4917,
-      "forks": 199,
-      "license": "MIT",
-      "archived": false,
-      "pushed_at": "2026-11-24T15:42:54Z"
     },
     {
       "full_name": "doublecmd/doublecmd",
@@ -4553,11 +4526,38 @@
         "file-manager"
       ],
       "language": "Pascal",
-      "stars": 4915,
+      "stars": 4920,
       "forks": 405,
       "license": "GPL-2.0",
       "archived": false,
-      "pushed_at": "2026-12-08T16:29:43Z"
+      "pushed_at": "2026-12-10T03:03:07Z"
+    },
+    {
+      "full_name": "XcodesOrg/xcodes",
+      "name": "xcodes",
+      "owner": "XcodesOrg",
+      "avatar": "https://avatars.githubusercontent.com/u/96437613?v=4",
+      "icon": "",
+      "url": "https://github.com/XcodesOrg/xcodes",
+      "homepage": "",
+      "description": "The best command-line tool to install and switch between multiple versions of Xcode.",
+      "category": "terminal",
+      "tags": [
+        "Terminal",
+        "Swift"
+      ],
+      "topics": [
+        "hacktoberfest",
+        "macos",
+        "swift",
+        "xcode"
+      ],
+      "language": "Swift",
+      "stars": 4918,
+      "forks": 199,
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-11-24T15:42:54Z"
     },
     {
       "full_name": "mangerlahn/Latest",
@@ -4607,11 +4607,34 @@
         "scripting"
       ],
       "language": "Swift",
-      "stars": 4871,
+      "stars": 4875,
       "forks": 149,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-11-08T23:34:52Z"
+    },
+    {
+      "full_name": "storytold/soundcraft",
+      "name": "soundcraft",
+      "owner": "storytold",
+      "avatar": "https://avatars.githubusercontent.com/u/76897702?v=4",
+      "icon": "icons/storytold__soundcraft.svg",
+      "url": "https://github.com/storytold/soundcraft",
+      "homepage": "https://getartcraft.com/apps/soundcraft",
+      "description": "SoundCraft: an open-source, clean-room digital audio workstation (DAW) in pure Rust",
+      "category": "media",
+      "tags": [
+        "Audio",
+        "Cleanup",
+        "Rust"
+      ],
+      "topics": [],
+      "language": "Rust",
+      "stars": 4743,
+      "forks": 2724,
+      "license": "Apache-2.0",
+      "archived": false,
+      "pushed_at": "2026-12-10T04:45:44Z"
     },
     {
       "full_name": "buresdv/Cork",
@@ -4639,34 +4662,11 @@
         "macos-swift"
       ],
       "language": "Swift",
-      "stars": 4739,
+      "stars": 4738,
       "forks": 281,
       "license": "",
       "archived": false,
       "pushed_at": "2026-12-06T23:31:27Z"
-    },
-    {
-      "full_name": "storytold/soundcraft",
-      "name": "soundcraft",
-      "owner": "storytold",
-      "avatar": "https://avatars.githubusercontent.com/u/76897702?v=4",
-      "icon": "icons/storytold__soundcraft.svg",
-      "url": "https://github.com/storytold/soundcraft",
-      "homepage": "https://getartcraft.com/apps/soundcraft",
-      "description": "SoundCraft: an open-source, clean-room digital audio workstation (DAW) in pure Rust",
-      "category": "media",
-      "tags": [
-        "Audio",
-        "Cleanup",
-        "Rust"
-      ],
-      "topics": [],
-      "language": "Rust",
-      "stars": 4735,
-      "forks": 2724,
-      "license": "Apache-2.0",
-      "archived": false,
-      "pushed_at": "2026-12-09T00:39:31Z"
     },
     {
       "full_name": "f/textream",
@@ -4689,8 +4689,8 @@
         "streaming"
       ],
       "language": "Swift",
-      "stars": 4522,
-      "forks": 332,
+      "stars": 4527,
+      "forks": 334,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-11-30T08:52:09Z"
@@ -4713,8 +4713,8 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 4507,
-      "forks": 319,
+      "stars": 4522,
+      "forks": 323,
       "license": "GPL-3.0",
       "archived": false,
       "pushed_at": "2026-11-24T03:50:41Z"
@@ -4738,7 +4738,7 @@
         "quicklook-plugin"
       ],
       "language": "C++",
-      "stars": 4368,
+      "stars": 4369,
       "forks": 106,
       "license": "GPL-3.0",
       "archived": false,
@@ -4804,11 +4804,11 @@
         "prompt-engineering"
       ],
       "language": "Rust",
-      "stars": 4251,
+      "stars": 4256,
       "forks": 416,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T15:33:46Z"
+      "pushed_at": "2026-12-09T15:50:05Z"
     },
     {
       "full_name": "ashutosh1919/masterPortfolio",
@@ -4857,11 +4857,46 @@
       ],
       "topics": [],
       "language": "TypeScript",
-      "stars": 4213,
-      "forks": 411,
+      "stars": 4218,
+      "forks": 414,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T15:08:44Z"
+      "pushed_at": "2026-12-10T03:00:14Z"
+    },
+    {
+      "full_name": "oinkvm/oink",
+      "name": "oink",
+      "owner": "oinkvm",
+      "avatar": "https://avatars.githubusercontent.com/u/341654504?v=4",
+      "icon": "icons/oinkvm__oink.png",
+      "url": "https://github.com/oinkvm/oink",
+      "homepage": "",
+      "description": "Your computers, working as one. Share keyboard, mouse, trackpad, clipboard, drag and drop and audio across Macs and PCs.",
+      "category": "clipboard",
+      "tags": [
+        "Clipboard",
+        "Keyboard",
+        "Mouse",
+        "Audio",
+        "Backup",
+        "Files"
+      ],
+      "topics": [
+        "audio-sharing",
+        "barrier-alternative",
+        "clipboard-sync",
+        "cross-platform",
+        "drag-and-drop",
+        "keyboard-sharing",
+        "kvm",
+        "macos"
+      ],
+      "language": "Rust",
+      "stars": 4116,
+      "forks": 369,
+      "license": "GPL-3.0",
+      "archived": false,
+      "pushed_at": "2026-12-09T16:46:15Z"
     },
     {
       "full_name": "DamascenoRafael/reminders-menubar",
@@ -4889,7 +4924,7 @@
         "swiftui"
       ],
       "language": "Swift",
-      "stars": 4033,
+      "stars": 4034,
       "forks": 180,
       "license": "GPL-3.0",
       "archived": false,
@@ -4923,46 +4958,11 @@
         "github-api"
       ],
       "language": "TypeScript",
-      "stars": 4024,
+      "stars": 4027,
       "forks": 209,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-09T00:48:03Z"
-    },
-    {
-      "full_name": "oinkvm/oink",
-      "name": "oink",
-      "owner": "oinkvm",
-      "avatar": "https://avatars.githubusercontent.com/u/341654504?v=4",
-      "icon": "icons/oinkvm__oink.png",
-      "url": "https://github.com/oinkvm/oink",
-      "homepage": "",
-      "description": "Your computers, working as one. Share keyboard, mouse, trackpad, clipboard, drag and drop and audio across Macs and PCs.",
-      "category": "clipboard",
-      "tags": [
-        "Clipboard",
-        "Keyboard",
-        "Mouse",
-        "Audio",
-        "Backup",
-        "Files"
-      ],
-      "topics": [
-        "audio-sharing",
-        "barrier-alternative",
-        "clipboard-sync",
-        "cross-platform",
-        "drag-and-drop",
-        "keyboard-sharing",
-        "kvm",
-        "macos"
-      ],
-      "language": "Rust",
-      "stars": 4016,
-      "forks": 363,
-      "license": "GPL-3.0",
-      "archived": false,
-      "pushed_at": "2026-12-08T14:31:44Z"
+      "pushed_at": "2026-12-09T08:42:09Z"
     },
     {
       "full_name": "hamed-elfayome/Claude-Usage-Tracker",
@@ -4991,7 +4991,7 @@
         "usage-application"
       ],
       "language": "Swift",
-      "stars": 3868,
+      "stars": 3870,
       "forks": 218,
       "license": "MIT",
       "archived": false,
@@ -5022,11 +5022,11 @@
         "paperwm"
       ],
       "language": "Swift",
-      "stars": 3814,
-      "forks": 205,
+      "stars": 3818,
+      "forks": 206,
       "license": "GPL-2.0",
       "archived": false,
-      "pushed_at": "2026-12-08T17:08:41Z"
+      "pushed_at": "2026-12-10T03:41:48Z"
     },
     {
       "full_name": "Kuingsmile/PicList",
@@ -5054,11 +5054,44 @@
         "s3"
       ],
       "language": "TypeScript",
-      "stars": 3813,
+      "stars": 3814,
       "forks": 160,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T07:33:53Z"
+      "pushed_at": "2026-12-09T21:13:49Z"
+    },
+    {
+      "full_name": "t8y2/motty",
+      "name": "motty",
+      "owner": "t8y2",
+      "avatar": "https://avatars.githubusercontent.com/u/77960507?v=4",
+      "icon": "icons/t8y2__motty.svg",
+      "url": "https://github.com/t8y2/motty",
+      "homepage": "https://motty.page",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
+      "category": "ai",
+      "tags": [
+        "Windows",
+        "AI",
+        "Terminal",
+        "Go"
+      ],
+      "topics": [
+        "ai-assistant",
+        "golang",
+        "native",
+        "port-forwarding",
+        "rdp",
+        "sftp",
+        "ssh",
+        "ssh-client"
+      ],
+      "language": "Go",
+      "stars": 3770,
+      "forks": 336,
+      "license": "Apache-2.0",
+      "archived": false,
+      "pushed_at": "2026-12-10T02:21:21Z"
     },
     {
       "full_name": "pilotmoon/Scroll-Reverser",
@@ -5078,7 +5111,7 @@
         "macos"
       ],
       "language": "Objective-C",
-      "stars": 3736,
+      "stars": 3738,
       "forks": 178,
       "license": "Apache-2.0",
       "archived": false,
@@ -5108,11 +5141,11 @@
         "swiftui"
       ],
       "language": "Swift",
-      "stars": 3700,
+      "stars": 3706,
       "forks": 218,
       "license": "BSD-3-Clause",
       "archived": false,
-      "pushed_at": "2026-12-08T04:04:12Z"
+      "pushed_at": "2026-12-10T04:49:00Z"
     },
     {
       "full_name": "Marginal/QuickLookVideo",
@@ -5143,44 +5176,11 @@
         "thumbnails"
       ],
       "language": "Swift",
-      "stars": 3689,
+      "stars": 3688,
       "forks": 133,
       "license": "GPL-2.0",
       "archived": false,
       "pushed_at": "2026-12-08T13:15:18Z"
-    },
-    {
-      "full_name": "t8y2/motty",
-      "name": "motty",
-      "owner": "t8y2",
-      "avatar": "https://avatars.githubusercontent.com/u/77960507?v=4",
-      "icon": "icons/t8y2__motty.svg",
-      "url": "https://github.com/t8y2/motty",
-      "homepage": "https://motty.page",
-      "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
-      "category": "ai",
-      "tags": [
-        "Windows",
-        "AI",
-        "Terminal",
-        "Go"
-      ],
-      "topics": [
-        "ai-assistant",
-        "golang",
-        "native",
-        "port-forwarding",
-        "rdp",
-        "sftp",
-        "ssh",
-        "ssh-client"
-      ],
-      "language": "Go",
-      "stars": 3654,
-      "forks": 317,
-      "license": "Apache-2.0",
-      "archived": false,
-      "pushed_at": "2026-12-08T17:58:16Z"
     },
     {
       "full_name": "ivoronin/TomatoBar",
@@ -5206,7 +5206,7 @@
         "timer"
       ],
       "language": "Swift",
-      "stars": 3618,
+      "stars": 3621,
       "forks": 227,
       "license": "MIT",
       "archived": false,
@@ -5233,8 +5233,8 @@
         "window-manager"
       ],
       "language": "Swift",
-      "stars": 3574,
-      "forks": 67,
+      "stars": 3576,
+      "forks": 66,
       "license": "GPL-3.0",
       "archived": false,
       "pushed_at": "2026-10-26T15:14:25Z"
@@ -5266,7 +5266,7 @@
         "macos-app"
       ],
       "language": "Swift",
-      "stars": 3513,
+      "stars": 3518,
       "forks": 167,
       "license": "MIT",
       "archived": false,
@@ -5302,7 +5302,7 @@
       "forks": 227,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T00:05:56Z"
+      "pushed_at": "2026-12-09T12:04:05Z"
     },
     {
       "full_name": "RoversX/LaunchNext",
@@ -5320,7 +5320,7 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 3258,
+      "stars": 3261,
       "forks": 164,
       "license": "GPL-3.0",
       "archived": false,
@@ -5351,7 +5351,7 @@
         "react-native"
       ],
       "language": "TypeScript",
-      "stars": 3242,
+      "stars": 3247,
       "forks": 200,
       "license": "MIT",
       "archived": false,
@@ -5405,11 +5405,37 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 3201,
+      "stars": 3203,
       "forks": 325,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-12-07T08:12:16Z"
+    },
+    {
+      "full_name": "pluk-inc/markdown-preview",
+      "name": "markdown-preview",
+      "owner": "pluk-inc",
+      "avatar": "https://avatars.githubusercontent.com/u/204355064?v=4",
+      "icon": "icons/pluk-inc__markdown-preview.png",
+      "url": "https://github.com/pluk-inc/markdown-preview",
+      "homepage": "http://markdownpreview.app",
+      "description": "A simple Markdown viewer for reading .md files",
+      "category": "notes",
+      "tags": [
+        "Markdown",
+        "Reading",
+        "Files"
+      ],
+      "topics": [
+        "macos",
+        "markdown"
+      ],
+      "language": "Odin",
+      "stars": 3064,
+      "forks": 156,
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-12-10T04:46:23Z"
     },
     {
       "full_name": "YTwsy/OpenSurge-for-Mac",
@@ -5438,37 +5464,11 @@
         "loop-engineering"
       ],
       "language": "Go",
-      "stars": 3051,
+      "stars": 3052,
       "forks": 231,
       "license": "GPL-3.0",
       "archived": false,
       "pushed_at": "2026-12-06T16:50:41Z"
-    },
-    {
-      "full_name": "pluk-inc/markdown-preview",
-      "name": "markdown-preview",
-      "owner": "pluk-inc",
-      "avatar": "https://avatars.githubusercontent.com/u/204355064?v=4",
-      "icon": "icons/pluk-inc__markdown-preview.png",
-      "url": "https://github.com/pluk-inc/markdown-preview",
-      "homepage": "http://markdownpreview.app",
-      "description": "A simple Markdown viewer for reading .md files",
-      "category": "notes",
-      "tags": [
-        "Markdown",
-        "Reading",
-        "Files"
-      ],
-      "topics": [
-        "macos",
-        "markdown"
-      ],
-      "language": "Odin",
-      "stars": 3038,
-      "forks": 155,
-      "license": "MIT",
-      "archived": false,
-      "pushed_at": "2026-12-08T14:53:26Z"
     },
     {
       "full_name": "artginzburg/MiddleClick",
@@ -5495,7 +5495,7 @@
         "mouse"
       ],
       "language": "Swift",
-      "stars": 2972,
+      "stars": 2975,
       "forks": 133,
       "license": "GPL-3.0",
       "archived": false,
@@ -5517,11 +5517,11 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 2928,
-      "forks": 96,
+      "stars": 2941,
+      "forks": 95,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T12:49:05Z"
+      "pushed_at": "2026-12-09T09:35:28Z"
     },
     {
       "full_name": "wickenico/WailBrew",
@@ -5549,11 +5549,11 @@
         "homebrew-formula"
       ],
       "language": "TypeScript",
-      "stars": 2874,
+      "stars": 2873,
       "forks": 109,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-04T22:06:50Z"
+      "pushed_at": "2026-12-10T00:13:06Z"
     },
     {
       "full_name": "sozercan/kaset",
@@ -5586,7 +5586,7 @@
       "forks": 223,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T00:46:17Z"
+      "pushed_at": "2026-12-10T02:14:49Z"
     },
     {
       "full_name": "yazinsai/OpenOats",
@@ -5617,11 +5617,11 @@
         "parakeet"
       ],
       "language": "Swift",
-      "stars": 2698,
-      "forks": 268,
+      "stars": 2702,
+      "forks": 267,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-07T15:32:32Z"
+      "pushed_at": "2026-12-09T19:34:13Z"
     },
     {
       "full_name": "Anze/KeyCluCask",
@@ -5648,7 +5648,7 @@
         "shortcuts"
       ],
       "language": "",
-      "stars": 2683,
+      "stars": 2689,
       "forks": 41,
       "license": "BSD-3-Clause-Clear",
       "archived": false,
@@ -5702,8 +5702,8 @@
         "display-manager"
       ],
       "language": "Swift",
-      "stars": 2642,
-      "forks": 137,
+      "stars": 2653,
+      "forks": 139,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-12-03T00:43:14Z"
@@ -5730,11 +5730,11 @@
         "xcode"
       ],
       "language": "Swift",
-      "stars": 2637,
+      "stars": 2638,
       "forks": 84,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-07T06:39:56Z"
+      "pushed_at": "2026-12-09T19:52:14Z"
     },
     {
       "full_name": "wxtsky/CodeIsland",
@@ -5762,7 +5762,7 @@
         "swift"
       ],
       "language": "Swift",
-      "stars": 2620,
+      "stars": 2622,
       "forks": 344,
       "license": "MIT",
       "archived": false,
@@ -5787,11 +5787,11 @@
         "swift"
       ],
       "language": "Swift",
-      "stars": 2572,
-      "forks": 163,
+      "stars": 2574,
+      "forks": 166,
       "license": "CC0-1.0",
       "archived": false,
-      "pushed_at": "2026-12-05T10:00:23Z"
+      "pushed_at": "2026-12-09T05:15:18Z"
     },
     {
       "full_name": "farouqaldori/vibe-notch",
@@ -5811,7 +5811,7 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 2531,
+      "stars": 2529,
       "forks": 356,
       "license": "Apache-2.0",
       "archived": false,
@@ -5846,32 +5846,11 @@
         "macos-app"
       ],
       "language": "Swift",
-      "stars": 2484,
+      "stars": 2486,
       "forks": 150,
       "license": "",
       "archived": false,
       "pushed_at": "2026-10-24T18:22:36Z"
-    },
-    {
-      "full_name": "supabitapp/supacode",
-      "name": "supacode",
-      "owner": "supabitapp",
-      "avatar": "https://avatars.githubusercontent.com/u/255815177?v=4",
-      "icon": "icons/supabitapp__supacode.png",
-      "url": "https://github.com/supabitapp/supacode",
-      "homepage": "https://supacode.sh",
-      "description": "Worktree coding agents command center.",
-      "category": "ai",
-      "tags": [
-        "Swift"
-      ],
-      "topics": [],
-      "language": "Swift",
-      "stars": 2405,
-      "forks": 276,
-      "license": "",
-      "archived": false,
-      "pushed_at": "2026-12-08T09:26:43Z"
     },
     {
       "full_name": "muxy-app/muxy",
@@ -5904,7 +5883,28 @@
       "forks": 219,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-07T20:01:59Z"
+      "pushed_at": "2026-12-09T23:53:13Z"
+    },
+    {
+      "full_name": "supabitapp/supacode",
+      "name": "supacode",
+      "owner": "supabitapp",
+      "avatar": "https://avatars.githubusercontent.com/u/255815177?v=4",
+      "icon": "icons/supabitapp__supacode.png",
+      "url": "https://github.com/supabitapp/supacode",
+      "homepage": "https://supacode.sh",
+      "description": "Worktree coding agents command center.",
+      "category": "ai",
+      "tags": [
+        "Swift"
+      ],
+      "topics": [],
+      "language": "Swift",
+      "stars": 2404,
+      "forks": 276,
+      "license": "",
+      "archived": false,
+      "pushed_at": "2026-12-08T09:26:43Z"
     },
     {
       "full_name": "hainguyents13/mechvibes-electron",
@@ -5963,8 +5963,8 @@
         "swiftui"
       ],
       "language": "Swift",
-      "stars": 2342,
-      "forks": 108,
+      "stars": 2346,
+      "forks": 109,
       "license": "Apache-2.0",
       "archived": false,
       "pushed_at": "2026-12-07T17:53:25Z"
@@ -5998,11 +5998,11 @@
         "cursor"
       ],
       "language": "JavaScript",
-      "stars": 2337,
+      "stars": 2339,
       "forks": 260,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T09:24:13Z"
+      "pushed_at": "2026-12-10T02:58:24Z"
     },
     {
       "full_name": "lingyired/status-trio",
@@ -6033,37 +6033,11 @@
         "menu-bar"
       ],
       "language": "Swift",
-      "stars": 2312,
-      "forks": 125,
+      "stars": 2333,
+      "forks": 124,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-08T14:26:16Z"
-    },
-    {
-      "full_name": "zenangst/KeyboardCowboy",
-      "name": "KeyboardCowboy",
-      "owner": "zenangst",
-      "avatar": "https://avatars.githubusercontent.com/u/57446?v=4",
-      "icon": "icons/zenangst__KeyboardCowboy.png",
-      "url": "https://github.com/zenangst/KeyboardCowboy",
-      "homepage": "",
-      "description": "Keyboard: The missing keyboard shortcut utility for macOS",
-      "category": "input",
-      "tags": [
-        "Keyboard",
-        "Swift"
-      ],
-      "topics": [
-        "macos",
-        "macos-app",
-        "macos-application"
-      ],
-      "language": "Swift",
-      "stars": 2262,
-      "forks": 39,
-      "license": "",
-      "archived": false,
-      "pushed_at": "2026-12-08T23:21:19Z"
+      "pushed_at": "2026-12-10T05:13:13Z"
     },
     {
       "full_name": "iliyami/MacSai",
@@ -6094,11 +6068,37 @@
         "mac-cleaner"
       ],
       "language": "Swift",
-      "stars": 2261,
+      "stars": 2263,
       "forks": 143,
       "license": "BSD-3-Clause",
       "archived": false,
       "pushed_at": "2026-12-01T07:32:48Z"
+    },
+    {
+      "full_name": "zenangst/KeyboardCowboy",
+      "name": "KeyboardCowboy",
+      "owner": "zenangst",
+      "avatar": "https://avatars.githubusercontent.com/u/57446?v=4",
+      "icon": "icons/zenangst__KeyboardCowboy.png",
+      "url": "https://github.com/zenangst/KeyboardCowboy",
+      "homepage": "",
+      "description": "Keyboard: The missing keyboard shortcut utility for macOS",
+      "category": "input",
+      "tags": [
+        "Keyboard",
+        "Swift"
+      ],
+      "topics": [
+        "macos",
+        "macos-app",
+        "macos-application"
+      ],
+      "language": "Swift",
+      "stars": 2262,
+      "forks": 39,
+      "license": "",
+      "archived": false,
+      "pushed_at": "2026-12-08T23:21:19Z"
     },
     {
       "full_name": "steipete/RepoBar",
@@ -6122,11 +6122,11 @@
         "statistics"
       ],
       "language": "Swift",
-      "stars": 2236,
+      "stars": 2237,
       "forks": 139,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-04T21:37:26Z"
+      "pushed_at": "2026-12-09T19:18:49Z"
     },
     {
       "full_name": "rlxone/Equinox",
@@ -6153,7 +6153,7 @@
         "wallpaper"
       ],
       "language": "Swift",
-      "stars": 2190,
+      "stars": 2191,
       "forks": 81,
       "license": "MIT",
       "archived": false,
@@ -6207,7 +6207,7 @@
       ],
       "language": "Swift",
       "stars": 2124,
-      "forks": 131,
+      "forks": 130,
       "license": "",
       "archived": false,
       "pushed_at": "2026-08-23T19:53:58Z"
@@ -6239,11 +6239,11 @@
         "open-island"
       ],
       "language": "Swift",
-      "stars": 2120,
-      "forks": 368,
+      "stars": 2122,
+      "forks": 369,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-11-19T09:44:05Z"
+      "pushed_at": "2026-12-09T06:54:29Z"
     },
     {
       "full_name": "mattt/iMCP",
@@ -6263,7 +6263,7 @@
         "mcp"
       ],
       "language": "Swift",
-      "stars": 2076,
+      "stars": 2077,
       "forks": 143,
       "license": "MIT",
       "archived": false,
@@ -6285,7 +6285,7 @@
       ],
       "topics": [],
       "language": "Go",
-      "stars": 2061,
+      "stars": 2063,
       "forks": 137,
       "license": "Apache-2.0",
       "archived": false,
@@ -6314,7 +6314,7 @@
         "swiftui"
       ],
       "language": "Swift",
-      "stars": 2035,
+      "stars": 2038,
       "forks": 110,
       "license": "MIT",
       "archived": false,
@@ -6348,11 +6348,11 @@
         "transcription"
       ],
       "language": "Swift",
-      "stars": 1969,
+      "stars": 1971,
       "forks": 170,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T23:29:59Z"
+      "pushed_at": "2026-12-10T04:56:11Z"
     },
     {
       "full_name": "caezium/burrow",
@@ -6383,41 +6383,11 @@
         "swift"
       ],
       "language": "Swift",
-      "stars": 1865,
-      "forks": 185,
+      "stars": 1867,
+      "forks": 184,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T19:44:17Z"
-    },
-    {
-      "full_name": "cardisoft/cardinal",
-      "name": "cardinal",
-      "owner": "cardisoft",
-      "avatar": "https://avatars.githubusercontent.com/u/244119114?v=4",
-      "icon": "icons/cardisoft__cardinal.png",
-      "url": "https://github.com/cardisoft/cardinal",
-      "homepage": "",
-      "description": "Fastest file searching tool for macOS",
-      "category": "files",
-      "tags": [
-        "Files",
-        "Tauri",
-        "Rust"
-      ],
-      "topics": [
-        "everything",
-        "file-search",
-        "mac",
-        "macos",
-        "rust",
-        "tauri"
-      ],
-      "language": "Rust",
-      "stars": 1812,
-      "forks": 95,
-      "license": "MIT",
-      "archived": false,
-      "pushed_at": "2026-12-05T20:54:12Z"
+      "pushed_at": "2026-12-09T22:43:44Z"
     },
     {
       "full_name": "alienator88/Sentinel",
@@ -6445,11 +6415,41 @@
         "swift"
       ],
       "language": "Swift",
-      "stars": 1811,
+      "stars": 1814,
       "forks": 62,
       "license": "",
       "archived": false,
       "pushed_at": "2026-05-11T16:21:53Z"
+    },
+    {
+      "full_name": "cardisoft/cardinal",
+      "name": "cardinal",
+      "owner": "cardisoft",
+      "avatar": "https://avatars.githubusercontent.com/u/244119114?v=4",
+      "icon": "icons/cardisoft__cardinal.png",
+      "url": "https://github.com/cardisoft/cardinal",
+      "homepage": "",
+      "description": "Fastest file searching tool for macOS",
+      "category": "files",
+      "tags": [
+        "Files",
+        "Tauri",
+        "Rust"
+      ],
+      "topics": [
+        "everything",
+        "file-search",
+        "mac",
+        "macos",
+        "rust",
+        "tauri"
+      ],
+      "language": "Rust",
+      "stars": 1813,
+      "forks": 96,
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-12-05T20:54:12Z"
     },
     {
       "full_name": "kushalpandya/Petrichor",
@@ -6477,7 +6477,7 @@
         "music-player"
       ],
       "language": "Swift",
-      "stars": 1803,
+      "stars": 1804,
       "forks": 82,
       "license": "MIT",
       "archived": false,
@@ -6510,11 +6510,11 @@
         "macos-app"
       ],
       "language": "Swift",
-      "stars": 1784,
+      "stars": 1800,
       "forks": 65,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-07T14:28:27Z"
+      "pushed_at": "2026-12-10T01:46:37Z"
     },
     {
       "full_name": "jipika/WaifuX",
@@ -6542,11 +6542,11 @@
         "vibe-coding"
       ],
       "language": "Swift",
-      "stars": 1755,
+      "stars": 1761,
       "forks": 72,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-04T10:22:29Z"
+      "pushed_at": "2026-12-09T17:21:33Z"
     },
     {
       "full_name": "MacPacker/MacPacker",
@@ -6575,11 +6575,11 @@
         "decompression"
       ],
       "language": "Swift",
-      "stars": 1693,
+      "stars": 1702,
       "forks": 62,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T23:56:56Z"
+      "pushed_at": "2026-12-10T02:11:55Z"
     },
     {
       "full_name": "stark81/VutronMusic",
@@ -6599,32 +6599,11 @@
       ],
       "topics": [],
       "language": "Vue",
-      "stars": 1668,
-      "forks": 87,
+      "stars": 1667,
+      "forks": 88,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-11-28T17:34:49Z"
-    },
-    {
-      "full_name": "wouterdebie/davit",
-      "name": "davit",
-      "owner": "wouterdebie",
-      "avatar": "https://avatars.githubusercontent.com/u/172038?v=4",
-      "icon": "icons/wouterdebie__davit.png",
-      "url": "https://github.com/wouterdebie/davit",
-      "homepage": "",
-      "description": "A native macOS UI for Apple's platform",
-      "category": "system",
-      "tags": [
-        "Swift"
-      ],
-      "topics": [],
-      "language": "Swift",
-      "stars": 1656,
-      "forks": 35,
-      "license": "MIT",
-      "archived": false,
-      "pushed_at": "2026-12-04T20:43:42Z"
     },
     {
       "full_name": "Sitoi/ClashBar",
@@ -6652,11 +6631,32 @@
         "swiftui"
       ],
       "language": "Swift",
-      "stars": 1655,
+      "stars": 1656,
       "forks": 133,
       "license": "GPL-3.0",
       "archived": false,
       "pushed_at": "2026-10-13T08:24:09Z"
+    },
+    {
+      "full_name": "wouterdebie/davit",
+      "name": "davit",
+      "owner": "wouterdebie",
+      "avatar": "https://avatars.githubusercontent.com/u/172038?v=4",
+      "icon": "icons/wouterdebie__davit.png",
+      "url": "https://github.com/wouterdebie/davit",
+      "homepage": "",
+      "description": "A native macOS UI for Apple's platform",
+      "category": "system",
+      "tags": [
+        "Swift"
+      ],
+      "topics": [],
+      "language": "Swift",
+      "stars": 1656,
+      "forks": 35,
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-12-04T20:43:42Z"
     },
     {
       "full_name": "Neywa-Labs/nativ",
@@ -6684,11 +6684,11 @@
         "swiftui"
       ],
       "language": "Swift",
-      "stars": 1628,
-      "forks": 119,
+      "stars": 1629,
+      "forks": 120,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T10:57:57Z"
+      "pushed_at": "2026-12-09T11:29:32Z"
     },
     {
       "full_name": "tom-james-watson/breaktimer-app",
@@ -6706,7 +6706,7 @@
       ],
       "topics": [],
       "language": "TypeScript",
-      "stars": 1616,
+      "stars": 1617,
       "forks": 152,
       "license": "GPL-3.0",
       "archived": false,
@@ -6739,11 +6739,11 @@
         "kimi"
       ],
       "language": "Swift",
-      "stars": 1611,
+      "stars": 1612,
       "forks": 164,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-08T04:58:13Z"
+      "pushed_at": "2026-12-10T04:57:01Z"
     },
     {
       "full_name": "metasequoiaime/msime",
@@ -6771,7 +6771,7 @@
         "ios"
       ],
       "language": "Rust",
-      "stars": 1602,
+      "stars": 1612,
       "forks": 127,
       "license": "GPL-3.0",
       "archived": false,
@@ -6824,8 +6824,8 @@
         "swift"
       ],
       "language": "Swift",
-      "stars": 1594,
-      "forks": 111,
+      "stars": 1598,
+      "forks": 112,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-12-07T02:31:04Z"
@@ -6854,8 +6854,8 @@
         "swiftui"
       ],
       "language": "Swift",
-      "stars": 1529,
-      "forks": 65,
+      "stars": 1532,
+      "forks": 66,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-12-08T09:56:16Z"
@@ -6883,11 +6883,11 @@
         "vm"
       ],
       "language": "C",
-      "stars": 1529,
-      "forks": 255,
+      "stars": 1532,
+      "forks": 256,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-10-20T15:55:50Z"
+      "pushed_at": "2026-12-09T09:54:37Z"
     },
     {
       "full_name": "LunarBar-app/LunarBar",
@@ -6912,7 +6912,7 @@
         "swift"
       ],
       "language": "Swift",
-      "stars": 1528,
+      "stars": 1529,
       "forks": 79,
       "license": "MIT",
       "archived": false,
@@ -6936,11 +6936,11 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 1518,
-      "forks": 65,
+      "stars": 1519,
+      "forks": 66,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-11-24T03:25:23Z"
+      "pushed_at": "2026-12-09T07:58:37Z"
     },
     {
       "full_name": "rsyncOSX/RsyncUI",
@@ -6967,8 +6967,8 @@
         "swiftui"
       ],
       "language": "Swift",
-      "stars": 1516,
-      "forks": 39,
+      "stars": 1518,
+      "forks": 40,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-12-08T07:05:00Z"
@@ -6988,7 +6988,7 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 1488,
+      "stars": 1489,
       "forks": 80,
       "license": "GPL-3.0",
       "archived": false,
@@ -7013,11 +7013,11 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 1474,
-      "forks": 126,
+      "stars": 1478,
+      "forks": 127,
       "license": "LGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-11-22T15:15:06Z"
+      "pushed_at": "2026-12-10T04:56:07Z"
     },
     {
       "full_name": "mactools-app/MacTools",
@@ -7042,7 +7042,7 @@
         "swiftui"
       ],
       "language": "Swift",
-      "stars": 1463,
+      "stars": 1465,
       "forks": 86,
       "license": "GPL-3.0",
       "archived": false,
@@ -7097,7 +7097,7 @@
         "teleprompter"
       ],
       "language": "Swift",
-      "stars": 1404,
+      "stars": 1405,
       "forks": 112,
       "license": "MIT",
       "archived": false,
@@ -7161,10 +7161,10 @@
       ],
       "language": "Rust",
       "stars": 1397,
-      "forks": 85,
+      "forks": 86,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T14:18:35Z"
+      "pushed_at": "2026-12-09T07:53:55Z"
     },
     {
       "full_name": "xykong/flux-markdown",
@@ -7191,11 +7191,11 @@
         "mermaid"
       ],
       "language": "Swift",
-      "stars": 1380,
+      "stars": 1383,
       "forks": 42,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-05T10:55:17Z"
+      "pushed_at": "2026-12-10T04:44:26Z"
     },
     {
       "full_name": "kohii/smoothcsv3",
@@ -7221,7 +7221,7 @@
         "tauri"
       ],
       "language": "",
-      "stars": 1379,
+      "stars": 1381,
       "forks": 20,
       "license": "",
       "archived": false,
@@ -7270,11 +7270,11 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 1272,
+      "stars": 1273,
       "forks": 126,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T19:22:37Z"
+      "pushed_at": "2026-12-09T16:40:13Z"
     },
     {
       "full_name": "sumimakito/Mac-Duo",
@@ -7303,7 +7303,7 @@
         "menubarapp"
       ],
       "language": "Swift",
-      "stars": 1242,
+      "stars": 1244,
       "forks": 87,
       "license": "Apache-2.0",
       "archived": false,
@@ -7334,7 +7334,7 @@
         "swiftui"
       ],
       "language": "Swift",
-      "stars": 1212,
+      "stars": 1214,
       "forks": 98,
       "license": "GPL-3.0",
       "archived": false,
@@ -7361,7 +7361,7 @@
         "swiftui"
       ],
       "language": "Swift",
-      "stars": 1172,
+      "stars": 1174,
       "forks": 52,
       "license": "AGPL-3.0",
       "archived": false,
@@ -7382,11 +7382,11 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 1172,
+      "stars": 1173,
       "forks": 33,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-05T07:04:17Z"
+      "pushed_at": "2026-12-10T01:17:03Z"
     },
     {
       "full_name": "dgurkaynak/Penc",
@@ -7417,6 +7417,38 @@
       "pushed_at": "2025-01-20T16:58:53Z"
     },
     {
+      "full_name": "FuJacob/cotabby",
+      "name": "cotabby",
+      "owner": "FuJacob",
+      "avatar": "https://avatars.githubusercontent.com/u/141651335?v=4",
+      "icon": "icons/FuJacob__cotabby.png",
+      "url": "https://github.com/FuJacob/cotabby",
+      "homepage": "https://cotabby.app",
+      "description": "Cotabby is local AI autocomplete for your entire Mac. Open source. On device. Everywhere you type.",
+      "category": "ai",
+      "tags": [
+        "Menu Bar",
+        "AI",
+        "Swift"
+      ],
+      "topics": [
+        "ai",
+        "autocomplete",
+        "cotabby",
+        "cotypist",
+        "llama",
+        "llama-cpp",
+        "local-ai",
+        "macos"
+      ],
+      "language": "Swift",
+      "stars": 1155,
+      "forks": 92,
+      "license": "AGPL-3.0",
+      "archived": false,
+      "pushed_at": "2026-12-10T01:07:16Z"
+    },
+    {
       "full_name": "realskyrin/capcap",
       "name": "capcap",
       "owner": "realskyrin",
@@ -7444,43 +7476,11 @@
         "menu-bar-app"
       ],
       "language": "Swift",
-      "stars": 1153,
+      "stars": 1152,
       "forks": 99,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-11-30T16:38:28Z"
-    },
-    {
-      "full_name": "FuJacob/cotabby",
-      "name": "cotabby",
-      "owner": "FuJacob",
-      "avatar": "https://avatars.githubusercontent.com/u/141651335?v=4",
-      "icon": "icons/FuJacob__cotabby.png",
-      "url": "https://github.com/FuJacob/cotabby",
-      "homepage": "https://cotabby.app",
-      "description": "Cotabby is local AI autocomplete for your entire Mac. Open source. On device. Everywhere you type.",
-      "category": "ai",
-      "tags": [
-        "Menu Bar",
-        "AI",
-        "Swift"
-      ],
-      "topics": [
-        "ai",
-        "autocomplete",
-        "cotabby",
-        "cotypist",
-        "llama",
-        "llama-cpp",
-        "local-ai",
-        "macos"
-      ],
-      "language": "Swift",
-      "stars": 1150,
-      "forks": 92,
-      "license": "AGPL-3.0",
-      "archived": false,
-      "pushed_at": "2026-12-06T21:28:10Z"
+      "pushed_at": "2026-12-09T11:33:42Z"
     },
     {
       "full_name": "lab421/forel",
@@ -7498,7 +7498,7 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 1117,
+      "stars": 1122,
       "forks": 64,
       "license": "GPL-3.0",
       "archived": false,
@@ -7520,7 +7520,7 @@
       ],
       "topics": [],
       "language": "Rust",
-      "stars": 1101,
+      "stars": 1102,
       "forks": 35,
       "license": "MIT",
       "archived": false,
@@ -7585,8 +7585,8 @@
         "thock"
       ],
       "language": "Swift",
-      "stars": 1089,
-      "forks": 69,
+      "stars": 1094,
+      "forks": 70,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-11-29T03:34:04Z"
@@ -7619,7 +7619,7 @@
         "cli"
       ],
       "language": "",
-      "stars": 1074,
+      "stars": 1075,
       "forks": 53,
       "license": "",
       "archived": false,
@@ -7654,7 +7654,7 @@
         "menubar"
       ],
       "language": "Swift",
-      "stars": 1052,
+      "stars": 1054,
       "forks": 73,
       "license": "MIT",
       "archived": false,
@@ -7708,8 +7708,8 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 1016,
-      "forks": 96,
+      "stars": 1020,
+      "forks": 98,
       "license": "Apache-2.0",
       "archived": false,
       "pushed_at": "2026-12-08T15:14:06Z"
@@ -7730,7 +7730,7 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 1015,
+      "stars": 1014,
       "forks": 36,
       "license": "LGPL-2.1",
       "archived": false,
@@ -7789,7 +7789,7 @@
         "macos-app"
       ],
       "language": "Swift",
-      "stars": 961,
+      "stars": 964,
       "forks": 39,
       "license": "MIT",
       "archived": false,
@@ -7878,7 +7878,7 @@
         "pin-apps"
       ],
       "language": "Swift",
-      "stars": 926,
+      "stars": 929,
       "forks": 57,
       "license": "GPL-3.0",
       "archived": false,
@@ -7907,32 +7907,11 @@
         "swift"
       ],
       "language": "Swift",
-      "stars": 895,
-      "forks": 74,
+      "stars": 896,
+      "forks": 75,
       "license": "AGPL-3.0",
       "archived": false,
       "pushed_at": "2026-10-20T06:25:53Z"
-    },
-    {
-      "full_name": "bylinxx/MacCalendar",
-      "name": "MacCalendar",
-      "owner": "bylinxx",
-      "avatar": "https://avatars.githubusercontent.com/u/5483144?v=4",
-      "icon": "icons/bylinxx__MacCalendar.png",
-      "url": "https://github.com/bylinxx/MacCalendar",
-      "homepage": "",
-      "description": "完全免费&开源的小而美 macOS 菜单栏日历App(带小组件)，支持中国农历、节假日、放假安排、系统日程、个性化配置等",
-      "category": "system",
-      "tags": [
-        "Swift"
-      ],
-      "topics": [],
-      "language": "Swift",
-      "stars": 886,
-      "forks": 52,
-      "license": "",
-      "archived": false,
-      "pushed_at": "2026-12-08T02:14:23Z"
     },
     {
       "full_name": "ganeshmshetty/openclip",
@@ -7962,11 +7941,32 @@
         "macos"
       ],
       "language": "Swift",
-      "stars": 878,
+      "stars": 890,
       "forks": 56,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T18:19:22Z"
+      "pushed_at": "2026-12-10T04:01:16Z"
+    },
+    {
+      "full_name": "bylinxx/MacCalendar",
+      "name": "MacCalendar",
+      "owner": "bylinxx",
+      "avatar": "https://avatars.githubusercontent.com/u/5483144?v=4",
+      "icon": "icons/bylinxx__MacCalendar.png",
+      "url": "https://github.com/bylinxx/MacCalendar",
+      "homepage": "",
+      "description": "完全免费&开源的小而美 macOS 菜单栏日历App(带小组件)，支持中国农历、节假日、放假安排、系统日程、个性化配置等",
+      "category": "system",
+      "tags": [
+        "Swift"
+      ],
+      "topics": [],
+      "language": "Swift",
+      "stars": 887,
+      "forks": 52,
+      "license": "",
+      "archived": false,
+      "pushed_at": "2026-12-08T02:14:23Z"
     },
     {
       "full_name": "storytold/texturecraft",
@@ -7983,11 +7983,11 @@
       ],
       "topics": [],
       "language": "Rust",
-      "stars": 875,
-      "forks": 359,
+      "stars": 881,
+      "forks": 362,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-08T11:09:20Z"
+      "pushed_at": "2026-12-10T05:00:01Z"
     },
     {
       "full_name": "AndreaKevinGuo/LaunchNow",
@@ -8005,7 +8005,7 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 856,
+      "stars": 857,
       "forks": 52,
       "license": "GPL-3.0",
       "archived": false,
@@ -8070,32 +8070,11 @@
         "parakeet"
       ],
       "language": "Swift",
-      "stars": 835,
+      "stars": 837,
       "forks": 104,
       "license": "",
       "archived": false,
       "pushed_at": "2026-12-04T20:55:38Z"
-    },
-    {
-      "full_name": "egoist/mygo-cloudmusic",
-      "name": "mygo-cloudmusic",
-      "owner": "egoist",
-      "avatar": "https://avatars.githubusercontent.com/u/8784712?v=4",
-      "icon": "",
-      "url": "https://github.com/egoist/mygo-cloudmusic",
-      "homepage": "music.egoist.dev",
-      "description": "MyGo 云音乐 - 第三方网易云音乐原生客户端",
-      "category": "system",
-      "tags": [
-        "Archived"
-      ],
-      "topics": [],
-      "language": "",
-      "stars": 810,
-      "forks": 457,
-      "license": "",
-      "archived": true,
-      "pushed_at": "2026-12-04T09:57:01Z"
     },
     {
       "full_name": "thsnkhn/harbor",
@@ -8123,11 +8102,32 @@
         "youtube-downloader"
       ],
       "language": "Swift",
-      "stars": 803,
-      "forks": 33,
+      "stars": 813,
+      "forks": 34,
       "license": "GPL-3.0",
       "archived": false,
       "pushed_at": "2026-12-08T15:38:55Z"
+    },
+    {
+      "full_name": "egoist/mygo-cloudmusic",
+      "name": "mygo-cloudmusic",
+      "owner": "egoist",
+      "avatar": "https://avatars.githubusercontent.com/u/8784712?v=4",
+      "icon": "",
+      "url": "https://github.com/egoist/mygo-cloudmusic",
+      "homepage": "music.egoist.dev",
+      "description": "MyGo 云音乐 - 第三方网易云音乐原生客户端",
+      "category": "system",
+      "tags": [
+        "Archived"
+      ],
+      "topics": [],
+      "language": "",
+      "stars": 811,
+      "forks": 460,
+      "license": "",
+      "archived": true,
+      "pushed_at": "2026-12-04T09:57:01Z"
     },
     {
       "full_name": "fluffypony/yojam",
@@ -8144,7 +8144,7 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 799,
+      "stars": 800,
       "forks": 409,
       "license": "BSD-3-Clause",
       "archived": false,
@@ -8176,11 +8176,44 @@
         "pipeline"
       ],
       "language": "Swift",
-      "stars": 795,
+      "stars": 796,
       "forks": 52,
       "license": "GPL-3.0",
       "archived": false,
       "pushed_at": "2026-12-07T06:41:33Z"
+    },
+    {
+      "full_name": "MMFoundation/OhMyShot",
+      "name": "OhMyShot",
+      "owner": "MMFoundation",
+      "avatar": "https://avatars.githubusercontent.com/u/334147233?v=4",
+      "icon": "",
+      "url": "https://github.com/MMFoundation/OhMyShot",
+      "homepage": "https://www.ohmyshot.org/",
+      "description": "A native macOS capture tool: screenshots, recordings, annotation, pins and on-device OCR, built to cost nothing while it waits in the menu bar. Apple silicon, macOS 26+.",
+      "category": "capture",
+      "tags": [
+        "Menu Bar",
+        "Capture",
+        "SwiftUI",
+        "Swift"
+      ],
+      "topics": [
+        "annotation",
+        "apple-silicon",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "ocr",
+        "screen-capture",
+        "screen-recording"
+      ],
+      "language": "Swift",
+      "stars": 784,
+      "forks": 52,
+      "license": "GPL-3.0",
+      "archived": false,
+      "pushed_at": "2026-12-10T04:12:09Z"
     },
     {
       "full_name": "mikekazakov/nimble-commander",
@@ -8242,44 +8275,11 @@
         "macos"
       ],
       "language": "JavaScript",
-      "stars": 759,
+      "stars": 758,
       "forks": 39,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T18:28:53Z"
-    },
-    {
-      "full_name": "MMFoundation/OhMyShot",
-      "name": "OhMyShot",
-      "owner": "MMFoundation",
-      "avatar": "https://avatars.githubusercontent.com/u/334147233?v=4",
-      "icon": "",
-      "url": "https://github.com/MMFoundation/OhMyShot",
-      "homepage": "https://www.ohmyshot.org/",
-      "description": "A native macOS capture tool: screenshots, recordings, annotation, pins and on-device OCR, built to cost nothing while it waits in the menu bar. Apple silicon, macOS 26+.",
-      "category": "capture",
-      "tags": [
-        "Menu Bar",
-        "Capture",
-        "SwiftUI",
-        "Swift"
-      ],
-      "topics": [
-        "annotation",
-        "apple-silicon",
-        "macos",
-        "macos-app",
-        "menu-bar",
-        "ocr",
-        "screen-capture",
-        "screen-recording"
-      ],
-      "language": "Swift",
-      "stars": 751,
-      "forks": 47,
-      "license": "GPL-3.0",
-      "archived": false,
-      "pushed_at": "2026-12-08T17:31:25Z"
+      "pushed_at": "2026-12-09T21:52:36Z"
     },
     {
       "full_name": "flock-php/flock",
@@ -8307,11 +8307,11 @@
         "laravel-herd-alternative"
       ],
       "language": "Go",
-      "stars": 732,
+      "stars": 736,
       "forks": 80,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-05T21:19:09Z"
+      "pushed_at": "2026-12-09T07:43:31Z"
     },
     {
       "full_name": "jpomykala/NotchPrompter",
@@ -8338,7 +8338,7 @@
         "video"
       ],
       "language": "HTML",
-      "stars": 724,
+      "stars": 725,
       "forks": 46,
       "license": "",
       "archived": false,
@@ -8402,7 +8402,7 @@
         "window-manager"
       ],
       "language": "Swift",
-      "stars": 703,
+      "stars": 704,
       "forks": 39,
       "license": "GPL-3.0",
       "archived": false,
@@ -8437,7 +8437,7 @@
         "itunes"
       ],
       "language": "Swift",
-      "stars": 702,
+      "stars": 701,
       "forks": 47,
       "license": "MIT",
       "archived": false,
@@ -8464,7 +8464,7 @@
         "superisland"
       ],
       "language": "Swift",
-      "stars": 690,
+      "stars": 691,
       "forks": 63,
       "license": "",
       "archived": false,
@@ -8499,11 +8499,40 @@
         "openwrt"
       ],
       "language": "C#",
-      "stars": 678,
+      "stars": 680,
       "forks": 32,
       "license": "GPL-3.0",
       "archived": false,
       "pushed_at": "2026-12-07T17:43:49Z"
+    },
+    {
+      "full_name": "pablopunk/SwiftShift",
+      "name": "SwiftShift",
+      "owner": "pablopunk",
+      "avatar": "https://avatars.githubusercontent.com/u/4324982?v=4",
+      "icon": "icons/pablopunk__SwiftShift.png",
+      "url": "https://github.com/pablopunk/SwiftShift",
+      "homepage": "https://swiftshift.app",
+      "description": "Sweet window management for macOS",
+      "category": "packages",
+      "tags": [
+        "Windows",
+        "Swift"
+      ],
+      "topics": [
+        "accessibility",
+        "app",
+        "appstore",
+        "bettertouchtool",
+        "mac",
+        "macos"
+      ],
+      "language": "Swift",
+      "stars": 675,
+      "forks": 37,
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-12-08T21:51:14Z"
     },
     {
       "full_name": "nickustinov/itsytv-macos",
@@ -8529,40 +8558,11 @@
         "tvos"
       ],
       "language": "Swift",
-      "stars": 675,
+      "stars": 674,
       "forks": 31,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-11-30T09:36:20Z"
-    },
-    {
-      "full_name": "pablopunk/SwiftShift",
-      "name": "SwiftShift",
-      "owner": "pablopunk",
-      "avatar": "https://avatars.githubusercontent.com/u/4324982?v=4",
-      "icon": "icons/pablopunk__SwiftShift.png",
-      "url": "https://github.com/pablopunk/SwiftShift",
-      "homepage": "https://swiftshift.app",
-      "description": "Sweet window management for macOS",
-      "category": "packages",
-      "tags": [
-        "Windows",
-        "Swift"
-      ],
-      "topics": [
-        "accessibility",
-        "app",
-        "appstore",
-        "bettertouchtool",
-        "mac",
-        "macos"
-      ],
-      "language": "Swift",
-      "stars": 673,
-      "forks": 37,
-      "license": "MIT",
-      "archived": false,
-      "pushed_at": "2026-12-08T21:51:14Z"
+      "pushed_at": "2026-12-09T16:29:25Z"
     },
     {
       "full_name": "Bengerthelorf/macIconChanger",
@@ -8593,7 +8593,7 @@
         "sparkle"
       ],
       "language": "Swift",
-      "stars": 670,
+      "stars": 671,
       "forks": 18,
       "license": "MIT",
       "archived": false,
@@ -8616,7 +8616,7 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 668,
+      "stars": 669,
       "forks": 51,
       "license": "",
       "archived": false,
@@ -8639,7 +8639,7 @@
         "disk-analyzer"
       ],
       "language": "Swift",
-      "stars": 664,
+      "stars": 665,
       "forks": 25,
       "license": "GPL-3.0",
       "archived": false,
@@ -8660,11 +8660,11 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 663,
+      "stars": 664,
       "forks": 22,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-10-24T14:01:45Z"
+      "pushed_at": "2026-12-09T18:24:54Z"
     },
     {
       "full_name": "oomol-lab/LockIME",
@@ -8693,11 +8693,11 @@
         "menu-bar"
       ],
       "language": "Swift",
-      "stars": 632,
+      "stars": 635,
       "forks": 24,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-05T01:16:45Z"
+      "pushed_at": "2026-12-09T10:01:16Z"
     },
     {
       "full_name": "johnbean393/KeyType",
@@ -8787,7 +8787,7 @@
         "productivity"
       ],
       "language": "Swift",
-      "stars": 551,
+      "stars": 552,
       "forks": 25,
       "license": "MIT",
       "archived": false,
@@ -8822,7 +8822,7 @@
         "macos"
       ],
       "language": "Swift",
-      "stars": 547,
+      "stars": 548,
       "forks": 67,
       "license": "",
       "archived": false,
@@ -8855,11 +8855,32 @@
         "lx-music"
       ],
       "language": "Swift",
-      "stars": 541,
-      "forks": 35,
+      "stars": 543,
+      "forks": 36,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T08:02:24Z"
+      "pushed_at": "2026-12-09T07:30:35Z"
+    },
+    {
+      "full_name": "storytold/materialcraft",
+      "name": "materialcraft",
+      "owner": "storytold",
+      "avatar": "https://avatars.githubusercontent.com/u/76897702?v=4",
+      "icon": "",
+      "url": "https://github.com/storytold/materialcraft",
+      "homepage": "https://getartcraft.com/apps/materialcraft",
+      "description": "MaterialCraft: An open-source, node-based material designer written from scratch in pure Rust",
+      "category": "system",
+      "tags": [
+        "Rust"
+      ],
+      "topics": [],
+      "language": "Rust",
+      "stars": 543,
+      "forks": 274,
+      "license": "Apache-2.0",
+      "archived": false,
+      "pushed_at": "2026-12-09T17:39:10Z"
     },
     {
       "full_name": "homielab/mountmate",
@@ -8897,6 +8918,37 @@
       "pushed_at": "2026-12-08T02:29:50Z"
     },
     {
+      "full_name": "byrencheema/airstats",
+      "name": "airstats",
+      "owner": "byrencheema",
+      "avatar": "https://avatars.githubusercontent.com/u/88304113?v=4",
+      "icon": "icons/byrencheema__airstats.png",
+      "url": "https://github.com/byrencheema/airstats",
+      "homepage": "https://airstats.app",
+      "description": "A menu bar system monitor for macOS. CPU, memory, GPU, network, disk, battery and thermals at 0.046% CPU.",
+      "category": "menubar",
+      "tags": [
+        "Menu Bar",
+        "Monitoring",
+        "SwiftUI",
+        "Swift"
+      ],
+      "topics": [
+        "appkit",
+        "macos",
+        "menu-bar",
+        "swift",
+        "swiftui",
+        "system-monitor"
+      ],
+      "language": "Swift",
+      "stars": 539,
+      "forks": 27,
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-11-21T23:58:54Z"
+    },
+    {
       "full_name": "kageroumado/adrafinil",
       "name": "adrafinil",
       "owner": "kageroumado",
@@ -8923,41 +8975,10 @@
       ],
       "language": "Swift",
       "stars": 537,
-      "forks": 30,
+      "forks": 31,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-12-01T18:53:06Z"
-    },
-    {
-      "full_name": "byrencheema/airstats",
-      "name": "airstats",
-      "owner": "byrencheema",
-      "avatar": "https://avatars.githubusercontent.com/u/88304113?v=4",
-      "icon": "icons/byrencheema__airstats.png",
-      "url": "https://github.com/byrencheema/airstats",
-      "homepage": "https://airstats.app",
-      "description": "A menu bar system monitor for macOS. CPU, memory, GPU, network, disk, battery and thermals at 0.046% CPU.",
-      "category": "menubar",
-      "tags": [
-        "Menu Bar",
-        "Monitoring",
-        "SwiftUI",
-        "Swift"
-      ],
-      "topics": [
-        "appkit",
-        "macos",
-        "menu-bar",
-        "swift",
-        "swiftui",
-        "system-monitor"
-      ],
-      "language": "Swift",
-      "stars": 537,
-      "forks": 27,
-      "license": "MIT",
-      "archived": false,
-      "pushed_at": "2026-11-21T23:58:54Z"
     },
     {
       "full_name": "FuzzyIdeas/StartupFolder",
@@ -8988,27 +9009,6 @@
       "pushed_at": "2026-11-29T20:55:12Z"
     },
     {
-      "full_name": "storytold/materialcraft",
-      "name": "materialcraft",
-      "owner": "storytold",
-      "avatar": "https://avatars.githubusercontent.com/u/76897702?v=4",
-      "icon": "",
-      "url": "https://github.com/storytold/materialcraft",
-      "homepage": "https://getartcraft.com/apps/materialcraft",
-      "description": "MaterialCraft: An open-source, node-based material designer written from scratch in pure Rust",
-      "category": "system",
-      "tags": [
-        "Rust"
-      ],
-      "topics": [],
-      "language": "Rust",
-      "stars": 535,
-      "forks": 273,
-      "license": "Apache-2.0",
-      "archived": false,
-      "pushed_at": "2026-12-08T13:47:21Z"
-    },
-    {
       "full_name": "razzant/claudexor",
       "name": "claudexor",
       "owner": "razzant",
@@ -9035,11 +9035,11 @@
         "codex"
       ],
       "language": "TypeScript",
-      "stars": 534,
-      "forks": 61,
+      "stars": 535,
+      "forks": 62,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T22:46:25Z"
+      "pushed_at": "2026-12-09T21:17:42Z"
     },
     {
       "full_name": "crissNb/Dynamic-Island-Sketchybar",
@@ -9090,29 +9090,7 @@
       "forks": 79,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-03T19:08:02Z"
-    },
-    {
-      "full_name": "FuzzyIdeas/MusicDecoy",
-      "name": "MusicDecoy",
-      "owner": "FuzzyIdeas",
-      "avatar": "https://avatars.githubusercontent.com/u/75470790?v=4",
-      "icon": "icons/FuzzyIdeas__MusicDecoy.png",
-      "url": "https://github.com/FuzzyIdeas/MusicDecoy",
-      "homepage": "",
-      "description": "No description on GitHub — open the repository to see what it does.",
-      "category": "media",
-      "tags": [
-        "Audio",
-        "Objective-C"
-      ],
-      "topics": [],
-      "language": "Objective-C",
-      "stars": 514,
-      "forks": 13,
-      "license": "GPL-3.0",
-      "archived": false,
-      "pushed_at": "2026-11-10T09:00:26Z"
+      "pushed_at": "2026-12-09T06:21:54Z"
     },
     {
       "full_name": "GeorgeEnglezos/Scrcpy-GUI",
@@ -9141,11 +9119,56 @@
         "scrcpygui"
       ],
       "language": "Dart",
-      "stars": 514,
+      "stars": 515,
       "forks": 24,
       "license": "AGPL-3.0",
       "archived": false,
       "pushed_at": "2026-12-02T15:01:24Z"
+    },
+    {
+      "full_name": "FuzzyIdeas/MusicDecoy",
+      "name": "MusicDecoy",
+      "owner": "FuzzyIdeas",
+      "avatar": "https://avatars.githubusercontent.com/u/75470790?v=4",
+      "icon": "icons/FuzzyIdeas__MusicDecoy.png",
+      "url": "https://github.com/FuzzyIdeas/MusicDecoy",
+      "homepage": "",
+      "description": "No description on GitHub — open the repository to see what it does.",
+      "category": "media",
+      "tags": [
+        "Audio",
+        "Objective-C"
+      ],
+      "topics": [],
+      "language": "Objective-C",
+      "stars": 514,
+      "forks": 13,
+      "license": "GPL-3.0",
+      "archived": false,
+      "pushed_at": "2026-11-10T09:00:26Z"
+    },
+    {
+      "full_name": "mbezruchko/Snowhush",
+      "name": "Snowhush",
+      "owner": "mbezruchko",
+      "avatar": "https://avatars.githubusercontent.com/u/45275402?v=4",
+      "icon": "icons/mbezruchko__Snowhush.png",
+      "url": "https://github.com/mbezruchko/Snowhush",
+      "homepage": "https://snowhush.app",
+      "description": "Snow, autumn leaves, rain or cherry blossom on your Mac, Windows or Linux desktop. It settles on your windows and parts under your cursor.",
+      "category": "input",
+      "tags": [
+        "Mouse",
+        "Cross-platform",
+        "Rust"
+      ],
+      "topics": [],
+      "language": "Rust",
+      "stars": 508,
+      "forks": 76,
+      "license": "",
+      "archived": false,
+      "pushed_at": "2026-12-09T15:26:37Z"
     },
     {
       "full_name": "anges244/evie",
@@ -9174,29 +9197,6 @@
       "license": "MIT",
       "archived": false,
       "pushed_at": "2022-12-09T15:19:45Z"
-    },
-    {
-      "full_name": "mbezruchko/Snowhush",
-      "name": "Snowhush",
-      "owner": "mbezruchko",
-      "avatar": "https://avatars.githubusercontent.com/u/45275402?v=4",
-      "icon": "icons/mbezruchko__Snowhush.png",
-      "url": "https://github.com/mbezruchko/Snowhush",
-      "homepage": "https://snowhush.app",
-      "description": "Snow, autumn leaves, rain or cherry blossom on your Mac, Windows or Linux desktop. It settles on your windows and parts under your cursor.",
-      "category": "input",
-      "tags": [
-        "Mouse",
-        "Cross-platform",
-        "Rust"
-      ],
-      "topics": [],
-      "language": "Rust",
-      "stars": 495,
-      "forks": 75,
-      "license": "",
-      "archived": false,
-      "pushed_at": "2026-12-08T23:15:03Z"
     },
     {
       "full_name": "lifedever/TaskTick",
@@ -9283,7 +9283,7 @@
         "on-device"
       ],
       "language": "Swift",
-      "stars": 490,
+      "stars": 491,
       "forks": 37,
       "license": "MIT",
       "archived": false,
@@ -9340,6 +9340,34 @@
       "pushed_at": "2026-10-11T17:42:31Z"
     },
     {
+      "full_name": "fanbuz/codesucker",
+      "name": "codesucker",
+      "owner": "fanbuz",
+      "avatar": "https://avatars.githubusercontent.com/u/118787336?v=4",
+      "icon": "icons/fanbuz__codesucker.svg",
+      "url": "https://github.com/fanbuz/codesucker",
+      "homepage": "",
+      "description": "拖入项目，生成 60 页软著源程序文档。离线抽取、注释清洗、自动排版，导出前先帮你过一遍审查——代码不出本机。",
+      "category": "system",
+      "tags": [
+        "Electron",
+        "TypeScript"
+      ],
+      "topics": [
+        "docx",
+        "electron",
+        "offline-first",
+        "ruanzhu",
+        "software-copyright"
+      ],
+      "language": "TypeScript",
+      "stars": 481,
+      "forks": 91,
+      "license": "Apache-2.0",
+      "archived": false,
+      "pushed_at": "2026-12-08T12:24:39Z"
+    },
+    {
       "full_name": "hainguyents13/mechvibes",
       "name": "mechvibes",
       "owner": "hainguyents13",
@@ -9365,39 +9393,11 @@
         "switch"
       ],
       "language": "Rust",
-      "stars": 478,
-      "forks": 46,
+      "stars": 479,
+      "forks": 48,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T05:44:11Z"
-    },
-    {
-      "full_name": "fanbuz/codesucker",
-      "name": "codesucker",
-      "owner": "fanbuz",
-      "avatar": "https://avatars.githubusercontent.com/u/118787336?v=4",
-      "icon": "icons/fanbuz__codesucker.svg",
-      "url": "https://github.com/fanbuz/codesucker",
-      "homepage": "",
-      "description": "拖入项目，生成 60 页软著源程序文档。离线抽取、注释清洗、自动排版，导出前先帮你过一遍审查——代码不出本机。",
-      "category": "system",
-      "tags": [
-        "Electron",
-        "TypeScript"
-      ],
-      "topics": [
-        "docx",
-        "electron",
-        "offline-first",
-        "ruanzhu",
-        "software-copyright"
-      ],
-      "language": "TypeScript",
-      "stars": 475,
-      "forks": 91,
-      "license": "Apache-2.0",
-      "archived": false,
-      "pushed_at": "2026-12-08T12:24:39Z"
+      "pushed_at": "2026-12-09T14:46:59Z"
     },
     {
       "full_name": "h3pdesign/Neon-Vision-Editor",
@@ -9431,29 +9431,7 @@
       "forks": 29,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-08T23:05:49Z"
-    },
-    {
-      "full_name": "lifedever/health-tick-release",
-      "name": "health-tick-release",
-      "owner": "lifedever",
-      "avatar": "https://avatars.githubusercontent.com/u/3143306?v=4",
-      "icon": "icons/lifedever__health-tick-release.svg",
-      "url": "https://github.com/lifedever/health-tick-release",
-      "homepage": "http://www.lifedever.com/health-tick-release/",
-      "description": "HealthTick - macOS Menu Bar Sedentary Reminder Tool",
-      "category": "focus",
-      "tags": [
-        "Menu Bar",
-        "Swift"
-      ],
-      "topics": [],
-      "language": "Swift",
-      "stars": 468,
-      "forks": 30,
-      "license": "GPL-3.0",
-      "archived": false,
-      "pushed_at": "2026-09-14T10:32:02Z"
+      "pushed_at": "2026-12-10T02:22:51Z"
     },
     {
       "full_name": "james-see/ltx-video-mac",
@@ -9481,35 +9459,33 @@
         "mac-native"
       ],
       "language": "Swift",
-      "stars": 468,
+      "stars": 470,
       "forks": 63,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-11-14T02:14:36Z"
     },
     {
-      "full_name": "celve/Peninsula",
-      "name": "Peninsula",
-      "owner": "celve",
-      "avatar": "https://avatars.githubusercontent.com/u/95223577?v=4",
-      "icon": "icons/celve__Peninsula.png",
-      "url": "https://github.com/celve/Peninsula",
-      "homepage": "",
-      "description": "Dynamic Peninsula for macOS, focusing on window switching, notifications, and file storage.",
-      "category": "windows",
+      "full_name": "lifedever/health-tick-release",
+      "name": "health-tick-release",
+      "owner": "lifedever",
+      "avatar": "https://avatars.githubusercontent.com/u/3143306?v=4",
+      "icon": "icons/lifedever__health-tick-release.svg",
+      "url": "https://github.com/lifedever/health-tick-release",
+      "homepage": "http://www.lifedever.com/health-tick-release/",
+      "description": "HealthTick - macOS Menu Bar Sedentary Reminder Tool",
+      "category": "focus",
       "tags": [
-        "Windows",
-        "Files",
-        "Notifications",
+        "Menu Bar",
         "Swift"
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 457,
-      "forks": 7,
+      "stars": 469,
+      "forks": 30,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2025-10-10T07:50:39Z"
+      "pushed_at": "2026-09-14T10:32:02Z"
     },
     {
       "full_name": "nickustinov/itsypad-macos",
@@ -9536,11 +9512,35 @@
         "swift"
       ],
       "language": "Swift",
-      "stars": 454,
+      "stars": 457,
       "forks": 15,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-12-03T09:43:48Z"
+    },
+    {
+      "full_name": "celve/Peninsula",
+      "name": "Peninsula",
+      "owner": "celve",
+      "avatar": "https://avatars.githubusercontent.com/u/95223577?v=4",
+      "icon": "icons/celve__Peninsula.png",
+      "url": "https://github.com/celve/Peninsula",
+      "homepage": "",
+      "description": "Dynamic Peninsula for macOS, focusing on window switching, notifications, and file storage.",
+      "category": "windows",
+      "tags": [
+        "Windows",
+        "Files",
+        "Notifications",
+        "Swift"
+      ],
+      "topics": [],
+      "language": "Swift",
+      "stars": 457,
+      "forks": 7,
+      "license": "GPL-3.0",
+      "archived": false,
+      "pushed_at": "2025-10-10T07:50:39Z"
     },
     {
       "full_name": "marta-file-manager/marta-issues",
@@ -9570,28 +9570,6 @@
       "pushed_at": "2021-07-24T06:58:16Z"
     },
     {
-      "full_name": "cshariq/Sapphire",
-      "name": "Sapphire",
-      "owner": "cshariq",
-      "avatar": "https://avatars.githubusercontent.com/u/134816402?v=4",
-      "icon": "icons/cshariq__Sapphire.png",
-      "url": "https://github.com/cshariq/Sapphire",
-      "homepage": "https://sapphire-app.tech",
-      "description": "The all in one mac app that redefines the notch",
-      "category": "notch",
-      "tags": [
-        "Notch",
-        "Swift"
-      ],
-      "topics": [],
-      "language": "Swift",
-      "stars": 439,
-      "forks": 81,
-      "license": "AGPL-3.0",
-      "archived": false,
-      "pushed_at": "2026-11-27T17:17:52Z"
-    },
-    {
       "full_name": "cristipufu/strata-files",
       "name": "strata-files",
       "owner": "cristipufu",
@@ -9619,11 +9597,33 @@
         "duplicate-finder"
       ],
       "language": "Swift",
-      "stars": 436,
-      "forks": 43,
+      "stars": 448,
+      "forks": 44,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-12-08T11:14:13Z"
+    },
+    {
+      "full_name": "cshariq/Sapphire",
+      "name": "Sapphire",
+      "owner": "cshariq",
+      "avatar": "https://avatars.githubusercontent.com/u/134816402?v=4",
+      "icon": "icons/cshariq__Sapphire.png",
+      "url": "https://github.com/cshariq/Sapphire",
+      "homepage": "https://sapphire-app.tech",
+      "description": "The all in one mac app that redefines the notch",
+      "category": "notch",
+      "tags": [
+        "Notch",
+        "Swift"
+      ],
+      "topics": [],
+      "language": "Swift",
+      "stars": 438,
+      "forks": 81,
+      "license": "AGPL-3.0",
+      "archived": false,
+      "pushed_at": "2026-11-27T17:17:52Z"
     },
     {
       "full_name": "f-is-h/Usage4Claude",
@@ -9654,7 +9654,7 @@
       ],
       "language": "Swift",
       "stars": 424,
-      "forks": 55,
+      "forks": 56,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-09-29T09:15:19Z"
@@ -9682,10 +9682,10 @@
       ],
       "language": "Swift",
       "stars": 422,
-      "forks": 48,
+      "forks": 49,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T18:57:39Z"
+      "pushed_at": "2026-12-10T02:45:21Z"
     },
     {
       "full_name": "137137137/OpenDisk",
@@ -9715,7 +9715,7 @@
       ],
       "language": "Swift",
       "stars": 413,
-      "forks": 24,
+      "forks": 25,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-12-04T13:27:12Z"
@@ -9751,7 +9751,7 @@
       "forks": 30,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T06:00:28Z"
+      "pushed_at": "2026-12-09T21:41:55Z"
     },
     {
       "full_name": "ZimengXiong/WinMux",
@@ -9824,7 +9824,7 @@
       ],
       "language": "Swift",
       "stars": 369,
-      "forks": 70,
+      "forks": 71,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-10-23T06:12:37Z"
@@ -9866,7 +9866,7 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 354,
+      "stars": 356,
       "forks": 43,
       "license": "",
       "archived": false,
@@ -9920,7 +9920,7 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 325,
+      "stars": 326,
       "forks": 21,
       "license": "GPL-3.0",
       "archived": false,
@@ -9979,11 +9979,11 @@
         "macos-utility"
       ],
       "language": "C#",
-      "stars": 313,
+      "stars": 316,
       "forks": 11,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T15:52:54Z"
+      "pushed_at": "2026-12-09T15:23:45Z"
     },
     {
       "full_name": "romankurnovskii/BrewMate",
@@ -10045,7 +10045,7 @@
       "forks": 11,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T10:39:41Z"
+      "pushed_at": "2026-12-09T10:51:58Z"
     },
     {
       "full_name": "Ender-Wang/EdgeMark",
@@ -10080,28 +10080,6 @@
       "pushed_at": "2026-12-06T12:51:25Z"
     },
     {
-      "full_name": "ivg-design/SidebarFavorites",
-      "name": "SidebarFavorites",
-      "owner": "ivg-design",
-      "avatar": "https://avatars.githubusercontent.com/u/44062706?v=4",
-      "icon": "icons/ivg-design__SidebarFavorites.png",
-      "url": "https://github.com/ivg-design/SidebarFavorites",
-      "homepage": "https://forge.mograph.life/apps/sidebarfavorites/",
-      "description": "Add custom folders to macOS Finder sidebar Favorites with custom SF Symbol icons",
-      "category": "files",
-      "tags": [
-        "Files",
-        "Swift"
-      ],
-      "topics": [],
-      "language": "Swift",
-      "stars": 288,
-      "forks": 11,
-      "license": "MIT",
-      "archived": false,
-      "pushed_at": "2026-11-15T11:00:53Z"
-    },
-    {
       "full_name": "pasrom/meeting-transcriber",
       "name": "meeting-transcriber",
       "owner": "pasrom",
@@ -10130,11 +10108,33 @@
         "ollama"
       ],
       "language": "Swift",
-      "stars": 286,
-      "forks": 84,
+      "stars": 289,
+      "forks": 85,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T07:15:21Z"
+      "pushed_at": "2026-12-09T20:30:50Z"
+    },
+    {
+      "full_name": "ivg-design/SidebarFavorites",
+      "name": "SidebarFavorites",
+      "owner": "ivg-design",
+      "avatar": "https://avatars.githubusercontent.com/u/44062706?v=4",
+      "icon": "icons/ivg-design__SidebarFavorites.png",
+      "url": "https://github.com/ivg-design/SidebarFavorites",
+      "homepage": "https://forge.mograph.life/apps/sidebarfavorites/",
+      "description": "Add custom folders to macOS Finder sidebar Favorites with custom SF Symbol icons",
+      "category": "files",
+      "tags": [
+        "Files",
+        "Swift"
+      ],
+      "topics": [],
+      "language": "Swift",
+      "stars": 288,
+      "forks": 11,
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-11-15T11:00:53Z"
     },
     {
       "full_name": "keytyapp/Keyty",
@@ -10170,26 +10170,37 @@
       "pushed_at": "2026-11-27T14:53:05Z"
     },
     {
-      "full_name": "altic-dev/PeekX",
-      "name": "PeekX",
-      "owner": "altic-dev",
-      "avatar": "https://avatars.githubusercontent.com/u/224717674?v=4",
-      "icon": "icons/altic-dev__PeekX.png",
-      "url": "https://github.com/altic-dev/PeekX",
-      "homepage": "",
-      "description": "Quick Look Extension for Folder Preview on macOS",
-      "category": "files",
+      "full_name": "thaw-app/Floe",
+      "name": "Floe",
+      "owner": "thaw-app",
+      "avatar": "https://avatars.githubusercontent.com/u/281780541?v=4",
+      "icon": "icons/thaw-app__Floe.png",
+      "url": "https://github.com/thaw-app/Floe",
+      "homepage": "https://www.getthaw.app/floe",
+      "description": "The open source launcher for macOS",
+      "category": "clipboard",
       "tags": [
-        "Files",
+        "Launcher",
+        "Clipboard",
+        "SwiftUI",
         "Swift"
       ],
-      "topics": [],
+      "topics": [
+        "app-launcher",
+        "bun",
+        "clipboard-manager",
+        "launcher",
+        "macos",
+        "macos-app",
+        "productivity",
+        "raycast"
+      ],
       "language": "Swift",
-      "stars": 265,
-      "forks": 13,
-      "license": "MIT",
+      "stars": 266,
+      "forks": 10,
+      "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2025-11-19T21:27:49Z"
+      "pushed_at": "2026-12-09T07:40:51Z"
     },
     {
       "full_name": "momenbasel/purefence",
@@ -10220,33 +10231,55 @@
         "lulu-alternative"
       ],
       "language": "Swift",
-      "stars": 264,
+      "stars": 266,
       "forks": 15,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-11-27T02:03:01Z"
     },
     {
-      "full_name": "thaw-app/Floe",
-      "name": "Floe",
-      "owner": "thaw-app",
-      "avatar": "https://avatars.githubusercontent.com/u/281780541?v=4",
-      "icon": "icons/thaw-app__Floe.png",
-      "url": "https://github.com/thaw-app/Floe",
-      "homepage": "https://www.getthaw.app/floe",
-      "description": "The open source launcher for macOS",
-      "category": "launchers",
+      "full_name": "altic-dev/PeekX",
+      "name": "PeekX",
+      "owner": "altic-dev",
+      "avatar": "https://avatars.githubusercontent.com/u/224717674?v=4",
+      "icon": "icons/altic-dev__PeekX.png",
+      "url": "https://github.com/altic-dev/PeekX",
+      "homepage": "",
+      "description": "Quick Look Extension for Folder Preview on macOS",
+      "category": "files",
       "tags": [
-        "Launcher",
+        "Files",
         "Swift"
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 263,
-      "forks": 9,
-      "license": "AGPL-3.0",
+      "stars": 265,
+      "forks": 13,
+      "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T13:36:33Z"
+      "pushed_at": "2025-11-19T21:27:49Z"
+    },
+    {
+      "full_name": "writronic/MaCursor",
+      "name": "MaCursor",
+      "owner": "writronic",
+      "avatar": "https://avatars.githubusercontent.com/u/222517685?v=4",
+      "icon": "icons/writronic__MaCursor.png",
+      "url": "https://github.com/writronic/MaCursor",
+      "homepage": "https://writronic.com/macursor/",
+      "description": "Cursor Control for macOS",
+      "category": "input",
+      "tags": [
+        "Mouse",
+        "Swift"
+      ],
+      "topics": [],
+      "language": "Swift",
+      "stars": 262,
+      "forks": 14,
+      "license": "GPL-3.0",
+      "archived": false,
+      "pushed_at": "2026-11-28T05:53:44Z"
     },
     {
       "full_name": "Wunderlandmedia/HotkeyClash",
@@ -10281,28 +10314,6 @@
       "pushed_at": "2026-11-26T16:50:31Z"
     },
     {
-      "full_name": "writronic/MaCursor",
-      "name": "MaCursor",
-      "owner": "writronic",
-      "avatar": "https://avatars.githubusercontent.com/u/222517685?v=4",
-      "icon": "icons/writronic__MaCursor.png",
-      "url": "https://github.com/writronic/MaCursor",
-      "homepage": "https://writronic.com/macursor/",
-      "description": "Cursor Control for macOS",
-      "category": "input",
-      "tags": [
-        "Mouse",
-        "Swift"
-      ],
-      "topics": [],
-      "language": "Swift",
-      "stars": 258,
-      "forks": 14,
-      "license": "GPL-3.0",
-      "archived": false,
-      "pushed_at": "2026-11-28T05:53:44Z"
-    },
-    {
       "full_name": "nico81/iContainer",
       "name": "iContainer",
       "owner": "nico81",
@@ -10327,8 +10338,8 @@
         "swiftui"
       ],
       "language": "Swift",
-      "stars": 256,
-      "forks": 8,
+      "stars": 258,
+      "forks": 9,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-12-08T19:12:10Z"
@@ -10453,35 +10464,11 @@
       ],
       "topics": [],
       "language": "Swift",
-      "stars": 220,
+      "stars": 221,
       "forks": 10,
       "license": "Apache-2.0",
       "archived": false,
       "pushed_at": "2026-11-19T00:23:24Z"
-    },
-    {
-      "full_name": "FuzzyIdeas/IsThereNet",
-      "name": "IsThereNet",
-      "owner": "FuzzyIdeas",
-      "avatar": "https://avatars.githubusercontent.com/u/75470790?v=4",
-      "icon": "icons/FuzzyIdeas__IsThereNet.png",
-      "url": "https://github.com/FuzzyIdeas/IsThereNet",
-      "homepage": "https://lowtechguys.com/istherenet/",
-      "description": "See when your internet disconnects.. and reconnects",
-      "category": "system",
-      "tags": [
-        "Swift"
-      ],
-      "topics": [
-        "internet",
-        "macos"
-      ],
-      "language": "Swift",
-      "stars": 213,
-      "forks": 12,
-      "license": "GPL-3.0",
-      "archived": false,
-      "pushed_at": "2026-12-05T10:03:42Z"
     },
     {
       "full_name": "Punshnut/macos-launchy",
@@ -10508,11 +10495,35 @@
         "utility"
       ],
       "language": "Swift",
-      "stars": 213,
+      "stars": 214,
       "forks": 13,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-07T05:08:55Z"
+      "pushed_at": "2026-12-09T11:20:55Z"
+    },
+    {
+      "full_name": "FuzzyIdeas/IsThereNet",
+      "name": "IsThereNet",
+      "owner": "FuzzyIdeas",
+      "avatar": "https://avatars.githubusercontent.com/u/75470790?v=4",
+      "icon": "icons/FuzzyIdeas__IsThereNet.png",
+      "url": "https://github.com/FuzzyIdeas/IsThereNet",
+      "homepage": "https://lowtechguys.com/istherenet/",
+      "description": "See when your internet disconnects.. and reconnects",
+      "category": "system",
+      "tags": [
+        "Swift"
+      ],
+      "topics": [
+        "internet",
+        "macos"
+      ],
+      "language": "Swift",
+      "stars": 213,
+      "forks": 12,
+      "license": "GPL-3.0",
+      "archived": false,
+      "pushed_at": "2026-12-05T10:03:42Z"
     },
     {
       "full_name": "helson-lin/FanBar",
@@ -10539,11 +10550,11 @@
         "swiftui"
       ],
       "language": "Swift",
-      "stars": 211,
-      "forks": 15,
+      "stars": 212,
+      "forks": 16,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T13:28:30Z"
+      "pushed_at": "2026-12-09T15:08:45Z"
     },
     {
       "full_name": "x0054/MKS",
@@ -10674,7 +10685,7 @@
         "apple-ads"
       ],
       "language": "Swift",
-      "stars": 200,
+      "stars": 201,
       "forks": 32,
       "license": "MIT",
       "archived": false,
@@ -10709,11 +10720,33 @@
         "gemini-cli"
       ],
       "language": "Swift",
-      "stars": 196,
+      "stars": 197,
       "forks": 21,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T12:12:37Z"
+      "pushed_at": "2026-12-09T12:37:20Z"
+    },
+    {
+      "full_name": "ad-repo/nullplayer",
+      "name": "nullplayer",
+      "owner": "ad-repo",
+      "avatar": "https://avatars.githubusercontent.com/u/100006906?v=4",
+      "icon": "icons/ad-repo__nullplayer.png",
+      "url": "https://github.com/ad-repo/nullplayer",
+      "homepage": "https://nullplayer.fyi",
+      "description": "NullPlayer is a free open source macOS media player with some unique features",
+      "category": "media",
+      "tags": [
+        "Video",
+        "Swift"
+      ],
+      "topics": [],
+      "language": "Swift",
+      "stars": 189,
+      "forks": 17,
+      "license": "",
+      "archived": false,
+      "pushed_at": "2026-12-10T02:07:10Z"
     },
     {
       "full_name": "jaywcjlove/key-clicker",
@@ -10747,28 +10780,6 @@
       "license": "",
       "archived": false,
       "pushed_at": "2026-11-26T06:44:58Z"
-    },
-    {
-      "full_name": "ad-repo/nullplayer",
-      "name": "nullplayer",
-      "owner": "ad-repo",
-      "avatar": "https://avatars.githubusercontent.com/u/100006906?v=4",
-      "icon": "icons/ad-repo__nullplayer.png",
-      "url": "https://github.com/ad-repo/nullplayer",
-      "homepage": "https://nullplayer.fyi",
-      "description": "NullPlayer is a free open source macOS media player with some unique features",
-      "category": "media",
-      "tags": [
-        "Video",
-        "Swift"
-      ],
-      "topics": [],
-      "language": "Swift",
-      "stars": 188,
-      "forks": 17,
-      "license": "",
-      "archived": false,
-      "pushed_at": "2026-12-08T22:26:58Z"
     },
     {
       "full_name": "antonyshakirov/hop",
@@ -10831,7 +10842,7 @@
         "typescript"
       ],
       "language": "TypeScript",
-      "stars": 182,
+      "stars": 181,
       "forks": 26,
       "license": "",
       "archived": false,
@@ -10897,7 +10908,7 @@
       "forks": 9,
       "license": "",
       "archived": false,
-      "pushed_at": "2026-12-07T15:26:51Z"
+      "pushed_at": "2026-12-09T15:54:59Z"
     },
     {
       "full_name": "yelog/SnapTraTranslator",
@@ -10960,35 +10971,6 @@
       "pushed_at": "2025-12-04T21:56:12Z"
     },
     {
-      "full_name": "macnev2013/macSCP",
-      "name": "macSCP",
-      "owner": "macnev2013",
-      "avatar": "https://avatars.githubusercontent.com/u/13847870?v=4",
-      "icon": "icons/macnev2013__macSCP.png",
-      "url": "https://github.com/macnev2013/macSCP",
-      "homepage": "",
-      "description": "MacSCP is software that allows storing the details of your remote server and connect to it securely. A great alternative to Putty and WinSCP for MacOS.",
-      "category": "system",
-      "tags": [
-        "Swift"
-      ],
-      "topics": [
-        "macos",
-        "macscp",
-        "ssh",
-        "ssh-client",
-        "ssh-client-for-mac",
-        "winscp-alternative-for-mac",
-        "winscp-for-mac"
-      ],
-      "language": "Swift",
-      "stars": 148,
-      "forks": 18,
-      "license": "CC0-1.0",
-      "archived": false,
-      "pushed_at": "2026-03-30T17:26:37Z"
-    },
-    {
       "full_name": "migsilva89/imark",
       "name": "imark",
       "owner": "migsilva89",
@@ -11017,11 +10999,40 @@
         "markdown-editor"
       ],
       "language": "Swift",
-      "stars": 146,
+      "stars": 149,
       "forks": 12,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-11-29T13:46:01Z"
+    },
+    {
+      "full_name": "macnev2013/macSCP",
+      "name": "macSCP",
+      "owner": "macnev2013",
+      "avatar": "https://avatars.githubusercontent.com/u/13847870?v=4",
+      "icon": "icons/macnev2013__macSCP.png",
+      "url": "https://github.com/macnev2013/macSCP",
+      "homepage": "",
+      "description": "MacSCP is software that allows storing the details of your remote server and connect to it securely. A great alternative to Putty and WinSCP for MacOS.",
+      "category": "system",
+      "tags": [
+        "Swift"
+      ],
+      "topics": [
+        "macos",
+        "macscp",
+        "ssh",
+        "ssh-client",
+        "ssh-client-for-mac",
+        "winscp-alternative-for-mac",
+        "winscp-for-mac"
+      ],
+      "language": "Swift",
+      "stars": 149,
+      "forks": 18,
+      "license": "CC0-1.0",
+      "archived": false,
+      "pushed_at": "2026-03-30T17:26:37Z"
     },
     {
       "full_name": "GeiserX/VPN-Bypass",
@@ -11115,29 +11126,6 @@
       "pushed_at": "2026-08-31T00:46:07Z"
     },
     {
-      "full_name": "Lakr233/NotchNotification",
-      "name": "NotchNotification",
-      "owner": "Lakr233",
-      "avatar": "https://avatars.githubusercontent.com/u/25259084?v=4",
-      "icon": "",
-      "url": "https://github.com/Lakr233/NotchNotification",
-      "homepage": "",
-      "description": "Display Notification Inside Mac's Notch.",
-      "category": "notch",
-      "tags": [
-        "Notch",
-        "Notifications",
-        "Swift"
-      ],
-      "topics": [],
-      "language": "Swift",
-      "stars": 119,
-      "forks": 8,
-      "license": "MIT",
-      "archived": false,
-      "pushed_at": "2026-05-18T17:51:07Z"
-    },
-    {
       "full_name": "noahelhadedy/double-shot",
       "name": "double-shot",
       "owner": "noahelhadedy",
@@ -11164,11 +11152,34 @@
         "swiftui"
       ],
       "language": "Swift",
-      "stars": 118,
+      "stars": 120,
       "forks": 13,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-11-01T09:34:07Z"
+    },
+    {
+      "full_name": "Lakr233/NotchNotification",
+      "name": "NotchNotification",
+      "owner": "Lakr233",
+      "avatar": "https://avatars.githubusercontent.com/u/25259084?v=4",
+      "icon": "",
+      "url": "https://github.com/Lakr233/NotchNotification",
+      "homepage": "",
+      "description": "Display Notification Inside Mac's Notch.",
+      "category": "notch",
+      "tags": [
+        "Notch",
+        "Notifications",
+        "Swift"
+      ],
+      "topics": [],
+      "language": "Swift",
+      "stars": 119,
+      "forks": 8,
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-05-18T17:51:07Z"
     },
     {
       "full_name": "khan-umirzakoff/Mole-GUI",
@@ -11197,8 +11208,8 @@
         "gui"
       ],
       "language": "Swift",
-      "stars": 117,
-      "forks": 7,
+      "stars": 118,
+      "forks": 8,
       "license": "GPL-3.0",
       "archived": false,
       "pushed_at": "2026-12-08T02:55:09Z"
@@ -11229,8 +11240,8 @@
         "fskit"
       ],
       "language": "Swift",
-      "stars": 110,
-      "forks": 11,
+      "stars": 111,
+      "forks": 10,
       "license": "",
       "archived": false,
       "pushed_at": "2026-11-06T23:25:33Z"
@@ -11255,7 +11266,7 @@
       "forks": 1,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-05T06:55:32Z"
+      "pushed_at": "2026-12-09T11:29:36Z"
     },
     {
       "full_name": "nickustinov/itsypin-macos",
@@ -11281,11 +11292,33 @@
         "wkwebview"
       ],
       "language": "Swift",
-      "stars": 107,
+      "stars": 108,
       "forks": 8,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T11:45:05Z"
+      "pushed_at": "2026-12-09T16:29:22Z"
+    },
+    {
+      "full_name": "teddychan/ice-2-macos",
+      "name": "ice-2-macos",
+      "owner": "teddychan",
+      "avatar": "https://avatars.githubusercontent.com/u/1013507?v=4",
+      "icon": "icons/teddychan__ice-2-macos.png",
+      "url": "https://github.com/teddychan/ice-2-macos",
+      "homepage": "https://icemenubar.app",
+      "description": "Powerful menu bar manager for macOS",
+      "category": "menubar",
+      "tags": [
+        "Menu Bar",
+        "Swift"
+      ],
+      "topics": [],
+      "language": "Swift",
+      "stars": 107,
+      "forks": 16,
+      "license": "",
+      "archived": false,
+      "pushed_at": "2026-12-09T05:17:07Z"
     },
     {
       "full_name": "ihazgithub/TopOff",
@@ -11350,32 +11383,10 @@
       ],
       "language": "Swift",
       "stars": 106,
-      "forks": 6,
+      "forks": 7,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-11-25T16:33:30Z"
-    },
-    {
-      "full_name": "teddychan/ice-2-macos",
-      "name": "ice-2-macos",
-      "owner": "teddychan",
-      "avatar": "https://avatars.githubusercontent.com/u/1013507?v=4",
-      "icon": "icons/teddychan__ice-2-macos.png",
-      "url": "https://github.com/teddychan/ice-2-macos",
-      "homepage": "https://icemenubar.app",
-      "description": "Powerful menu bar manager for macOS",
-      "category": "menubar",
-      "tags": [
-        "Menu Bar",
-        "Swift"
-      ],
-      "topics": [],
-      "language": "Swift",
-      "stars": 103,
-      "forks": 14,
-      "license": "",
-      "archived": false,
-      "pushed_at": "2026-12-08T17:06:25Z"
     },
     {
       "full_name": "ezzy1630/Downright",
@@ -11405,11 +11416,11 @@
         "markdown-editor"
       ],
       "language": "Swift",
-      "stars": 101,
+      "stars": 102,
       "forks": 4,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T15:31:29Z"
+      "pushed_at": "2026-12-10T04:21:45Z"
     },
     {
       "full_name": "pantafive/fader",
@@ -11444,7 +11455,7 @@
       "forks": 7,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-03T12:11:41Z"
+      "pushed_at": "2026-12-09T22:25:47Z"
     },
     {
       "full_name": "potatoQi/LumaRing",
@@ -11472,7 +11483,7 @@
         "swift"
       ],
       "language": "Swift",
-      "stars": 93,
+      "stars": 94,
       "forks": 6,
       "license": "MIT",
       "archived": false,
@@ -11511,7 +11522,7 @@
       "forks": 10,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T16:16:37Z"
+      "pushed_at": "2026-12-09T21:25:06Z"
     },
     {
       "full_name": "FuzzyIdeas/ZoomHider",
@@ -11533,40 +11544,6 @@
       "license": "GPL-3.0",
       "archived": false,
       "pushed_at": "2026-12-05T08:04:28Z"
-    },
-    {
-      "full_name": "pinchen147/PageFlow",
-      "name": "PageFlow",
-      "owner": "pinchen147",
-      "avatar": "https://avatars.githubusercontent.com/u/95527399?v=4",
-      "icon": "icons/pinchen147__PageFlow.png",
-      "url": "https://github.com/pinchen147/PageFlow",
-      "homepage": "https://pageflow.pinchen.me/",
-      "description": "Free, open-source native macOS PDF reader and Markdown editor. Distraction-free reading, annotation and live-preview writing.",
-      "category": "reading",
-      "tags": [
-        "Markdown",
-        "Editor",
-        "Reading",
-        "Focus",
-        "Swift"
-      ],
-      "topics": [
-        "live-preview",
-        "macos",
-        "markdown-editor",
-        "offline",
-        "open-source",
-        "pdf-annotation",
-        "pdf-reader",
-        "swift"
-      ],
-      "language": "Swift",
-      "stars": 78,
-      "forks": 6,
-      "license": "Apache-2.0",
-      "archived": false,
-      "pushed_at": "2026-11-28T00:40:34Z"
     },
     {
       "full_name": "VGEAREN/Stockbar",
@@ -11596,11 +11573,45 @@
         "swift"
       ],
       "language": "Swift",
-      "stars": 76,
+      "stars": 80,
       "forks": 13,
       "license": "",
       "archived": false,
       "pushed_at": "2026-11-21T04:48:28Z"
+    },
+    {
+      "full_name": "pinchen147/PageFlow",
+      "name": "PageFlow",
+      "owner": "pinchen147",
+      "avatar": "https://avatars.githubusercontent.com/u/95527399?v=4",
+      "icon": "icons/pinchen147__PageFlow.png",
+      "url": "https://github.com/pinchen147/PageFlow",
+      "homepage": "https://pageflow.pinchen.me/",
+      "description": "Free, open-source native macOS PDF reader and Markdown editor. Distraction-free reading, annotation and live-preview writing.",
+      "category": "reading",
+      "tags": [
+        "Markdown",
+        "Editor",
+        "Reading",
+        "Focus",
+        "Swift"
+      ],
+      "topics": [
+        "live-preview",
+        "macos",
+        "markdown-editor",
+        "offline",
+        "open-source",
+        "pdf-annotation",
+        "pdf-reader",
+        "swift"
+      ],
+      "language": "Swift",
+      "stars": 79,
+      "forks": 6,
+      "license": "Apache-2.0",
+      "archived": false,
+      "pushed_at": "2026-11-28T00:40:34Z"
     },
     {
       "full_name": "denzam/SystemEQ-for-Mac",
@@ -11632,7 +11643,7 @@
       "forks": 4,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T16:43:40Z"
+      "pushed_at": "2026-12-09T18:58:25Z"
     },
     {
       "full_name": "TheAcharya/MarkerData",
@@ -11642,7 +11653,7 @@
       "icon": "icons/TheAcharya__MarkerData.png",
       "url": "https://github.com/TheAcharya/MarkerData",
       "homepage": "https://markerdata.theacharya.co",
-      "description": "The avant-garde Marker extraction application crafted for Final Cut Pro",
+      "description": "The avant-garde marker extraction application crafted for Final Cut Pro",
       "category": "capture",
       "tags": [
         "Video",
@@ -11665,7 +11676,7 @@
       "forks": 3,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-06T06:32:18Z"
+      "pushed_at": "2026-12-10T04:47:25Z"
     },
     {
       "full_name": "henrywang/Berthly",
@@ -11749,11 +11760,11 @@
         "proofreading"
       ],
       "language": "Swift",
-      "stars": 64,
+      "stars": 67,
       "forks": 5,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-08T09:58:34Z"
+      "pushed_at": "2026-12-09T13:39:06Z"
     },
     {
       "full_name": "sallliisa/Airwave",
@@ -11829,7 +11840,7 @@
       "forks": 1,
       "license": "",
       "archived": false,
-      "pushed_at": "2026-12-08T19:37:56Z"
+      "pushed_at": "2026-12-09T14:06:30Z"
     },
     {
       "full_name": "Notchly/Notchly",
@@ -11924,7 +11935,7 @@
         "libvlc"
       ],
       "language": "C",
-      "stars": 55,
+      "stars": 58,
       "forks": 4,
       "license": "GPL-2.0",
       "archived": false,
@@ -12030,7 +12041,7 @@
       "forks": 6,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-09T00:45:35Z"
+      "pushed_at": "2026-12-10T03:30:58Z"
     },
     {
       "full_name": "mhuusko5/Gestr",
@@ -12108,7 +12119,7 @@
       "forks": 6,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T14:44:56Z"
+      "pushed_at": "2026-12-10T02:48:01Z"
     },
     {
       "full_name": "MR-TABATA/MrEditor",
@@ -12138,11 +12149,11 @@
         "logs"
       ],
       "language": "Swift",
-      "stars": 42,
+      "stars": 43,
       "forks": 8,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T14:29:51Z"
+      "pushed_at": "2026-12-09T16:49:48Z"
     },
     {
       "full_name": "FI-153/QuickNetStats",
@@ -12208,7 +12219,39 @@
       "forks": 1,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T15:06:45Z"
+      "pushed_at": "2026-12-09T14:24:51Z"
+    },
+    {
+      "full_name": "The-Veil-Foundation/veil-macos",
+      "name": "veil-macos",
+      "owner": "The-Veil-Foundation",
+      "avatar": "https://avatars.githubusercontent.com/u/344017276?v=4",
+      "icon": "icons/The-Veil-Foundation__veil-macos.png",
+      "url": "https://github.com/The-Veil-Foundation/veil-macos",
+      "homepage": "https://veil.faustyu.xyz/",
+      "description": "Native macOS VPN client for Xray-core and sing-box (VLESS, VMess, Trojan, Shadowsocks, Hysteria2, TUIC, WireGuard; Reality, TUN, routing) — SwiftUI",
+      "category": "network",
+      "tags": [
+        "Proxy",
+        "SwiftUI",
+        "Swift"
+      ],
+      "topics": [
+        "anytls",
+        "censorship-circumvention",
+        "hysteria2",
+        "macos",
+        "proxy",
+        "reality",
+        "shadowsocks",
+        "sing-box"
+      ],
+      "language": "Swift",
+      "stars": 40,
+      "forks": 6,
+      "license": "AGPL-3.0",
+      "archived": false,
+      "pushed_at": "2026-12-09T21:29:11Z"
     },
     {
       "full_name": "lifedever/TabFlick",
@@ -12237,38 +12280,6 @@
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-12-02T02:50:01Z"
-    },
-    {
-      "full_name": "The-Veil-Foundation/veil-macos",
-      "name": "veil-macos",
-      "owner": "The-Veil-Foundation",
-      "avatar": "https://avatars.githubusercontent.com/u/344017276?v=4",
-      "icon": "icons/The-Veil-Foundation__veil-macos.png",
-      "url": "https://github.com/The-Veil-Foundation/veil-macos",
-      "homepage": "https://veil.faustyu.xyz/",
-      "description": "Native macOS VPN client for Xray-core and sing-box (VLESS, VMess, Trojan, Shadowsocks, Hysteria2, TUIC, WireGuard; Reality, TUN, routing) — SwiftUI",
-      "category": "network",
-      "tags": [
-        "Proxy",
-        "SwiftUI",
-        "Swift"
-      ],
-      "topics": [
-        "anytls",
-        "censorship-circumvention",
-        "hysteria2",
-        "macos",
-        "proxy",
-        "reality",
-        "shadowsocks",
-        "sing-box"
-      ],
-      "language": "Swift",
-      "stars": 39,
-      "forks": 5,
-      "license": "AGPL-3.0",
-      "archived": false,
-      "pushed_at": "2026-12-07T09:49:51Z"
     },
     {
       "full_name": "chao-eng/CalmBar",
@@ -12376,7 +12387,7 @@
       "forks": 1,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-09T00:06:02Z"
+      "pushed_at": "2026-12-09T23:01:34Z"
     },
     {
       "full_name": "mamontov-design/Shatl",
@@ -12402,11 +12413,11 @@
         "torrent-client"
       ],
       "language": "Swift",
-      "stars": 29,
+      "stars": 30,
       "forks": 1,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-06T12:46:27Z"
+      "pushed_at": "2026-12-09T11:32:32Z"
     },
     {
       "full_name": "homielab/timemate",
@@ -12490,6 +12501,39 @@
       "pushed_at": "2026-11-16T16:55:25Z"
     },
     {
+      "full_name": "Croakieee/GlassOTP",
+      "name": "GlassOTP",
+      "owner": "Croakieee",
+      "avatar": "https://avatars.githubusercontent.com/u/71844595?v=4",
+      "icon": "icons/Croakieee__GlassOTP.png",
+      "url": "https://github.com/Croakieee/GlassOTP",
+      "homepage": "https://github.com/Croakieee",
+      "description": "Lightweight, offline 2FA authenticator for macOS that lives in your menu bar. TOTP, HOTP and Steam Guard codes, secrets in the Keychain, Touch ID protection, encrypted backups, and import…",
+      "category": "menubar",
+      "tags": [
+        "Menu Bar",
+        "Encryption",
+        "SwiftUI",
+        "Swift"
+      ],
+      "topics": [
+        "2fa",
+        "app",
+        "authentication",
+        "authenticator",
+        "authenticator-app",
+        "authenticator-desktop",
+        "hotp",
+        "macos"
+      ],
+      "language": "Swift",
+      "stars": 23,
+      "forks": 1,
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-11-22T22:09:02Z"
+    },
+    {
       "full_name": "shimoverse/openvoiceflow",
       "name": "openvoiceflow",
       "owner": "shimoverse",
@@ -12521,40 +12565,7 @@
       "forks": 2,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-06T23:12:15Z"
-    },
-    {
-      "full_name": "Croakieee/GlassOTP",
-      "name": "GlassOTP",
-      "owner": "Croakieee",
-      "avatar": "https://avatars.githubusercontent.com/u/71844595?v=4",
-      "icon": "icons/Croakieee__GlassOTP.png",
-      "url": "https://github.com/Croakieee/GlassOTP",
-      "homepage": "https://github.com/Croakieee",
-      "description": "Lightweight, offline 2FA authenticator for macOS that lives in your menu bar. TOTP, HOTP and Steam Guard codes, secrets in the Keychain, Touch ID protection, encrypted backups, and import…",
-      "category": "menubar",
-      "tags": [
-        "Menu Bar",
-        "Encryption",
-        "SwiftUI",
-        "Swift"
-      ],
-      "topics": [
-        "2fa",
-        "app",
-        "authentication",
-        "authenticator",
-        "authenticator-app",
-        "authenticator-desktop",
-        "hotp",
-        "macos"
-      ],
-      "language": "Swift",
-      "stars": 22,
-      "forks": 1,
-      "license": "MIT",
-      "archived": false,
-      "pushed_at": "2026-11-22T22:09:02Z"
+      "pushed_at": "2026-12-09T20:01:31Z"
     },
     {
       "full_name": "acer51-doctom/macOS-Wallpapers",
@@ -12576,6 +12587,27 @@
       "license": "",
       "archived": false,
       "pushed_at": "2025-05-14T19:32:48Z"
+    },
+    {
+      "full_name": "rewhex/better-launchpad",
+      "name": "better-launchpad",
+      "owner": "rewhex",
+      "avatar": "https://avatars.githubusercontent.com/u/26175102?v=4",
+      "icon": "",
+      "url": "https://github.com/rewhex/better-launchpad",
+      "homepage": "",
+      "description": "A smarter, more customizable Launchpad for macOS with fast search.",
+      "category": "launchers",
+      "tags": [
+        "Launcher"
+      ],
+      "topics": [],
+      "language": "",
+      "stars": 21,
+      "forks": 0,
+      "license": "",
+      "archived": false,
+      "pushed_at": "2026-05-08T18:52:55Z"
     },
     {
       "full_name": "Gagan-Zeus/ZevLink",
@@ -12605,32 +12637,11 @@
         "cross-device"
       ],
       "language": "Kotlin",
-      "stars": 22,
+      "stars": 21,
       "forks": 2,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-11-29T06:19:04Z"
-    },
-    {
-      "full_name": "rewhex/better-launchpad",
-      "name": "better-launchpad",
-      "owner": "rewhex",
-      "avatar": "https://avatars.githubusercontent.com/u/26175102?v=4",
-      "icon": "",
-      "url": "https://github.com/rewhex/better-launchpad",
-      "homepage": "",
-      "description": "A smarter, more customizable Launchpad for macOS with fast search.",
-      "category": "launchers",
-      "tags": [
-        "Launcher"
-      ],
-      "topics": [],
-      "language": "",
-      "stars": 21,
-      "forks": 0,
-      "license": "",
-      "archived": false,
-      "pushed_at": "2026-05-08T18:52:55Z"
     },
     {
       "full_name": "xnucade/AloeNotch",
@@ -12721,7 +12732,7 @@
       ],
       "language": "Swift",
       "stars": 16,
-      "forks": 3,
+      "forks": 4,
       "license": "Apache-2.0",
       "archived": false,
       "pushed_at": "2026-11-27T21:29:01Z"
@@ -12793,7 +12804,7 @@
       "forks": 0,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-08T22:21:59Z"
+      "pushed_at": "2026-12-09T13:10:38Z"
     },
     {
       "full_name": "davidpraznik/Archivator",
@@ -12827,6 +12838,40 @@
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-10-29T11:27:57Z"
+    },
+    {
+      "full_name": "Yvsleyen00941/Rime",
+      "name": "Rime",
+      "owner": "Yvsleyen00941",
+      "avatar": "https://avatars.githubusercontent.com/u/215728035?v=4",
+      "icon": "icons/Yvsleyen00941__Rime.png",
+      "url": "https://github.com/Yvsleyen00941/Rime",
+      "homepage": "https://yorben.me/rime/",
+      "description": "A PDF reader for macOS where only the page is left: everything around it freezes over into frosted ice.",
+      "category": "reading",
+      "tags": [
+        "Markdown",
+        "Reading",
+        "Focus",
+        "SwiftUI",
+        "Swift"
+      ],
+      "topics": [
+        "desktop-app",
+        "distraction-free",
+        "ebook-reader",
+        "epub",
+        "focus",
+        "frosted-glass",
+        "lightweight",
+        "macos"
+      ],
+      "language": "Swift",
+      "stars": 13,
+      "forks": 0,
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-12-09T13:10:36Z"
     },
     {
       "full_name": "RadixIV/Mixio",
@@ -12881,40 +12926,6 @@
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-06-22T07:41:51Z"
-    },
-    {
-      "full_name": "Yvsleyen00941/Rime",
-      "name": "Rime",
-      "owner": "Yvsleyen00941",
-      "avatar": "https://avatars.githubusercontent.com/u/215728035?v=4",
-      "icon": "icons/Yvsleyen00941__Rime.png",
-      "url": "https://github.com/Yvsleyen00941/Rime",
-      "homepage": "https://yorben.me/rime/",
-      "description": "A PDF reader for macOS where only the page is left: everything around it freezes over into frosted ice.",
-      "category": "reading",
-      "tags": [
-        "Markdown",
-        "Reading",
-        "Focus",
-        "SwiftUI",
-        "Swift"
-      ],
-      "topics": [
-        "desktop-app",
-        "distraction-free",
-        "ebook-reader",
-        "epub",
-        "focus",
-        "frosted-glass",
-        "lightweight",
-        "macos"
-      ],
-      "language": "Swift",
-      "stars": 11,
-      "forks": 0,
-      "license": "MIT",
-      "archived": false,
-      "pushed_at": "2026-12-08T22:22:01Z"
     },
     {
       "full_name": "4202217/saundo",
@@ -13035,7 +13046,7 @@
       "forks": 1,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-03T20:23:05Z"
+      "pushed_at": "2026-12-09T20:05:37Z"
     },
     {
       "full_name": "kurama/mute",
@@ -13215,7 +13226,7 @@
       "forks": 0,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-11-21T15:22:41Z"
+      "pushed_at": "2026-12-09T15:12:12Z"
     },
     {
       "full_name": "LaluIman/Memo",
@@ -13360,7 +13371,7 @@
       "forks": 0,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-11-25T17:59:16Z"
+      "pushed_at": "2026-12-09T18:36:36Z"
     },
     {
       "full_name": "wizhut/kyori",
