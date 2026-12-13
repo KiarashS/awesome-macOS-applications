@@ -5,9 +5,9 @@
 
 **[Browse it as a macOS desktop →](https://kiarashs.github.io/awesome-macOS-applications/)**
 
-`453 apps` · `26 categories` · `69 tags` · `4,328,091 stars`
+`455 apps` · `26 categories` · `69 tags` · `4,328,113 stars`
 
-Last updated 2026-12-12. Nothing here is edited by hand: star a repo
+Last updated 2026-12-13. Nothing here is edited by hand: star a repo
 into the list and it shows up on the next run.
 
 ## Contents
@@ -19,10 +19,10 @@ into the list and it shows up on the next run.
 - 📸 [Screenshots & Recording](#cat-capture) (17)
 - ⬇️ [Downloads](#cat-downloads) (13)
 - 📚 [Reading & RSS](#cat-reading) (10)
-- • [Learning & Language](#cat-learning) (8)
+- • [Learning & Language](#cat-learning) (9)
 - ✨ [AI & LLM](#cat-ai) (55)
 - 🔍 [Launchers & Search](#cat-launchers) (13)
-- ⏱️ [Productivity & Focus](#cat-focus) (15)
+- ⏱️ [Productivity & Focus](#cat-focus) (16)
 - 🪟 [Window Management](#cat-windows) (18)
 - 📊 [Menu Bar](#cat-menubar) (34)
 - ⌨️ [Terminal & Shell](#cat-terminal) (9)
@@ -197,9 +197,9 @@ _Homebrew front-ends, App Store tooling and update checkers._
 _Virtual machines, emulators and containers._
 
 - **[ghostty](https://github.com/ghostty-org/ghostty)** — Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.  
-  <sub>★ 65,172 · ghostty-org · Zig · `Terminal` `Virtualization` `Cross-platform`</sub>
+  <sub>★ 65,173 · ghostty-org · Zig · `Terminal` `Virtualization` `Cross-platform`</sub>
 - **[UTM](https://github.com/utmapp/UTM)** — Virtual machines for iOS and macOS  
-  <sub>★ 37,300 · utmapp · Swift · `Virtualization` `iOS` `Swift`</sub>
+  <sub>★ 37,301 · utmapp · Swift · `Virtualization` `iOS` `Swift`</sub>
 - **[iTerm2](https://github.com/gnachman/iTerm2)** — ITerm2 is a terminal emulator for Mac OS X that does amazing things.  
   <sub>★ 18,368 · gnachman · Swift · `Terminal` `Virtualization` `Swift`</sub>
 - **[VirtualBuddy](https://github.com/insidegui/VirtualBuddy)** — Virtualize macOS 12 and later on Apple Silicon, VirtualBuddy is a virtual machine GUI for macOS M1, M2, M3, M4  
@@ -348,6 +348,8 @@ _Flashcards, spaced repetition, dictionaries and translation._
   <sub>★ 7 · Lunovei · `Keyboard`</sub>
 - **[LimbaKit](https://github.com/FuzzyIdeas/LimbaKit)** — Let the people who use your Mac app translate it into their language  
   <sub>★ 4 · FuzzyIdeas · Swift · `Swift`</sub>
+- **[Hup](https://github.com/Yvsleyen00941/Hup)** — A little study buddy who catches you doomscrolling and smashes the tab shut. Free for Mac and Windows.  
+  <sub>★ 3 · Yvsleyen00941 · JavaScript · `Menu Bar` `Focus` `Electron` `JavaScript`</sub>
 
 <a id="cat-ai"></a>
 
@@ -358,7 +360,7 @@ _Local and hosted models, assistants and speech tooling._
 - **[opencode](https://github.com/anomalyco/opencode)** — The open source coding agent.  
   <sub>★ 232,663 · anomalyco · TypeScript · `AI` `TypeScript`</sub>
 - **[cc-switch](https://github.com/farion1231/cc-switch)** — A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io  
-  <sub>★ 160,743 · farion1231 · Rust · `AI` `Tauri` `Cross-platform` `Rust`</sub>
+  <sub>★ 160,744 · farion1231 · Rust · `AI` `Tauri` `Cross-platform` `Rust`</sub>
 - **[OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — ~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted…  
   <sub>★ 93,722 · cheaper-inference · TypeScript · `AI` `Proxy` `Mouse` `Archive` `TypeScript`</sub>
 - **[AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)** — Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion…  
@@ -533,6 +535,8 @@ _Pomodoro timers, break reminders, boards and task tools._
   <sub>★ 29 · homielab · Swift · `Menu Bar` `Focus` `Swift`</sub>
 - **[Cockpit](https://github.com/Yvsleyen00941/Cockpit)** — Free daily dashboard for Mac and Windows: calendar, Notion tasks, the mail that needs a reply, music and portfolio in one window, around a day dial  
   <sub>★ 15 · Yvsleyen00941 · Swift · `Menu Bar` `Windows` `Tasks` `Audio` `Template` `Dashboard`</sub>
+- **[Veil](https://github.com/Yvsleyen00941/Veil)** — Free focus app for Mac: the whole screen freezes over, except the one or two apps you're working in. A free alternative to HazeOver.  
+  <sub>★ 9 · Yvsleyen00941 · Swift · `Menu Bar` `Windows` `Focus` `SwiftUI` `Swift`</sub>
 - **[mute](https://github.com/kurama/mute)** — A macOS menu bar app that automatically activates Do Not Disturb when your microphone or camera is in use.  
   <sub>★ 7 · kurama · Swift · `Menu Bar` `Focus` `SwiftUI` `Swift`</sub>
 
@@ -661,7 +665,7 @@ _Menu bar utilities and status item managers._
 _Shells, prompts, terminal emulators and CLI toys._
 
 - **[Mole](https://github.com/tw93/Mole)** — Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.  
-  <sub>★ 77,969 · tw93 · Shell · `Terminal` `Cleanup` `Shell`</sub>
+  <sub>★ 77,968 · tw93 · Shell · `Terminal` `Cleanup` `Shell`</sub>
 - **[tabby](https://github.com/Eugeny/tabby)** — A terminal for a more modern age  
   <sub>★ 75,834 · Eugeny · TypeScript · `Terminal` `TypeScript`</sub>
 - **[warp](https://github.com/warpdotdev/warp)** — Warp is an agentic development environment, born out of the terminal.  
@@ -722,7 +726,7 @@ _Proxies, VPNs, DNS switchers and network tooling._
 - **[clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev)** — A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience  
   <sub>★ 163,974 · clash-verge-rev · TypeScript · `Proxy` `Tauri` `Cross-platform` `TypeScript`</sub>
 - **[v2rayN](https://github.com/2dust/v2rayN)** — A GUI client for Windows, Linux and macOS, support Xray and sing-box and others  
-  <sub>★ 122,673 · 2dust · C# · `Proxy` `Cross-platform` `C#`</sub>
+  <sub>★ 122,674 · 2dust · C# · `Proxy` `Cross-platform` `C#`</sub>
 - **[SwitchHosts](https://github.com/oldj/SwitchHosts)** — Switch hosts quickly!  
   <sub>★ 27,550 · oldj · TypeScript · `Electron` `TypeScript`</sub>
 - **[clash-party](https://github.com/mihomo-party-org/clash-party)** — Electron: Another Mihomo GUI.  
@@ -751,7 +755,7 @@ _Second screens, screen sharing and controlling other devices._
 - **[BetterDisplay](https://github.com/waydabber/BetterDisplay)** — Unlock your displays on your Mac. Flexible HiDPI scaling, XDR/HDR extra brightness, virtual screens, DDC control, image adjustments, PIP/streaming, EDID override. More info -…  
   <sub>★ 34,930 · waydabber · `Video` `Display`</sub>
 - **[QtScrcpy](https://github.com/barry-ran/QtScrcpy)** — Android real-time display control software  
-  <sub>★ 33,267 · barry-ran · C++ · `Display` `C++`</sub>
+  <sub>★ 33,268 · barry-ran · C++ · `Display` `C++`</sub>
 - **[opendisplay](https://github.com/peetzweg/opendisplay)** — Turn any screen into a second monitor: use an iPhone, iPad, Android device or spare laptop as a true extended display for your Mac or Linux computer.  
   <sub>★ 6,885 · peetzweg · Rust · `Display` `Monitoring` `iOS` `Cross-platform` `Rust`</sub>
 - **[saundo](https://github.com/4202217/saundo)** — A pure-Go AirPlay 2 audio sender for Windows.  
@@ -872,7 +876,7 @@ _Video players, music apps and everything that makes noise._
 _Note taking, Markdown editors and knowledge bases._
 
 - **[zed](https://github.com/zed-industries/zed)** — Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.  
-  <sub>★ 96,689 · zed-industries · Rust · `RSS` `Editor` `Rust`</sub>
+  <sub>★ 96,690 · zed-industries · Rust · `RSS` `Editor` `Rust`</sub>
 - **[photocraft](https://github.com/storytold/photocraft)** — PhotoCraft: An open-source photo editor written from scratch in pure Rust  
   <sub>★ 84,282 · storytold · Rust · `Editor` `Rust`</sub>
 - **[drawio-desktop](https://github.com/jgraph/drawio-desktop)** — Official electron build of draw.io  
@@ -882,7 +886,7 @@ _Note taking, Markdown editors and knowledge bases._
 - **[tolaria](https://github.com/refactoringhq/tolaria)** — Desktop app to manage markdown knowledge bases  
   <sub>★ 20,713 · refactoringhq · TypeScript · `Markdown` `TypeScript`</sub>
 - **[lightcraft](https://github.com/storytold/lightcraft)** — LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust  
-  <sub>★ 16,939 · storytold · Rust · `Editor` `Rust`</sub>
+  <sub>★ 16,940 · storytold · Rust · `Editor` `Rust`</sub>
 - **[Zettlr](https://github.com/Zettlr/Zettlr)** — Your One-Stop Publication Workbench  
   <sub>★ 14,023 · Zettlr · TypeScript · `Markdown` `Reading` `Electron` `Cross-platform` `TypeScript`</sub>
 - **[vectorcraft](https://github.com/storytold/vectorcraft)** — VectorCraft: An open-source vector art tool written from scratch in pure Rust  
@@ -896,7 +900,7 @@ _Note taking, Markdown editors and knowledge bases._
 - **[MarkEdit](https://github.com/MarkEdit-app/MarkEdit)** — Just like TextEdit on Mac but dedicated to Markdown.  
   <sub>★ 6,105 · MarkEdit-app · Swift · `Markdown` `Editor` `Swift`</sub>
 - **[designcraft](https://github.com/storytold/designcraft)** — DesignCraft: An open-source page and layout design editor written from scratch in pure Rust  
-  <sub>★ 5,561 · storytold · Rust · `Editor` `Rust`</sub>
+  <sub>★ 5,562 · storytold · Rust · `Editor` `Rust`</sub>
 - **[markdown-preview](https://github.com/pluk-inc/markdown-preview)** — A simple Markdown viewer for reading .md files  
   <sub>★ 3,092 · pluk-inc · Odin · `Markdown` `Reading` `Files`</sub>
 - **[flux-markdown](https://github.com/xykong/flux-markdown)** — Markdown Preview Enhanced for macOS QuickLook  
@@ -990,7 +994,7 @@ _Things that help you ship: git, APIs, notebooks and IDE helpers._
 _Purely delightful, mostly useless, entirely worth installing._
 
 - **[BongoCat](https://github.com/ayangweb/BongoCat)** — A cross-platform interactive desktop pet: a cat that drums along with your keystrokes and mouse.  
-  <sub>★ 25,184 · ayangweb · Rust · `Fun` `Tauri` `Cross-platform` `Rust`</sub>
+  <sub>★ 25,185 · ayangweb · Rust · `Fun` `Tauri` `Cross-platform` `Rust`</sub>
 - **[Equinox](https://github.com/rlxone/Equinox)** — Create dynamic wallpapers for macOS.  
   <sub>★ 2,196 · rlxone · Swift · `Fun` `Swift`</sub>
 - **[WaifuX](https://github.com/jipika/WaifuX)** — Macos (mac) Wallhaven · MotionBG · Anime | 壁纸 · 动态壁纸 · 番剧  
@@ -1017,7 +1021,7 @@ _Purely delightful, mostly useless, entirely worth installing._
 _Cleaners, uninstallers, monitors and system tweaks._
 
 - **[craft-anything](https://github.com/storytold/craft-anything)** — Craft Anything: understand how any software works, and craft your own.  
-  <sub>★ 52,107 · storytold · Rust · `Rust`</sub>
+  <sub>★ 52,109 · storytold · Rust · `Rust`</sub>
 - **[etcher](https://github.com/balena-io/etcher)** — Flash OS images to SD cards & USB drives, safely and easily.  
   <sub>★ 34,872 · balena-io · TypeScript · `Cross-platform` `TypeScript`</sub>
 - **[solidcraft](https://github.com/tangency-labs/solidcraft)** — SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.  

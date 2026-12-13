@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-12T23:56:58Z",
+  "generated_at": "2026-12-13T00:01:55Z",
   "source": {
     "user": "KiarashS",
     "list": "app",
     "url": "https://github.com/stars/KiarashS/lists/app"
   },
   "totals": {
-    "apps": 453,
+    "apps": 455,
     "categories": 26,
     "tags": 69,
-    "stars": 4328091
+    "stars": 4328113
   },
   "categories": [
     {
@@ -74,7 +74,7 @@
       "icon": "graduate",
       "color": "#a3c93a",
       "blurb": "Flashcards, spaced repetition, dictionaries and translation.",
-      "count": 8
+      "count": 9
     },
     {
       "id": "ai",
@@ -98,7 +98,7 @@
       "icon": "timer",
       "color": "#ff453a",
       "blurb": "Pomodoro timers, break reminders, boards and task tools.",
-      "count": 15
+      "count": 16
     },
     {
       "id": "windows",
@@ -224,15 +224,15 @@
   "tags": [
     {
       "name": "Swift",
-      "count": 270
+      "count": 271
     },
     {
       "name": "SwiftUI",
-      "count": 102
+      "count": 103
     },
     {
       "name": "Menu Bar",
-      "count": 88
+      "count": 90
     },
     {
       "name": "AI",
@@ -283,11 +283,11 @@
       "count": 31
     },
     {
-      "name": "Notch",
-      "count": 25
+      "name": "Windows",
+      "count": 26
     },
     {
-      "name": "Windows",
+      "name": "Notch",
       "count": 25
     },
     {
@@ -296,7 +296,7 @@
     },
     {
       "name": "Electron",
-      "count": 23
+      "count": 24
     },
     {
       "name": "iOS",
@@ -347,6 +347,10 @@
       "count": 14
     },
     {
+      "name": "Focus",
+      "count": 14
+    },
+    {
       "name": "Notes",
       "count": 14
     },
@@ -355,12 +359,8 @@
       "count": 14
     },
     {
-      "name": "Focus",
-      "count": 12
-    },
-    {
       "name": "JavaScript",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Tauri",
@@ -582,7 +582,7 @@
         "hermes"
       ],
       "language": "Rust",
-      "stars": 160743,
+      "stars": 160744,
       "forks": 10461,
       "license": "MIT",
       "archived": false,
@@ -614,7 +614,7 @@
         "vmess"
       ],
       "language": "C#",
-      "stars": 122673,
+      "stars": 122674,
       "forks": 16497,
       "license": "GPL-3.0",
       "archived": false,
@@ -670,7 +670,7 @@
         "zed"
       ],
       "language": "Rust",
-      "stars": 96689,
+      "stars": 96690,
       "forks": 12124,
       "license": "",
       "archived": false,
@@ -767,7 +767,7 @@
       ],
       "language": "C",
       "stars": 80848,
-      "forks": 11565,
+      "forks": 11566,
       "license": "GPL-2.0",
       "archived": false,
       "pushed_at": "2026-12-12T00:50:06Z"
@@ -831,7 +831,7 @@
         "deepseek-harness"
       ],
       "language": "Shell",
-      "stars": 77969,
+      "stars": 77968,
       "forks": 2840,
       "license": "GPL-3.0",
       "archived": false,
@@ -895,7 +895,7 @@
       "forks": 5834,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-12T23:51:11Z"
+      "pushed_at": "2026-12-12T23:57:36Z"
     },
     {
       "full_name": "ghostty-org/ghostty",
@@ -914,7 +914,7 @@
       ],
       "topics": [],
       "language": "Zig",
-      "stars": 65172,
+      "stars": 65173,
       "forks": 4055,
       "license": "MIT",
       "archived": false,
@@ -1062,7 +1062,7 @@
       "forks": 5373,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-12T23:45:55Z"
+      "pushed_at": "2026-12-12T23:55:30Z"
     },
     {
       "full_name": "upscayl/upscayl",
@@ -1112,7 +1112,7 @@
       ],
       "topics": [],
       "language": "Rust",
-      "stars": 52107,
+      "stars": 52109,
       "forks": 10279,
       "license": "Apache-2.0",
       "archived": false,
@@ -1519,7 +1519,7 @@
         "virtual-machines"
       ],
       "language": "Swift",
-      "stars": 37300,
+      "stars": 37301,
       "forks": 1947,
       "license": "Apache-2.0",
       "archived": false,
@@ -1719,7 +1719,7 @@
         "qt"
       ],
       "language": "C++",
-      "stars": 33267,
+      "stars": 33268,
       "forks": 3940,
       "license": "Apache-2.0",
       "archived": false,
@@ -1843,7 +1843,7 @@
       "forks": 2744,
       "license": "",
       "archived": false,
-      "pushed_at": "2026-12-12T23:53:33Z"
+      "pushed_at": "2026-12-12T23:59:27Z"
     },
     {
       "full_name": "koodo-reader/koodo-reader",
@@ -2129,7 +2129,7 @@
         "pet"
       ],
       "language": "Rust",
-      "stars": 25184,
+      "stars": 25185,
       "forks": 1271,
       "license": "Apache-2.0",
       "archived": false,
@@ -2254,7 +2254,7 @@
       "forks": 8034,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-12T23:51:17Z"
+      "pushed_at": "2026-12-12T23:54:58Z"
     },
     {
       "full_name": "p0deje/Maccy",
@@ -2342,7 +2342,7 @@
       "forks": 3076,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-12T23:51:31Z"
+      "pushed_at": "2026-12-12T23:58:09Z"
     },
     {
       "full_name": "refactoringhq/tolaria",
@@ -2426,7 +2426,7 @@
       "forks": 7842,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-12T23:32:57Z"
+      "pushed_at": "2026-12-12T23:55:16Z"
     },
     {
       "full_name": "storytold/wordcraft",
@@ -2517,7 +2517,7 @@
         "rust"
       ],
       "language": "Rust",
-      "stars": 16939,
+      "stars": 16940,
       "forks": 6329,
       "license": "Apache-2.0",
       "archived": false,
@@ -3057,7 +3057,7 @@
       "forks": 487,
       "license": "",
       "archived": false,
-      "pushed_at": "2026-12-12T22:43:00Z"
+      "pushed_at": "2026-12-12T23:57:31Z"
     },
     {
       "full_name": "Ranchero-Software/NetNewsWire",
@@ -3251,7 +3251,7 @@
       "forks": 4831,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-12T20:53:12Z"
+      "pushed_at": "2026-12-12T23:55:18Z"
     },
     {
       "full_name": "insidegui/VirtualBuddy",
@@ -4361,7 +4361,7 @@
       "forks": 2107,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-12T23:14:48Z"
+      "pushed_at": "2026-12-12T23:57:28Z"
     },
     {
       "full_name": "feschber/lan-mouse",
@@ -4418,7 +4418,7 @@
         "rust"
       ],
       "language": "Rust",
-      "stars": 5561,
+      "stars": 5562,
       "forks": 3725,
       "license": "Apache-2.0",
       "archived": false,
@@ -12142,7 +12142,7 @@
       "forks": 6,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-12T23:46:29Z"
+      "pushed_at": "2026-12-12T23:52:42Z"
     },
     {
       "full_name": "nicojan/Chorus",
@@ -12488,7 +12488,7 @@
       "forks": 1,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-12T23:43:14Z"
+      "pushed_at": "2026-12-12T23:55:56Z"
     },
     {
       "full_name": "mamontov-design/Shatl",
@@ -13191,6 +13191,40 @@
       "pushed_at": "2026-12-08T07:35:13Z"
     },
     {
+      "full_name": "Yvsleyen00941/Veil",
+      "name": "Veil",
+      "owner": "Yvsleyen00941",
+      "avatar": "https://avatars.githubusercontent.com/u/215728035?v=4",
+      "icon": "icons/Yvsleyen00941__Veil.png",
+      "url": "https://github.com/Yvsleyen00941/Veil",
+      "homepage": "https://yorben.me/veil/",
+      "description": "Free focus app for Mac: the whole screen freezes over, except the one or two apps you're working in. A free alternative to HazeOver.",
+      "category": "focus",
+      "tags": [
+        "Menu Bar",
+        "Windows",
+        "Focus",
+        "SwiftUI",
+        "Swift"
+      ],
+      "topics": [
+        "appkit",
+        "deep-work",
+        "dim-windows",
+        "distraction-free",
+        "focus",
+        "focus-app",
+        "focus-mode",
+        "frosted-glass"
+      ],
+      "language": "Swift",
+      "stars": 9,
+      "forks": 1,
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-12-12T09:59:14Z"
+    },
+    {
       "full_name": "PavelBobro/Verto",
       "name": "Verto",
       "owner": "PavelBobro",
@@ -13569,6 +13603,39 @@
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-12-10T14:01:47Z"
+    },
+    {
+      "full_name": "Yvsleyen00941/Hup",
+      "name": "Hup",
+      "owner": "Yvsleyen00941",
+      "avatar": "https://avatars.githubusercontent.com/u/215728035?v=4",
+      "icon": "icons/Yvsleyen00941__Hup.png",
+      "url": "https://github.com/Yvsleyen00941/Hup",
+      "homepage": "https://yorben.me/hup/",
+      "description": "A little study buddy who catches you doomscrolling and smashes the tab shut. Free for Mac and Windows.",
+      "category": "learning",
+      "tags": [
+        "Menu Bar",
+        "Focus",
+        "Electron",
+        "JavaScript"
+      ],
+      "topics": [
+        "adhd",
+        "digital-wellbeing",
+        "distraction-blocker",
+        "doomscrolling",
+        "electron",
+        "focus",
+        "instagram",
+        "macos"
+      ],
+      "language": "JavaScript",
+      "stars": 3,
+      "forks": 0,
+      "license": "MIT",
+      "archived": false,
+      "pushed_at": "2026-12-09T08:01:56Z"
     },
     {
       "full_name": "wizhut/kyori",
