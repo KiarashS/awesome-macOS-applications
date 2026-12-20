@@ -561,6 +561,7 @@ _Pomodoro timers, break reminders, boards and task tools._
   <sub>★ 9 · Yvsleyen00941 · Swift · `Menu Bar` `Windows` `Focus` `SwiftUI` `Swift`</sub>
 - **[mute](https://github.com/kurama/mute)** — A macOS menu bar app that automatically activates Do Not Disturb when your microphone or camera is in use.  
   <sub>★ 7 · kurama · Swift · `Menu Bar` `Focus` `SwiftUI` `Swift`</sub>
+- **[ReMynd](https://remyndai.com)** — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 <a id="cat-windows"></a>
 
