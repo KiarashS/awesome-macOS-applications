@@ -179,6 +179,11 @@
     "path": "resources/logos/raw/icon.svg",
     "sha": "bec38167e98d653784ddce9306b4f381d2067ba2"
   },
+  "HandBrake/HandBrake": {
+    "file": "icons/HandBrake__HandBrake.png",
+    "path": "win/CS/HandBrakeWPF/Views/Images/logo128.png",
+    "sha": "32bb397d521b1a1cb79a7d540a326f54ec67f379"
+  },
   "Homebrew/BrewUI": {
     "file": "icons/Homebrew__BrewUI.svg",
     "path": "Homebrew/AppIcon.icon/Assets/Mark.svg",
@@ -434,6 +439,11 @@
     "path": "boringNotch/Assets.xcassets/AppIcon.appiconset/notch-stage-icon2 10.png",
     "sha": "f114f258e4a936acfbdbb2be1b00a36147e4fca8"
   },
+  "TuguiDragos/Peel": {
+    "file": "icons/TuguiDragos__Peel.png",
+    "path": "docs/icon-192.png",
+    "sha": "d3ad11c81bf3fdb49112bdbd3893a4e474005cbe"
+  },
   "TypeWhisper/typewhisper-mac": {
     "file": "icons/TypeWhisper__typewhisper-mac.png",
     "path": "TypeWhisper/Resources/Assets.xcassets/AppIcon.appiconset/icon_128x128@2x.png",
@@ -443,11 +453,6 @@
     "file": "icons/VGEAREN__Stockbar.png",
     "path": "StockMonitor/Assets.xcassets/AppIcon.appiconset/icon_256x256.png",
     "sha": "26d8cbb46c0a675e53232b0361c056ed91130670"
-  },
-  "VictorKildahl/cra": {
-    "file": "icons/VictorKildahl__cra.png",
-    "path": "iOS/Cra/Resources/Assets.xcassets/AppIcon-Canary.appiconset/AppIcon.png",
-    "sha": "88b8e98724c8a6435fcbad61501025eb759a71e6"
   },
   "Wunderlandmedia/HotkeyClash": {
     "file": "icons/Wunderlandmedia__HotkeyClash.png",
@@ -579,6 +584,11 @@
     "path": "PeekX/Assets.xcassets/AppIcon.appiconset/AppIcon-128@2x.png",
     "sha": "5d081e99bd4db7af509d2732c3d1c444e0a93c77"
   },
+  "amebalabs/TRex": {
+    "file": "icons/amebalabs__TRex.png",
+    "path": "TRex/Resources/Assets.xcassets/AppIcon.appiconset/mac_128@2x.png",
+    "sha": "d63ddf4e1cdb12754e498a87f924f6889df566bc"
+  },
   "amir1376/ab-download-manager": {
     "file": "icons/amir1376__ab-download-manager.png",
     "path": "desktop/app/icons/icon.png",
@@ -669,6 +679,11 @@
     "path": "Lucid/Assets.xcassets/AppIcon.appiconset/icon_128x128@2x.png",
     "sha": "a4e40971a13a62941561a0eea4b0965182abb44a"
   },
+  "burakgon/OpenScreens": {
+    "file": "icons/burakgon__OpenScreens.png",
+    "path": "docs/images/icon.png",
+    "sha": "66dbbdc88beb3ba14a9063e5345e056e4b980603"
+  },
   "bylinxx/MacCalendar": {
     "file": "icons/bylinxx__MacCalendar.png",
     "path": "MacCalendar/Assets.xcassets/AppIcon.appiconset/1024 1.png",
@@ -738,6 +753,11 @@
     "file": "icons/coteditor__CotEditor.png",
     "path": "CotEditor/Resources/Assets.xcassets/Icons/Document Icons/AngleBrackets-fill.iconset/icon_128x128.png",
     "sha": "4785d3b2a982fe575fb306c6f9d4f2fe02ba2b16"
+  },
+  "crabrowser/cra": {
+    "file": "icons/crabrowser__cra.png",
+    "path": "iOS/Cra/Resources/Assets.xcassets/AppIcon-Canary.appiconset/AppIcon.png",
+    "sha": "88b8e98724c8a6435fcbad61501025eb759a71e6"
   },
   "cristipufu/strata-files": {
     "file": "icons/cristipufu__strata-files.png",
@@ -1039,6 +1059,11 @@
     "path": "Design/AppIcon-Ready/AppIcon.appiconset/icon_128x128@2x.png",
     "sha": "3cff8d9717196174aa5630f607ee7e3b74e03418"
   },
+  "jo32/tvbox-silicon": {
+    "file": "icons/jo32__tvbox-silicon.png",
+    "path": "Config/macOS/Assets.xcassets/AppIcon.appiconset/icon_128x128@2x.png",
+    "sha": "109e3a6c2564481a032c95078ccd879ce0af1987"
+  },
   "johnbean393/KeyType": {
     "file": "icons/johnbean393__KeyType.png",
     "path": ".github/images/app-icon.png",
@@ -1331,8 +1356,8 @@
   },
   "mrkai77/Loop": {
     "file": "icons/mrkai77__Loop.png",
-    "path": "Loop/Assets.xcassets/App Icons/AppIcon-Black Hole.appiconset/appicon_256.png",
-    "sha": "d67aead8cb091358bfc1b0bce038662bbc4a9fc3"
+    "path": "Loop/Assets.xcassets/App Icons/AppIcon-Black Hole-Rendered.imageset/appicon_1024.png",
+    "sha": "f31af8d0418c92ad652816d3a3657881ade53dcc"
   },
   "msitarzewski/brew-browser": {
     "file": "icons/msitarzewski__brew-browser.png",
