@@ -85,9 +85,9 @@
     "sha": "17452e5a27cf9ec4fd698475e486098d09bfbad5"
   },
   "CherryHQ/cherry-studio": {
-    "file": "icons/CherryHQ__cherry-studio.png",
-    "path": "src/renderer/assets/images/logo.png",
-    "sha": "98ee7d4e42cfd576e81240ddc14b1d138c60f51a"
+    "file": "icons/CherryHQ__cherry-studio.svg",
+    "path": "plugins/vcs/src/assets/icon.svg",
+    "sha": "1f9c9422c4cf2aba1bb9d162ad96689222460844"
   },
   "Croakieee/GlassOTP": {
     "file": "icons/Croakieee__GlassOTP.png",
@@ -1292,7 +1292,7 @@
   "mamontov-design/Shatl": {
     "file": "icons/mamontov-design__Shatl.png",
     "path": "App/Assets.xcassets/documentIcon.iconset/icon_128x128.png",
-    "sha": "e1a128691eb95301a69b2b71a74a3e2670b729a8"
+    "sha": "7f61a041edfdc92c6c347d4928cfd567aa8f3eb3"
   },
   "manaflow-ai/cmux": {
     "file": "icons/manaflow-ai__cmux.png",
@@ -1579,6 +1579,11 @@
     "path": "files/icons/@Zabriskije/EventViewer/EventViewer.icon/Assets/icon_512x512@2x.png",
     "sha": "74c863f29a6a59d44925669ec2415ded84dc6732"
   },
+  "pritunl/pritunl-client": {
+    "file": "icons/pritunl__pritunl-client.png",
+    "path": "client/dist-dev/img/logo.png",
+    "sha": "5d8584bca505c569e89b600acadafbb92a9291f0"
+  },
   "qier222/YesPlayMusic": {
     "file": "icons/qier222__YesPlayMusic.png",
     "path": "macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png",
@@ -1607,7 +1612,7 @@
   "rana-gmbh/FileFluss": {
     "file": "icons/rana-gmbh__FileFluss.png",
     "path": "FileFluss/Resources/Assets.xcassets/AppIcon.appiconset/icon_256x256.png",
-    "sha": "6dcc707e2494bb6abd2449321eaa5672f978cf96"
+    "sha": "39107cba86f397448237bca85f9d94fd8cb30ca5"
   },
   "rashn/RuSwitcher": {
     "file": "icons/rashn__RuSwitcher.png",
