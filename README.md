@@ -505,6 +505,7 @@ _Local and hosted models, assistants and speech tooling._
   <sub>★ 25 · shimoverse · Swift · `Menu Bar` `Speech` `Privacy` `SwiftUI` `Swift`</sub>
 
 <a id="cat-launchers"></a>
+- [Alook](https://alook.ai/ai-team-chat) - Open-source (Apache-2.0) multiplayer AI team chat for macOS where teams, clients & local coding agents (Claude Code, Codex, OpenCode) collaborate in shared channels ([GitHub](https://github.com/alookai/alook)).
 
 ## 🔍 Launchers & Search
 
