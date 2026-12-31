@@ -81,39 +81,6 @@
                       || b.stars - a.stars);
   }
 
-  /* ── favourites ────────────────────────────────────────────────
-     The site is a static build on GitHub Pages with nothing to write to, so
-     a favourite is kept in the visitor's own browser. That makes it private
-     and instant, and means it does not follow them to another machine. */
-  const FAV_KEY = "favourites";
-  let favourites = new Set();
-
-  function loadFavourites() {
-    try {
-      const raw = JSON.parse(localStorage.getItem(FAV_KEY) || "[]");
-      if (Array.isArray(raw)) favourites = new Set(raw.filter((x) => typeof x === "string"));
-    } catch { /* private mode, or someone hand-edited it */ }
-  }
-
-  function saveFavourites() {
-    try { localStorage.setItem(FAV_KEY, JSON.stringify([...favourites])); }
-    catch { /* nothing we can do, the toggle still works for this session */ }
-  }
-
-  const isFavourite = (app) => favourites.has(app.full_name);
-
-  // Only count the ones still in the list: a repo can leave the star list
-  // long after someone favourited it, and a count nobody can reach is a lie.
-  function favouriteApps() {
-    return DATA.apps.filter(isFavourite);
-  }
-
-  function toggleFavourite(app) {
-    if (!favourites.delete(app.full_name)) favourites.add(app.full_name);
-    saveFavourites();
-    renderApps();
-  }
-
   let showNew = true;   // cleared when nothing qualifies as recently added
   let DATA = { apps: [], categories: [], tags: [], totals: {}, source: {} };
   let categoryById = new Map();
@@ -252,9 +219,7 @@
   function visibleApps() {
     let apps = DATA.apps.slice();
 
-    if (state.scope === "fav") {
-      apps = favouriteApps();
-    } else if (state.scope === "new") {
+    if (state.scope === "new") {
       apps = newApps();
     } else if (state.scope === "top") {
       apps.sort((a, b) => b.stars - a.stars);
@@ -302,7 +267,6 @@
   }
 
   function scopeLabel() {
-    if (state.scope === "fav") return "Favourites";
     if (state.scope === "new") return "Recently Added";
     if (state.scope === "all") return "All Applications";
     if (state.scope === "top") return "Most Starred";
@@ -311,11 +275,6 @@
   }
 
   function scopeBlurb() {
-    if (state.scope === "fav") {
-      return favourites.size
-        ? "The applications you starred, kept in this browser."
-        : "Nothing starred yet — use the star on any card to keep it here.";
-    }
     if (state.scope === "new") {
       return `Added to the star list in the last ${NEW_DAYS} days, newest first.`;
     }
@@ -330,7 +289,6 @@
   function renderSidebar() {
     $("#count-all").textContent = DATA.apps.length;
     $("#count-new").textContent = newApps().length;
-    $("#count-fav").textContent = favouriteApps().length;
 
     const box = $("#side-categories");
     box.replaceChildren(
@@ -402,23 +360,6 @@
     };
   }
 
-  // Lives inside .app-title so list view, which places every child of the row
-  // into an explicit grid cell, keeps treating name-and-markers as one cell.
-  function favButton(app) {
-    const on = isFavourite(app);
-    return el("button", {
-      class: "favbtn" + (on ? " is-on" : ""),
-      type: "button",
-      "aria-pressed": String(on),
-      "aria-label": (on ? "Remove " : "Add ") + app.name + (on ? " from" : " to") + " favourites",
-      title: on ? "Remove from favourites" : "Add to favourites",
-      onclick: (e) => { e.stopPropagation(); toggleFavourite(app); },
-      // The card opens the info sheet on Enter or Space; without this the
-      // star would toggle and open the sheet on the same keypress.
-      onkeydown: (e) => { if (e.key === "Enter" || e.key === " ") e.stopPropagation(); },
-    }, [svg(on ? "i-heart-fill" : "i-heart", 13)]);
-  }
-
   function appCard(app) {
     const card = el("article", {
       class: "app",
@@ -435,7 +376,6 @@
       el("div", { class: "app-body" }, [
         el("div", { class: "app-top" }, [
           el("span", { class: "app-title" }, [
-            favButton(app),
             el("span", { class: "app-name", text: app.name }),
             ...(isNew(app) ? [el("span", {
               class: "app-stale is-new", text: "new",
@@ -485,13 +425,6 @@
     grid.replaceChildren(...apps.map(appCard));
 
     $("#empty").hidden = apps.length > 0;
-    if (apps.length === 0) {
-      const bare = state.scope === "fav" && !state.query && !state.tags.size;
-      $("#empty-title").textContent = bare ? "No favourites yet" : "No applications match";
-      $("#empty-sub").textContent = bare
-        ? "Star an application on any card and it will be kept here, in this browser."
-        : "Try a different tag, or clear the filters.";
-    }
     $("#loading").hidden = true;
 
     // window chrome
@@ -593,8 +526,6 @@
     inner.replaceChildren(
       item({ label: "All Applications", scope: "all", color: "#0a84ff", onclick: () => setScope("all") },
            [svg("i-all", 22)]),
-      item({ label: "Favourites", scope: "fav", color: "#ff2d55",
-             onclick: () => setScope("fav") }, [svg("i-heart-fill", 22)]),
       ...(showNew ? [item({ label: "Recently Added", scope: "new", color: "#32d74b",
                             onclick: () => setScope("new") }, [svg("i-new", 22)])] : []),
       item({ label: "Most Starred", scope: "top", color: "#ffb800", onclick: () => setScope("top") },
@@ -657,18 +588,6 @@
     // someone deciding whether to install goes first. With no homepage the
     // repository is the only action, so it takes the primary role instead —
     // the panel is never left without one.
-    const fav = $("#sheet-fav");
-    const setFavUI = () => {
-      const on = isFavourite(app);
-      fav.classList.toggle("is-on", on);
-      fav.setAttribute("aria-pressed", String(on));
-      fav.title = on ? "Remove from favourites" : "Add to favourites";
-      fav.replaceChildren(svg(on ? "i-heart-fill" : "i-heart", 13),
-                          document.createTextNode(on ? "Favourited" : "Favourite"));
-    };
-    fav.onclick = () => { toggleFavourite(app); setFavUI(); };
-    setFavUI();
-
     const repo = $("#sheet-repo");
     const home = $("#sheet-home");
     const hasHome = Boolean(app.homepage) && /^https?:\/\//.test(app.homepage);
@@ -791,7 +710,6 @@
   function buildGoMenu() {
     $("#menu-go").replaceChildren(
       el("button", { role: "menuitem", text: "All Applications", onclick: () => setScope("all") }),
-      el("button", { role: "menuitem", text: "Favourites", onclick: () => setScope("fav") }),
       ...(showNew ? [el("button", { role: "menuitem", text: "Recently Added",
                                     onclick: () => setScope("new") })] : []),
       el("button", { role: "menuitem", text: "Most Starred", onclick: () => setScope("top") }),
@@ -875,7 +793,7 @@
 
   function readHash() {
     const p = new URLSearchParams(location.hash.replace(/^#/, ""));
-    const known = new Set(["fav", "new", "all", "top", "fresh", ...DATA.categories.map((c) => c.id)]);
+    const known = new Set(["new", "all", "top", "fresh", ...DATA.categories.map((c) => c.id)]);
     const scope = p.get("in");
     state.scope = scope && known.has(scope) ? scope : "new";
 
@@ -1021,7 +939,6 @@
     wireControlCentre();
     startClock();
 
-    loadFavourites();
     try { const v = localStorage.getItem("view"); if (v) state.view = v; } catch { /* ignore */ }
     $$(".seg").forEach((b) => b.classList.toggle("is-on", b.dataset.view === state.view));
 
