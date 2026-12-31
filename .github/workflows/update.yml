@@ -78,9 +78,13 @@ jobs:
                   assert a.get(key) not in (None, ""), f"{a.get('full_name')} is missing {key}"
               if a.get("icon"):
                   assert pathlib.Path("site", a["icon"]).exists(), f"{a['full_name']} icon missing on disk"
+          dated = sum(1 for a in apps if a.get("added_at"))
+          assert dated > len(apps) * 0.9, (
+              f"only {dated}/{len(apps)} apps carry added_at — "
+              "data/first-seen.json looks lost or stale")
           have = sum(1 for a in apps if a.get("icon"))
           print(f"ok: {len(apps)} apps, {len(d['categories'])} categories, "
-                f"{len(d['tags'])} tags, {have} real app icons")
+                f"{len(d['tags'])} tags, {have} real app icons, {dated} dated")
           PY
 
       - name: Commit the refreshed data
@@ -92,8 +96,13 @@ jobs:
           # only manufactures conflicts in apps.json and README.md and kills
           # the run, which is exactly what used to happen.
           for attempt in 1 2 3 4; do
+            # first-seen.json is STATE, not a derived artifact: it is the only
+            # record of when each repo joined the list, so leaving it
+            # uncommitted would re-date every repo on the next run and nothing
+            # would ever stop being "newly added".
             git add -A README.md site/data/apps.json site/icons \
-                       data/list-cache.json data/icon-cache.json
+                       data/list-cache.json data/icon-cache.json \
+                       data/first-seen.json
             if git diff --cached --quiet; then
               echo "Nothing changed since the last run."
               exit 0

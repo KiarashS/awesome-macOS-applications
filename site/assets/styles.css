@@ -81,6 +81,9 @@
   --accent-ink:  #ffffff;
   --accent-soft: rgb(0 122 255 / 0.14);
 
+  --new-ink:     #17663a;
+  --new-bg:      rgb(48 209 88 / 0.17);
+  --new-line:    rgb(23 102 58 / 0.26);
   --quiet-ink:   #7a5a12;
   --quiet-bg:    rgb(214 162 32 / 0.16);
   --quiet-line:  rgb(141 106 18 / 0.28);
@@ -161,6 +164,9 @@
     --accent: #0a84ff;
     --accent-soft: rgb(10 132 255 / 0.24);
 
+    --new-ink:     #7ee2a4;
+    --new-bg:      rgb(48 209 88 / 0.18);
+    --new-line:    rgb(126 226 164 / 0.26);
     --quiet-ink:   #e8c76a;
     --quiet-bg:    rgb(214 162 32 / 0.18);
     --quiet-line:  rgb(232 199 106 / 0.26);
@@ -222,6 +228,9 @@
   --accent: #0a84ff;
   --accent-soft: rgb(10 132 255 / 0.24);
 
+  --new-ink:     #7ee2a4;
+  --new-bg:      rgb(48 209 88 / 0.18);
+  --new-line:    rgb(126 226 164 / 0.26);
   --quiet-ink:   #e8c76a;
   --quiet-bg:    rgb(214 162 32 / 0.18);
   --quiet-line:  rgb(232 199 106 / 0.26);
@@ -736,6 +745,7 @@ h1, h2, h3, p, dl, dd { margin: 0; }
   background: var(--stale-bg);
   box-shadow: inset 0 0 0 0.5px var(--stale-line);
 }
+.app-stale.is-new      { --stale-ink: var(--new-ink);      --stale-bg: var(--new-bg);      --stale-line: var(--new-line); }
 .app-stale.is-quiet    { --stale-ink: var(--quiet-ink);    --stale-bg: var(--quiet-bg);    --stale-line: var(--quiet-line); }
 .app-stale.is-dormant,
 .app-stale.is-archived { --stale-ink: var(--dormant-ink); --stale-bg: var(--dormant-bg); --stale-line: var(--dormant-line); }

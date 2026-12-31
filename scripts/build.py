@@ -40,6 +40,7 @@ SCRIPTS = ROOT / "scripts"
 SITE = ROOT / "site"
 SITE_DATA = SITE / "data" / "apps.json"
 LIST_CACHE = ROOT / "data" / "list-cache.json"
+FIRST_SEEN = ROOT / "data" / "first-seen.json"
 ICON_CACHE = ROOT / "data" / "icon-cache.json"
 README = ROOT / "README.md"
 
@@ -362,6 +363,50 @@ def describe(repo: dict) -> str:
 # --------------------------------------------------------------------------
 
 
+def update_first_seen(names: list[str]) -> dict[str, str]:
+    """When each listed repository's current run in the list began.
+
+    GitHub exposes no "added to list" timestamp — star lists have no API at
+    all — so the only way to know is to watch the membership change. This file
+    is that record, seeded by replaying every committed revision of
+    data/list-cache.json and extended by one day on every run.
+
+    Entries are pruned when a repository leaves, so a repo that is removed and
+    later re-added counts from its return rather than from the first time it
+    was ever listed. That is what "newly added" means to someone reading it.
+    """
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    doc: dict = {}
+    if FIRST_SEEN.exists():
+        try:
+            doc = json.loads(FIRST_SEEN.read_text())
+        except json.JSONDecodeError:
+            print("first-seen: unreadable, starting over", file=sys.stderr)
+            doc = {}
+
+    added: dict[str, str] = dict(doc.get("added") or {})
+    listed = set(names)
+    fresh = [n for n in names if n not in added]
+    for name in fresh:
+        added[name] = today
+    departed = [n for n in added if n not in listed]
+    for name in departed:
+        del added[name]
+
+    if fresh:
+        print(f"first-seen: {len(fresh)} newly added — " + ", ".join(fresh[:8])
+              + (" ..." if len(fresh) > 8 else ""), file=sys.stderr)
+    if departed:
+        print(f"first-seen: {len(departed)} left the list", file=sys.stderr)
+
+    doc["added"] = dict(sorted(added.items()))
+    doc["updated_at"] = today
+    doc.setdefault("history_begins", today)
+    FIRST_SEEN.parent.mkdir(parents=True, exist_ok=True)
+    FIRST_SEEN.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n")
+    return added
+
+
 def build_payload(apps: list[dict]) -> dict:
     used = {app["category"] for app in apps}
     categories = [
@@ -470,6 +515,14 @@ def write_readme(payload: dict, site_url: str) -> None:
         "to the list appears here at the next daily run; to publish one sooner,",
         "run the workflow by hand from the Actions tab.",
         "",
+        "GitHub publishes no \"added to list\" timestamp — star lists have no API",
+        "at all — so `data/first-seen.json` is kept as the record of when each",
+        "repository's current run in the list began, extended by one day on every",
+        "build. That is what the **Recently Added** view reads. Its dates were",
+        "seeded by replaying every committed revision of `data/list-cache.json`,",
+        "so anything already listed when the site was first built is dated to",
+        "that day rather than to when it was really added.",
+        "",
         "```bash",
         "python3 scripts/build.py            # refresh everything",
         "python3 scripts/build.py --offline  # skip scraping, reuse data/list-cache.json",
@@ -536,6 +589,11 @@ def main() -> int:
         return check_only()
 
     names = resolve_repo_names(args.offline)
+    # Recorded from the scraped list, not from what resolved: a repo that is
+    # listed but unreachable is still something the user added.
+    added_on = update_first_seen(names)
+    added_lower = {k.lower(): v for k, v in added_on.items()}
+
     print(f"resolving metadata for {len(names)} repositories", file=sys.stderr)
 
     apps: list[dict] = []
@@ -567,6 +625,10 @@ def main() -> int:
             "license": repo["license"],
             "archived": repo["archived"],
             "pushed_at": repo["pushed_at"],
+            # The scrape and the API can disagree on letter case, so the
+            # lookup is folded rather than exact.
+            "added_at": added_on.get(repo["full_name"])
+                        or added_lower.get(repo["full_name"].lower(), ""),
         }
         apps.append(apply_overrides(app))
         if index % 20 == 0:

@@ -48,13 +48,38 @@
 
   /* ── state ─────────────────────────────────────────────────────── */
 
+  // How long a repository counts as newly added. The list gains a handful of
+  // entries most days, so a fortnight is both always populated and still
+  // short enough that "new" means something.
+  const NEW_DAYS = 14;
+
   const state = {
-    scope: "all",          // "all" | "top" | "fresh" | a category id
+    scope: "new",          // "new" | "all" | "top" | "fresh" | a category id
     tags: new Set(),
     query: "",
     view: "grid",          // "grid" | "list"
     sort: "stars",         // "stars" | "name" | "updated"
   };
+
+  // added_at is the day the repository's current run in the star list began,
+  // tracked by the build because GitHub exposes no "added to list" timestamp.
+  function addedDaysAgo(app) {
+    if (!app.added_at) return null;
+    const t = Date.parse(app.added_at + "T00:00:00Z");
+    if (!Number.isFinite(t)) return null;
+    return Math.floor((Date.now() - t) / 86400000);
+  }
+
+  function isNew(app) {
+    const d = addedDaysAgo(app);
+    return d !== null && d <= NEW_DAYS;
+  }
+
+  function newApps() {
+    return DATA.apps.filter(isNew)
+      .sort((a, b) => (b.added_at || "").localeCompare(a.added_at || "")
+                      || b.stars - a.stars);
+  }
 
   let DATA = { apps: [], categories: [], tags: [], totals: {}, source: {} };
   let categoryById = new Map();
@@ -174,7 +199,9 @@
   function visibleApps() {
     let apps = DATA.apps.slice();
 
-    if (state.scope === "top") {
+    if (state.scope === "new") {
+      apps = newApps();
+    } else if (state.scope === "top") {
       apps.sort((a, b) => b.stars - a.stars);
       apps = apps.slice(0, 25);
     } else if (state.scope === "fresh") {
@@ -203,7 +230,12 @@
       });
     }
 
-    if (state.sort === "name") apps.sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: "base" }));
+    // In Recently Added the point is the order they arrived in, so the default
+    // star sort would throw away the only thing that view is for.
+    if (state.scope === "new" && state.sort === "stars") {
+      apps.sort((a, b) => (b.added_at || "").localeCompare(a.added_at || "")
+                          || b.stars - a.stars);
+    } else if (state.sort === "name") apps.sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: "base" }));
     else if (state.sort === "updated") apps.sort((a, b) => (b.pushed_at || "").localeCompare(a.pushed_at || ""));
     else apps.sort((a, b) => b.stars - a.stars || a.name.localeCompare(b.name));
 
@@ -211,6 +243,7 @@
   }
 
   function scopeLabel() {
+    if (state.scope === "new") return "Recently Added";
     if (state.scope === "all") return "All Applications";
     if (state.scope === "top") return "Most Starred";
     if (state.scope === "fresh") return "Recently Updated";
@@ -218,6 +251,9 @@
   }
 
   function scopeBlurb() {
+    if (state.scope === "new") {
+      return `Added to the star list in the last ${NEW_DAYS} days, newest first.`;
+    }
     if (state.scope === "top") return "The 25 most-starred repositories in the list.";
     if (state.scope === "fresh") return "The 25 repositories with the most recent commits.";
     const cat = categoryById.get(state.scope);
@@ -228,6 +264,7 @@
 
   function renderSidebar() {
     $("#count-all").textContent = DATA.apps.length;
+    $("#count-new").textContent = newApps().length;
 
     const box = $("#side-categories");
     box.replaceChildren(
@@ -316,6 +353,13 @@
         el("div", { class: "app-top" }, [
           el("span", { class: "app-title" }, [
             el("span", { class: "app-name", text: app.name }),
+            ...(isNew(app) ? [el("span", {
+              class: "app-stale is-new", text: "new",
+              title: `Added to the star list ${
+                addedDaysAgo(app) === 0 ? "today"
+                : addedDaysAgo(app) === 1 ? "yesterday"
+                : addedDaysAgo(app) + " days ago"}`,
+            })] : []),
             ...(() => {
               const s = staleness(app);
               return s ? [el("span", {
@@ -373,7 +417,11 @@
       : `${shown} of ${total} applications`;
     $("#status-right").textContent =
       `${apps.reduce((n, a) => n + a.stars, 0).toLocaleString()} stars · sorted by ` +
-      { stars: "stars", name: "name", updated: "last updated" }[state.sort];
+      // Recently Added overrides the default star sort, so the label has to
+      // follow it or the status bar states the opposite of what is on screen.
+      (state.scope === "new" && state.sort === "stars"
+        ? "date added"
+        : { stars: "stars", name: "name", updated: "last updated" }[state.sort]);
 
     renderFilterBar();
     renderSidebar();
@@ -454,6 +502,8 @@
     inner.replaceChildren(
       item({ label: "All Applications", scope: "all", color: "#0a84ff", onclick: () => setScope("all") },
            [svg("i-all", 22)]),
+      item({ label: "Recently Added", scope: "new", color: "#32d74b", onclick: () => setScope("new") },
+           [svg("i-new", 22)]),
       item({ label: "Most Starred", scope: "top", color: "#ffb800", onclick: () => setScope("top") },
            [svg("i-star", 22)]),
       el("span", { class: "dock-sep" }),
@@ -486,6 +536,10 @@
       ["Forks", app.forks ? app.forks.toLocaleString() : "—"],
       ["Language", app.language || "—"],
       ["License", app.license || "—"],
+      ["Added to list", app.added_at
+        ? new Date(app.added_at + "T00:00:00Z").toLocaleDateString(undefined,
+            { year: "numeric", month: "short", day: "numeric" })
+        : "—"],
       ["Last commit", app.pushed_at ? new Date(app.pushed_at).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : "—"],
     ];
     $("#sheet-meta").replaceChildren(
@@ -558,6 +612,10 @@
         <p>Nothing here is written by hand. A GitHub Action rebuilds the whole thing once a day
            at 18:00 Asia/Tehran, reading the star list and pulling current metadata and icons for
            every repository. Last run: <strong>${new Date(DATA.generated_at).toLocaleString()}</strong>.</p>
+        <p><strong>Recently Added</strong> opens by default and shows what joined the star list in the
+           last ${NEW_DAYS} days. GitHub publishes no "added to list" date, so the build keeps its own
+           record of when each repository's current run in the list began — anything already listed
+           when this site was first built is dated to that day rather than to when it was really added.</p>
         <p><a href="https://github.com/KiarashS/awesome-macOS-applications" target="_blank" rel="noopener">Source repository →</a></p>` }));
     }
     $("#window").classList.add("is-inactive");
@@ -628,6 +686,7 @@
   function buildGoMenu() {
     $("#menu-go").replaceChildren(
       el("button", { role: "menuitem", text: "All Applications", onclick: () => setScope("all") }),
+      el("button", { role: "menuitem", text: "Recently Added", onclick: () => setScope("new") }),
       el("button", { role: "menuitem", text: "Most Starred", onclick: () => setScope("top") }),
       el("hr"),
       // Text rows, no glyphs: Golden Gate cut back on icons in menus.
@@ -698,7 +757,7 @@
   function writeHash() {
     if (applyingHash) return;
     const p = new URLSearchParams();
-    if (state.scope !== "all") p.set("in", state.scope);
+    if (state.scope !== "new") p.set("in", state.scope);
     if (state.tags.size) p.set("tags", [...state.tags].join(","));
     if (state.query.trim()) p.set("q", state.query.trim());
     if (state.sort !== "stars") p.set("sort", state.sort);
@@ -709,9 +768,9 @@
 
   function readHash() {
     const p = new URLSearchParams(location.hash.replace(/^#/, ""));
-    const known = new Set(["all", "top", "fresh", ...DATA.categories.map((c) => c.id)]);
+    const known = new Set(["new", "all", "top", "fresh", ...DATA.categories.map((c) => c.id)]);
     const scope = p.get("in");
-    state.scope = scope && known.has(scope) ? scope : "all";
+    state.scope = scope && known.has(scope) ? scope : "new";
 
     const valid = new Map(DATA.tags.map((t) => [t.name.toLowerCase(), t.name]));
     state.tags = new Set(
@@ -883,8 +942,18 @@
     // "Recently Updated" is meaningless until the API run fills in commit dates.
     if (!hasDates) $('[data-scope="fresh"]').hidden = true;
 
+    // Recently Added is the default view, so it must never be the empty one.
+    // It needs added_at in the payload, and at least one repo inside the
+    // window; failing either, the row goes and All Applications opens instead.
+    const anyNew = DATA.apps.some((a) => a.added_at) && newApps().length > 0;
+    if (!anyNew) {
+      $('[data-scope="new"]').hidden = true;
+      if (state.scope === "new") state.scope = "all";
+    }
+
     buildGoMenu();
     readHash();
+    if (!anyNew && state.scope === "new") state.scope = "all";
     wire();
     renderApps();
   }
