@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:29:49Z",
+  "generated_at": "2026-12-31T22:44:41Z",
   "source": {
     "user": "KiarashS",
     "list": "app",
@@ -9,7 +9,7 @@
     "apps": 539,
     "categories": 26,
     "tags": 70,
-    "stars": 4563702
+    "stars": 4563734
   },
   "categories": [
     {
@@ -520,11 +520,11 @@
       ],
       "topics": [],
       "language": "Rust",
-      "stars": 238336,
+      "stars": 238340,
       "forks": 33089,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-31T22:17:59Z",
+      "pushed_at": "2026-12-31T22:39:52Z",
       "added_at": "2026-10-08"
     },
     {
@@ -588,7 +588,7 @@
         "hermes"
       ],
       "language": "Rust",
-      "stars": 165536,
+      "stars": 165537,
       "forks": 10707,
       "license": "MIT",
       "archived": false,
@@ -621,7 +621,7 @@
         "vmess"
       ],
       "language": "C#",
-      "stars": 124237,
+      "stars": 124238,
       "forks": 16621,
       "license": "GPL-3.0",
       "archived": false,
@@ -685,7 +685,7 @@
         "codex"
       ],
       "language": "TypeScript",
-      "stars": 98417,
+      "stars": 98422,
       "forks": 15806,
       "license": "MIT",
       "archived": false,
@@ -714,7 +714,7 @@
         "zed"
       ],
       "language": "Rust",
-      "stars": 97971,
+      "stars": 97972,
       "forks": 12312,
       "license": "",
       "archived": false,
@@ -746,7 +746,7 @@
       ],
       "language": "Rust",
       "stars": 87158,
-      "forks": 14941,
+      "forks": 14942,
       "license": "Apache-2.0",
       "archived": false,
       "pushed_at": "2026-12-31T21:54:15Z",
@@ -812,7 +812,7 @@
         "notion-alternative"
       ],
       "language": "Dart",
-      "stars": 81136,
+      "stars": 81138,
       "forks": 6558,
       "license": "AGPL-3.0",
       "archived": false,
@@ -1015,11 +1015,11 @@
       ],
       "topics": [],
       "language": "Rust",
-      "stars": 57851,
+      "stars": 57853,
       "forks": 11239,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-31T22:04:13Z",
+      "pushed_at": "2026-12-31T22:29:57Z",
       "added_at": "2026-11-24"
     },
     {
@@ -1136,11 +1136,11 @@
         "computer-use"
       ],
       "language": "TypeScript",
-      "stars": 55021,
+      "stars": 55022,
       "forks": 5516,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-31T22:22:12Z",
+      "pushed_at": "2026-12-31T22:27:27Z",
       "added_at": "2026-08-18"
     },
     {
@@ -1171,8 +1171,8 @@
         "github-copilot"
       ],
       "language": "Go",
-      "stars": 54027,
-      "forks": 5189,
+      "stars": 54028,
+      "forks": 5188,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-12-31T22:22:44Z",
@@ -1357,7 +1357,7 @@
         "tauri-v2"
       ],
       "language": "Rust",
-      "stars": 44463,
+      "stars": 44464,
       "forks": 4358,
       "license": "MIT",
       "archived": false,
@@ -1422,7 +1422,7 @@
         "self-learning"
       ],
       "language": "TypeScript",
-      "stars": 43475,
+      "stars": 43476,
       "forks": 5036,
       "license": "MIT",
       "archived": false,
@@ -1459,7 +1459,7 @@
       ],
       "language": "Swift",
       "stars": 40644,
-      "forks": 2331,
+      "forks": 2332,
       "license": "GPL-3.0",
       "archived": false,
       "pushed_at": "2026-12-31T21:23:38Z",
@@ -1715,7 +1715,7 @@
         "macos"
       ],
       "language": "Go",
-      "stars": 34301,
+      "stars": 34302,
       "forks": 4696,
       "license": "GPL-3.0",
       "archived": false,
@@ -1861,6 +1861,42 @@
       "added_at": "2026-08-18"
     },
     {
+      "full_name": "koodo-reader/koodo-reader",
+      "name": "koodo-reader",
+      "owner": "koodo-reader",
+      "avatar": "https://avatars.githubusercontent.com/u/149913075?v=4",
+      "icon": "icons/koodo-reader__koodo-reader.png",
+      "url": "https://github.com/koodo-reader/koodo-reader",
+      "homepage": "https://koodoreader.com",
+      "description": "A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web",
+      "category": "reading",
+      "tags": [
+        "Markdown",
+        "Reading",
+        "Backup",
+        "iOS",
+        "Cross-platform",
+        "JavaScript"
+      ],
+      "topics": [
+        "book",
+        "cb7",
+        "cbr",
+        "cbt",
+        "cbz",
+        "comic",
+        "docx",
+        "ebook"
+      ],
+      "language": "JavaScript",
+      "stars": 29367,
+      "forks": 2198,
+      "license": "AGPL-3.0",
+      "archived": false,
+      "pushed_at": "2026-12-31T04:08:16Z",
+      "added_at": "2026-08-24"
+    },
+    {
       "full_name": "manaflow-ai/cmux",
       "name": "cmux",
       "owner": "manaflow-ai",
@@ -1891,44 +1927,8 @@
       "forks": 2799,
       "license": "",
       "archived": false,
-      "pushed_at": "2026-12-31T22:24:18Z",
+      "pushed_at": "2026-12-31T22:36:06Z",
       "added_at": "2026-12-02"
-    },
-    {
-      "full_name": "koodo-reader/koodo-reader",
-      "name": "koodo-reader",
-      "owner": "koodo-reader",
-      "avatar": "https://avatars.githubusercontent.com/u/149913075?v=4",
-      "icon": "icons/koodo-reader__koodo-reader.png",
-      "url": "https://github.com/koodo-reader/koodo-reader",
-      "homepage": "https://koodoreader.com",
-      "description": "A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web",
-      "category": "reading",
-      "tags": [
-        "Markdown",
-        "Reading",
-        "Backup",
-        "iOS",
-        "Cross-platform",
-        "JavaScript"
-      ],
-      "topics": [
-        "book",
-        "cb7",
-        "cbr",
-        "cbt",
-        "cbz",
-        "comic",
-        "docx",
-        "ebook"
-      ],
-      "language": "JavaScript",
-      "stars": 29366,
-      "forks": 2198,
-      "license": "AGPL-3.0",
-      "archived": false,
-      "pushed_at": "2026-12-31T04:08:16Z",
-      "added_at": "2026-08-24"
     },
     {
       "full_name": "readest/readest",
@@ -1987,7 +1987,7 @@
         "mihomo"
       ],
       "language": "TypeScript",
-      "stars": 27810,
+      "stars": 27811,
       "forks": 2193,
       "license": "GPL-3.0",
       "archived": false,
@@ -2084,7 +2084,7 @@
         "open-source"
       ],
       "language": "Rust",
-      "stars": 27372,
+      "stars": 27373,
       "forks": 2756,
       "license": "",
       "archived": false,
@@ -2247,7 +2247,7 @@
         "rust"
       ],
       "language": "Rust",
-      "stars": 25111,
+      "stars": 25112,
       "forks": 8287,
       "license": "Apache-2.0",
       "archived": false,
@@ -2313,7 +2313,7 @@
         "obsidian-md"
       ],
       "language": "",
-      "stars": 24494,
+      "stars": 24496,
       "forks": 8106,
       "license": "",
       "archived": false,
@@ -2348,7 +2348,7 @@
       "forks": 3541,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-31T22:23:21Z",
+      "pushed_at": "2026-12-31T22:40:27Z",
       "added_at": "2026-11-24"
     },
     {
@@ -2484,11 +2484,11 @@
         "video-processing"
       ],
       "language": "Rust",
-      "stars": 20610,
+      "stars": 20611,
       "forks": 8020,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-31T22:22:44Z",
+      "pushed_at": "2026-12-31T22:39:49Z",
       "added_at": "2026-11-24"
     },
     {
@@ -2837,7 +2837,7 @@
       ],
       "language": "TypeScript",
       "stars": 15160,
-      "forks": 1594,
+      "forks": 1593,
       "license": "AGPL-3.0",
       "archived": false,
       "pushed_at": "2026-12-31T02:25:08Z",
@@ -3024,7 +3024,7 @@
       "forks": 5948,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-31T22:08:18Z",
+      "pushed_at": "2026-12-31T22:36:06Z",
       "added_at": "2026-11-24"
     },
     {
@@ -3392,7 +3392,7 @@
       "forks": 4953,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-31T22:23:20Z",
+      "pushed_at": "2026-12-31T22:38:25Z",
       "added_at": "2026-11-24"
     },
     {
@@ -3485,7 +3485,7 @@
       "forks": 3823,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-31T18:45:45Z",
+      "pushed_at": "2026-12-31T22:30:57Z",
       "added_at": "2026-11-24"
     },
     {
@@ -3873,7 +3873,7 @@
       "forks": 403,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-31T21:34:12Z",
+      "pushed_at": "2026-12-31T22:39:34Z",
       "added_at": "2026-10-12"
     },
     {
@@ -4030,7 +4030,7 @@
       ],
       "language": "Swift",
       "stars": 7660,
-      "forks": 596,
+      "forks": 597,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-12-26T00:13:08Z",
@@ -4378,11 +4378,11 @@
         "macos"
       ],
       "language": "Swift",
-      "stars": 6739,
+      "stars": 6740,
       "forks": 468,
       "license": "AGPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-31T22:20:52Z",
+      "pushed_at": "2026-12-31T22:26:13Z",
       "added_at": "2026-08-19"
     },
     {
@@ -4553,7 +4553,7 @@
         "tools"
       ],
       "language": "Rust",
-      "stars": 6367,
+      "stars": 6368,
       "forks": 2211,
       "license": "Apache-2.0",
       "archived": false,
@@ -4655,7 +4655,7 @@
       "forks": 271,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-31T21:53:37Z",
+      "pushed_at": "2026-12-31T22:29:43Z",
       "added_at": "2026-12-01"
     },
     {
@@ -4719,7 +4719,7 @@
       "forks": 3786,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-31T11:04:53Z",
+      "pushed_at": "2026-12-31T22:29:43Z",
       "added_at": "2026-11-24"
     },
     {
@@ -4750,7 +4750,7 @@
         "linux"
       ],
       "language": "Rust",
-      "stars": 5632,
+      "stars": 5633,
       "forks": 389,
       "license": "GPL-3.0",
       "archived": false,
@@ -4787,7 +4787,7 @@
       "forks": 398,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-30T22:40:22Z",
+      "pushed_at": "2026-12-31T22:35:17Z",
       "added_at": "2026-09-13"
     },
     {
@@ -4839,7 +4839,7 @@
       "forks": 3014,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-31T17:37:03Z",
+      "pushed_at": "2026-12-31T22:28:10Z",
       "added_at": "2026-11-24"
     },
     {
@@ -4927,7 +4927,7 @@
       "forks": 2806,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-31T21:57:28Z",
+      "pushed_at": "2026-12-31T22:35:55Z",
       "added_at": "2026-11-24"
     },
     {
@@ -5966,7 +5966,7 @@
       "topics": [],
       "language": "Swift",
       "stars": 3030,
-      "forks": 101,
+      "forks": 102,
       "license": "AGPL-3.0",
       "archived": false,
       "pushed_at": "2026-12-30T14:40:34Z",
@@ -6877,8 +6877,8 @@
         "chromium"
       ],
       "language": "Swift",
-      "stars": 2127,
-      "forks": 268,
+      "stars": 2128,
+      "forks": 269,
       "license": "MIT",
       "archived": false,
       "pushed_at": "2026-12-31T19:49:09Z",
@@ -7023,11 +7023,11 @@
         "transcription"
       ],
       "language": "Swift",
-      "stars": 2017,
+      "stars": 2016,
       "forks": 182,
       "license": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-31T20:42:21Z",
+      "pushed_at": "2026-12-31T22:38:38Z",
       "added_at": "2026-09-18"
     },
     {
@@ -7487,7 +7487,7 @@
       "forks": 247,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-31T21:20:08Z",
+      "pushed_at": "2026-12-31T22:29:49Z",
       "added_at": "2026-12-31"
     },
     {
@@ -8550,7 +8550,7 @@
         "macos"
       ],
       "language": "Swift",
-      "stars": 1174,
+      "stars": 1175,
       "forks": 93,
       "license": "AGPL-3.0",
       "archived": false,
@@ -8995,7 +8995,7 @@
       "forks": 420,
       "license": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-31T21:17:55Z",
+      "pushed_at": "2026-12-31T22:40:07Z",
       "added_at": "2026-11-24"
     },
     {
@@ -10387,7 +10387,7 @@
       "forks": 64,
       "license": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-31T21:56:21Z",
+      "pushed_at": "2026-12-31T22:40:10Z",
       "added_at": "2026-09-09"
     },
     {
@@ -12875,7 +12875,7 @@
       "forks": 17,
       "license": "",
       "archived": false,
-      "pushed_at": "2026-12-31T22:07:50Z",
+      "pushed_at": "2026-12-31T22:34:06Z",
       "added_at": "2026-12-03"
     },
     {
