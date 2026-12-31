@@ -100,9 +100,12 @@ jobs:
             # record of when each repo joined the list, so leaving it
             # uncommitted would re-date every repo on the next run and nothing
             # would ever stop being "newly added".
+            # site/index.html is now partly generated: the build stamps a
+            # content hash into the asset URLs so a CDN cannot pair new markup
+            # with an old script.
             git add -A README.md site/data/apps.json site/icons \
                        data/list-cache.json data/icon-cache.json \
-                       data/first-seen.json
+                       data/first-seen.json site/index.html
             if git diff --cached --quiet; then
               echo "Nothing changed since the last run."
               exit 0

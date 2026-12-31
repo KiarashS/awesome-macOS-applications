@@ -21,6 +21,7 @@ cached repo names so the metadata refresh still runs.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -39,6 +40,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SCRIPTS = ROOT / "scripts"
 SITE = ROOT / "site"
 SITE_DATA = SITE / "data" / "apps.json"
+INDEX_HTML = SITE / "index.html"
 LIST_CACHE = ROOT / "data" / "list-cache.json"
 FIRST_SEEN = ROOT / "data" / "first-seen.json"
 ICON_CACHE = ROOT / "data" / "icon-cache.json"
@@ -363,6 +365,34 @@ def describe(repo: dict) -> str:
 # --------------------------------------------------------------------------
 
 
+def stamp_asset_versions() -> str | None:
+    """Give assets/app.js and assets/styles.css a content-hashed query string.
+
+    The site is served through a CDN that caches index.html for 10 minutes and
+    the JavaScript for four hours. After a deploy a browser therefore picks up
+    the NEW html while still running the OLD script, which is how "Recently
+    Added" could appear in the sidebar and then match nothing when clicked:
+    markup from one build driven by code from another.
+
+    Versioning the URL makes the new html ask for a URL the cache has never
+    seen, so the two can no longer come from different builds.
+    """
+    js, css = SITE / "assets" / "app.js", SITE / "assets" / "styles.css"
+    if not (js.exists() and css.exists() and INDEX_HTML.exists()):
+        print("assets: nothing to stamp", file=sys.stderr)
+        return None
+    digest = hashlib.sha256(js.read_bytes() + css.read_bytes()).hexdigest()[:10]
+    html = INDEX_HTML.read_text()
+    stamped = re.sub(r'(assets/(?:app\.js|styles\.css))\?v=[A-Za-z0-9]+',
+                     rf"\1?v={digest}", html)
+    if stamped != html:
+        INDEX_HTML.write_text(stamped)
+        print(f"assets: stamped ?v={digest}", file=sys.stderr)
+    else:
+        print(f"assets: already at ?v={digest}", file=sys.stderr)
+    return digest
+
+
 def update_first_seen(names: list[str]) -> dict[str, str]:
     """When each listed repository's current run in the list began.
 
@@ -654,6 +684,8 @@ def main() -> int:
               file=sys.stderr)
 
     payload = build_payload(apps)
+
+    stamp_asset_versions()
 
     SITE_DATA.parent.mkdir(parents=True, exist_ok=True)
     SITE_DATA.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n")

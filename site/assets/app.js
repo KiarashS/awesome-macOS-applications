@@ -81,6 +81,7 @@
                       || b.stars - a.stars);
   }
 
+  let showNew = true;   // cleared when nothing qualifies as recently added
   let DATA = { apps: [], categories: [], tags: [], totals: {}, source: {} };
   let categoryById = new Map();
   let hasDates = false;
@@ -208,7 +209,11 @@
       apps.sort((a, b) => (b.pushed_at || "").localeCompare(a.pushed_at || ""));
       apps = apps.slice(0, 25);
     } else if (state.scope !== "all") {
-      apps = apps.filter((a) => a.category === state.scope);
+      // An id this build does not know is not a category with no members, it
+      // is a scope from some other build. Show everything rather than nothing.
+      apps = categoryById.has(state.scope)
+        ? apps.filter((a) => a.category === state.scope)
+        : apps;
     }
 
     // Tags narrow the result: an app has to carry every selected tag.
@@ -502,8 +507,8 @@
     inner.replaceChildren(
       item({ label: "All Applications", scope: "all", color: "#0a84ff", onclick: () => setScope("all") },
            [svg("i-all", 22)]),
-      item({ label: "Recently Added", scope: "new", color: "#32d74b", onclick: () => setScope("new") },
-           [svg("i-new", 22)]),
+      ...(showNew ? [item({ label: "Recently Added", scope: "new", color: "#32d74b",
+                            onclick: () => setScope("new") }, [svg("i-new", 22)])] : []),
       item({ label: "Most Starred", scope: "top", color: "#ffb800", onclick: () => setScope("top") },
            [svg("i-star", 22)]),
       el("span", { class: "dock-sep" }),
@@ -686,7 +691,8 @@
   function buildGoMenu() {
     $("#menu-go").replaceChildren(
       el("button", { role: "menuitem", text: "All Applications", onclick: () => setScope("all") }),
-      el("button", { role: "menuitem", text: "Recently Added", onclick: () => setScope("new") }),
+      ...(showNew ? [el("button", { role: "menuitem", text: "Recently Added",
+                                    onclick: () => setScope("new") })] : []),
       el("button", { role: "menuitem", text: "Most Starred", onclick: () => setScope("top") }),
       el("hr"),
       // Text rows, no glyphs: Golden Gate cut back on icons in menus.
@@ -946,6 +952,7 @@
     // It needs added_at in the payload, and at least one repo inside the
     // window; failing either, the row goes and All Applications opens instead.
     const anyNew = DATA.apps.some((a) => a.added_at) && newApps().length > 0;
+    showNew = anyNew;
     if (!anyNew) {
       $('[data-scope="new"]').hidden = true;
       if (state.scope === "new") state.scope = "all";
