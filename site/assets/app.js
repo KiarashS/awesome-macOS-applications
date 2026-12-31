@@ -173,10 +173,22 @@
     });
     Object.entries(tint(app.full_name)).forEach(([k, v]) => tile.style.setProperty(k, v));
     if (app.avatar) {
-      tile.append(el("img", {
+      // The avatar is fetched from githubusercontent, so on a lazy load it
+      // arrives well after the initials beneath it have painted. Popping it
+      // in on arrival is the flicker; it fades over the letters instead, and
+      // only counts as loaded once decoded so there is no half-painted frame.
+      const img = el("img", {
         src: app.avatar, alt: "", loading: "lazy", decoding: "async",
+        width: "80", height: "80", fetchpriority: "low",
         onerror: (e) => e.target.remove(),
-      }));
+      });
+      img.classList.add("avatar");
+      const reveal = () => img.classList.add("is-in");
+      if (img.complete && img.naturalWidth) reveal();
+      else img.addEventListener("load", () => {
+        (img.decode ? img.decode().catch(() => {}) : Promise.resolve()).then(reveal);
+      }, { once: true });
+      tile.append(img);
     }
     return tile;
   }
@@ -185,10 +197,17 @@
     const box = el("span", { class: "appicon" + (big ? " appicon-lg" : "") });
     if (app.icon) {
       // A real app icon already has its own shape, so it is never masked.
-      box.append(el("img", {
+      const img = el("img", {
         class: "real", src: app.icon, alt: "", loading: "lazy", decoding: "async",
+        width: big ? "160" : "108", height: big ? "160" : "108",
         onerror: (e) => { e.target.remove(); box.append(standInTile(app)); },
-      }));
+      });
+      const reveal = () => img.classList.add("is-in");
+      if (img.complete && img.naturalWidth) reveal();
+      else img.addEventListener("load", () => {
+        (img.decode ? img.decode().catch(() => {}) : Promise.resolve()).then(reveal);
+      }, { once: true });
+      box.append(img);
     } else {
       box.append(standInTile(app));
     }
