@@ -5,7 +5,7 @@
 
 **[Browse it as a macOS desktop →](https://kiarashs.github.io/awesome-macOS-applications/)**
 
-`539 apps` · `26 categories` · `70 tags` · `4,563,734 stars`
+`539 apps` · `26 categories` · `70 tags` · `4,563,757 stars`
 
 Last updated 2026-12-31. Nothing here is edited by hand: star a repo
 into the list and it shows up on the next run.
@@ -225,7 +225,7 @@ _Virtual machines, emulators and containers._
 - **[Netcatty](https://github.com/binaricat/Netcatty)** — SSH workspace, SFTP, and terminals in one  
   <sub>★ 8,342 · binaricat · Rust · `Terminal` `Virtualization` `Electron` `Rust`</sub>
 - **[motty](https://github.com/t8y2/motty)** — SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.  
-  <sub>★ 6,490 · t8y2 · Go · `Windows` `AI` `Terminal` `Virtualization` `Self-hosted` `Go`</sub>
+  <sub>★ 6,491 · t8y2 · Go · `Windows` `AI` `Terminal` `Virtualization` `Self-hosted` `Go`</sub>
 - **[Kaku](https://github.com/tw93/Kaku)** — A fast, AI-friendly Mac terminal.  
   <sub>★ 6,338 · tw93 · Rust · `AI` `Terminal` `Virtualization` `Rust`</sub>
 - **[lan-mouse](https://github.com/feschber/lan-mouse)** — Mouse & keyboard sharing via LAN  
@@ -258,7 +258,7 @@ _Screenshots, screen recording and screen sharing._
 - **[Recordly](https://github.com/webadderallorg/Recordly)** — Create polished demo videos without editing skills. Mac/Windows/Linux  
   <sub>★ 39,102 · webadderallorg · TypeScript · `Capture` `Electron` `Cross-platform` `TypeScript`</sub>
 - **[Cap](https://github.com/CapSoftware/Cap)** — Open source Loom alternative. Beautiful, shareable screen recordings.  
-  <sub>★ 27,373 · CapSoftware · Rust · `Capture` `Tauri` `Rust`</sub>
+  <sub>★ 27,375 · CapSoftware · Rust · `Capture` `Tauri` `Rust`</sub>
 - **[Gifski](https://github.com/sindresorhus/Gifski)** — Convert videos to high-quality GIFs on your Mac  
   <sub>★ 8,641 · sindresorhus · Swift · `Video` `Capture` `SwiftUI` `Swift`</sub>
 - **[Dayflow](https://github.com/JerryZLiu/Dayflow)** — The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first.  
@@ -305,7 +305,7 @@ _Download managers and accelerators._
 - **[Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)** — A full-featured multi-threaded download manager — the only downloader you need.  
   <sub>★ 26,723 · XiaoYouChR · Python · `Downloads` `Video` `Cross-platform` `Python`</sub>
 - **[ab-download-manager](https://github.com/amir1376/ab-download-manager)** — A Download Manager that speeds up your downloads  
-  <sub>★ 20,171 · amir1376 · Kotlin · `Downloads` `Cross-platform` `Kotlin`</sub>
+  <sub>★ 20,170 · amir1376 · Kotlin · `Downloads` `Cross-platform` `Kotlin`</sub>
 - **[rayburst](https://github.com/AnInsomniacy/rayburst)** — Redefining the open-source download manager  
   <sub>★ 12,369 · AnInsomniacy · TypeScript · `Downloads` `TypeScript`</sub>
 - **[youtube-dl-gui](https://github.com/jely2002/youtube-dl-gui)** — Open Video Downloader - A cross-platform GUI for youtube-dl made in Rust with Tauri and Vue + Typescript.  
@@ -373,7 +373,7 @@ _Flashcards, spaced repetition, dictionaries and translation._
 - **[anki](https://github.com/ankitects/anki)** — Anki is a smart spaced repetition flashcard program  
   <sub>★ 33,837 · ankitects · Rust · `Rust`</sub>
 - **[Easydict](https://github.com/tisfeng/Easydict)** — 一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Ollama、Codex 等 20+ 服务。A free and open-source dictionary and translator for macOS with OCR, AI…  
-  <sub>★ 15,862 · tisfeng · Swift · `AI` `Keyboard` `Swift`</sub>
+  <sub>★ 15,863 · tisfeng · Swift · `AI` `Keyboard` `Swift`</sub>
 - **[Mimi](https://github.com/yuxino/Mimi)** — Live bilingual captions for videos, meetings and in-person conversations. 看视频、开会或当面交谈时，实时显示双语字幕。  
   <sub>★ 1,288 · yuxino · Rust · `Speech` `Audio` `Video` `Tauri` `Cross-platform` `Rust`</sub>
 - **[VoxtMini](https://github.com/hehehai/VoxtMini)** — Voice input for macOS on local models: transcribe, translate and rewrite in any app. The successor of Voxt.  
@@ -402,15 +402,15 @@ _Flashcards, spaced repetition, dictionaries and translation._
 _Local and hosted models, assistants and speech tooling._
 
 - **[opencode](https://github.com/anomalyco/opencode)** — The open source coding agent.  
-  <sub>★ 238,340 · anomalyco · Rust · `AI` `Rust`</sub>
+  <sub>★ 238,342 · anomalyco · Rust · `AI` `Rust`</sub>
 - **[cc-switch](https://github.com/farion1231/cc-switch)** — A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io  
-  <sub>★ 165,537 · farion1231 · Rust · `AI` `Tauri` `Cross-platform` `Rust`</sub>
+  <sub>★ 165,538 · farion1231 · Rust · `AI` `Tauri` `Cross-platform` `Rust`</sub>
 - **[OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted…  
-  <sub>★ 98,422 · cheaper-inference · TypeScript · `AI` `Proxy` `Mouse` `Archive` `TypeScript`</sub>
+  <sub>★ 98,427 · cheaper-inference · TypeScript · `AI` `Proxy` `Mouse` `Archive` `TypeScript`</sub>
 - **[AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)** — Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion…  
-  <sub>★ 81,138 · AppFlowy-IO · Dart · `Notes` `AI` `Tasks` `Dart`</sub>
+  <sub>★ 81,137 · AppFlowy-IO · Dart · `Notes` `AI` `Tasks` `Dart`</sub>
 - **[upscayl](https://github.com/upscayl/upscayl)** — Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.  
-  <sub>★ 55,369 · upscayl · TypeScript · `AI` `Electron` `Cross-platform` `TypeScript`</sub>
+  <sub>★ 55,370 · upscayl · TypeScript · `AI` `Electron` `Cross-platform` `TypeScript`</sub>
 - **[cherry-studio](https://github.com/CherryHQ/cherry-studio)** — Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.  
   <sub>★ 55,022 · CherryHQ · TypeScript · `AI` `TypeScript`</sub>
 - **[magpie](https://github.com/yetone/magpie)** — Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next…  
@@ -418,7 +418,7 @@ _Local and hosted models, assistants and speech tooling._
 - **[Handy](https://github.com/cjpais/Handy)** — A free, open source, and extensible speech-to-text application that works completely offline.  
   <sub>★ 44,464 · cjpais · Rust · `Speech` `Tauri` `Cross-platform` `Rust`</sub>
 - **[open-notebook](https://github.com/lfnovo/open-notebook)** — An Open Source implementation of Notebook LM with more flexibility and features  
-  <sub>★ 43,476 · lfnovo · TypeScript · `Notes` `AI` `Dashboard` `TypeScript`</sub>
+  <sub>★ 43,477 · lfnovo · TypeScript · `Notes` `AI` `Dashboard` `TypeScript`</sub>
 - **[cmux](https://github.com/manaflow-ai/cmux)** — Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.  
   <sub>★ 29,366 · manaflow-ai · Swift · `AI` `Terminal` `Notifications` `Swift`</sub>
 - **[folia-major](https://github.com/chthollyphile/folia-major)** — 专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方多平台在线音乐播放器 A multi-platform music player for local files, Navidrome, and online streaming services, featuring stunning animated lyrics.  
@@ -432,7 +432,7 @@ _Local and hosted models, assistants and speech tooling._
 - **[VoiceInk](https://github.com/Beingpax/VoiceInk)** — The best open-source alternative to Superwhisper & Wispr Flow. Voice-to-text app for macOS with no subscription  
   <sub>★ 7,484 · Beingpax · Swift · `Speech` `Swift`</sub>
 - **[Orkas](https://github.com/Orkas-AI/Orkas)** — Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode…  
-  <sub>★ 5,574 · Orkas-AI · JavaScript · `AI` `Tasks` `JavaScript`</sub>
+  <sub>★ 5,575 · Orkas-AI · JavaScript · `AI` `Tasks` `JavaScript`</sub>
 - **[quotio](https://github.com/nguyenphutrong/quotio)** — Stop juggling AI accounts. Quotio is a beautiful native macOS menu bar app that unifies your Claude, Gemini, OpenAI, Qwen, and Antigravity subscriptions – with real-time quota tracking and…  
   <sub>★ 4,943 · nguyenphutrong · Rust · `Menu Bar` `AI` `Privacy` `Proxy` `Monitoring` `Rust`</sub>
 - **[openless](https://github.com/Open-Less/openless)** — Hold a key, speak, release — AI-polished text appears at your cursor in any app. Open-source voice input for macOS & Windows. (按住快捷键说话，松开即得润色后的文字)  
@@ -576,7 +576,7 @@ _Pomodoro timers, break reminders, boards and task tools._
 - **[focalboard](https://github.com/mattermost-community/focalboard)** — Focalboard is an open source, self-hosted alternative to Trello, Notion, and Asana.  
   <sub>★ 26,591 · mattermost-community · TypeScript · `Privacy` `Tasks` `Self-hosted` `TypeScript`</sub>
 - **[super-productivity](https://github.com/super-productivity/super-productivity)** — A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.  
-  <sub>★ 25,074 · super-productivity · TypeScript · `Privacy` `Focus` `Tasks` `iOS` `Cross-platform` `TypeScript`</sub>
+  <sub>★ 25,075 · super-productivity · TypeScript · `Privacy` `Focus` `Tasks` `iOS` `Cross-platform` `TypeScript`</sub>
 - **[alt-tab-macos](https://github.com/lwouis/alt-tab-macos)** — Windows alt-tab on macOS  
   <sub>★ 16,715 · lwouis · Swift · `Windows` `Tasks` `Swift`</sub>
 - **[stretchly](https://github.com/hovancik/stretchly)** — The break time reminder app  
@@ -617,7 +617,7 @@ _Pomodoro timers, break reminders, boards and task tools._
 _Tiling, window switching, the Dock and Mission Control._
 
 - **[vorssaint-utils](https://github.com/vorssaint/vorssaint-utils)** — Free and open-source macOS menu bar toolkit.  
-  <sub>★ 40,644 · vorssaint · Swift · `Menu Bar` `Windows` `Files` `Cleanup` `Monitoring` `Swift`</sub>
+  <sub>★ 40,645 · vorssaint · Swift · `Menu Bar` `Windows` `Files` `Cleanup` `Monitoring` `Swift`</sub>
 - **[Amethyst](https://github.com/ianyh/Amethyst)** — Automatic tiling window manager for macOS à la xmonad.  
   <sub>★ 16,375 · ianyh · Swift · `Windows` `Swift`</sub>
 - **[Loop](https://github.com/mrkai77/Loop)** — Window management made elegant.  
@@ -625,7 +625,7 @@ _Tiling, window switching, the Dock and Mission Control._
 - **[DockDoor](https://github.com/ejbills/DockDoor)** — Dock window previews, Alt+Tab and other enhancements for macOS 13+, on Apple silicon and Intel  
   <sub>★ 6,753 · ejbills · Swift · `Menu Bar` `Windows` `Dock` `SwiftUI` `Swift`</sub>
 - **[OmniWM](https://github.com/OmniNull/OmniWM)** — Free, open-source tiling window manager for Apple Silicon Macs, with Niri-style scrolling containers and Hyprland-style Dwindle BSP.  
-  <sub>★ 4,224 · OmniNull · Swift · `Windows` `Swift`</sub>
+  <sub>★ 4,225 · OmniNull · Swift · `Windows` `Swift`</sub>
 - **[FlashSpace](https://github.com/wojciech-kulik/FlashSpace)** — FlashSpace is a blazingly fast virtual workspace manager for macOS ⚡  
   <sub>★ 3,583 · wojciech-kulik · Swift · `Windows` `Swift`</sub>
 - **[status-trio](https://github.com/lingyired/status-trio)** — Status Trio — a native macOS app that combines Wi-Fi, battery, and volume into one compact, configurable status icon for the menu bar, the Dock, or both, inspired by the iPhone Duo combined…  
@@ -765,7 +765,7 @@ _Shells, prompts, terminal emulators and CLI toys._
 - **[powerlevel10k](https://github.com/romkatv/powerlevel10k)** — A Zsh theme  
   <sub>★ 55,484 · romkatv · Shell · `Terminal` `Shell`</sub>
 - **[tmux](https://github.com/tmux/tmux)** — Tmux source code  
-  <sub>★ 51,147 · tmux · C · `Terminal` `C`</sub>
+  <sub>★ 51,150 · tmux · C · `Terminal` `C`</sub>
 - **[hyper](https://github.com/vercel/hyper)** — A terminal built on web technologies  
   <sub>★ 44,703 · vercel · TypeScript · `Archived` `Terminal` `Cross-platform` `TypeScript`</sub>
 - **[OpenInTerminal](https://github.com/Ji4n1ng/OpenInTerminal)** — Finder Toolbar app for macOS to open the current directory in Terminal, iTerm, Hyper or Alacritty.  
@@ -943,7 +943,7 @@ _Video players, music apps and everything that makes noise._
 - **[lossless-cut](https://github.com/mifi/lossless-cut)** — The swiss army knife of lossless video/audio editing  
   <sub>★ 47,856 · mifi · TypeScript · `Editor` `Audio` `Video` `Files` `TypeScript`</sub>
 - **[iina](https://github.com/iina/iina)** — The modern video player for macOS.  
-  <sub>★ 47,781 · iina · Swift · `Video` `Swift`</sub>
+  <sub>★ 47,782 · iina · Swift · `Video` `Swift`</sub>
 - **[YesPlayMusic](https://github.com/qier222/YesPlayMusic)** — A good-looking third-party NetEase Cloud Music player for Windows, macOS and Linux.  
   <sub>★ 34,302 · qier222 · Go · `Audio` `Video` `Self-hosted` `Cross-platform` `Go`</sub>
 - **[HandBrake](https://github.com/HandBrake/HandBrake)** — HandBrake's development repository  
@@ -1012,7 +1012,7 @@ _Note taking, Markdown editors and knowledge bases._
 - **[Zettlr](https://github.com/Zettlr/Zettlr)** — Your One-Stop Publication Workbench  
   <sub>★ 14,089 · Zettlr · TypeScript · `Markdown` `Reading` `Electron` `Cross-platform` `TypeScript`</sub>
 - **[vectorcraft](https://github.com/storytold/vectorcraft)** — VectorCraft: An open-source vector art tool written from scratch in pure Rust  
-  <sub>★ 12,861 · storytold · Rust · `Editor` `Rust`</sub>
+  <sub>★ 12,860 · storytold · Rust · `Editor` `Rust`</sub>
 - **[MiaoYan](https://github.com/tw93/MiaoYan)** — A light, native Markdown notebook for Mac, iPhone and iPad.  
   <sub>★ 8,944 · tw93 · Swift · `Markdown` `Notes` `Editor` `Dashboard` `iOS` `Swift`</sub>
 - **[CotEditor](https://github.com/coteditor/CotEditor)** — Lightweight Plain Text Editor for macOS  
@@ -1047,7 +1047,7 @@ _Note taking, Markdown editors and knowledge bases._
 _File managers, drag-and-drop shelves, backup and archiving._
 
 - **[localsend](https://github.com/localsend/localsend)** — An open-source cross-platform alternative to AirDrop  
-  <sub>★ 107,623 · localsend · Dart · `Files` `Cross-platform` `Dart`</sub>
+  <sub>★ 107,624 · localsend · Dart · `Files` `Cross-platform` `Dart`</sub>
 - **[quick-look-plugins](https://github.com/sindresorhus/quick-look-plugins)** — List of useful Quick Look plugins for developers  
   <sub>★ 18,844 · sindresorhus · `Files & Sync`</sub>
 - **[mackup](https://github.com/lra/mackup)** — Backup and keep your application settings in sync.  
@@ -1155,13 +1155,13 @@ _Purely delightful, mostly useless, entirely worth installing._
 _Cleaners, uninstallers, monitors and system tweaks._
 
 - **[craft-anything](https://github.com/storytold/craft-anything)** — Craft Anything: understand how any software works, and craft your own.  
-  <sub>★ 57,853 · storytold · Rust · `Rust`</sub>
+  <sub>★ 57,854 · storytold · Rust · `Rust`</sub>
 - **[etcher](https://github.com/balena-io/etcher)** — Flash OS images to SD cards & USB drives, safely and easily.  
   <sub>★ 35,042 · balena-io · TypeScript · `Cross-platform` `TypeScript`</sub>
 - **[solidcraft](https://github.com/tangency-labs/solidcraft)** — SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.  
   <sub>★ 23,838 · tangency-labs · Rust · `Rust`</sub>
 - **[wordcraft](https://github.com/storytold/wordcraft)** — WordCraft: an open-source, clean-room word processor in pure Rust  
-  <sub>★ 19,985 · storytold · Rust · `Cleanup` `Rust`</sub>
+  <sub>★ 19,986 · storytold · Rust · `Cleanup` `Rust`</sub>
 - **[Compositor](https://github.com/robbietilton/Compositor)** — The Photoshop alternative for Mac  
   <sub>★ 19,561 · robbietilton · Swift · `Swift`</sub>
 - **[Pearcleaner](https://github.com/alienator88/Pearcleaner)** — A free, source-available and fair-code licensed mac app cleaner  
@@ -1173,7 +1173,7 @@ _Cleaners, uninstallers, monitors and system tweaks._
 - **[PureMac](https://github.com/momenbasel/PureMac)** — Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.  
   <sub>★ 9,091 · momenbasel · Swift · `Cleanup` `Privacy` `SwiftUI` `Swift`</sub>
 - **[tart](https://github.com/openai/tart)** — MacOS and Linux VMs on Apple Silicon to use in CI and other automations  
-  <sub>★ 8,539 · openai · Swift · `Cross-platform` `Swift`</sub>
+  <sub>★ 8,540 · openai · Swift · `Cross-platform` `Swift`</sub>
 - **[gridcraft](https://github.com/storytold/gridcraft)** — GridCraft: an open-source, clean-room spreadsheet in pure Rust. By ArtCraft.  
   <sub>★ 8,528 · storytold · Rust · `Cleanup` `Rust`</sub>
 - **[vimr](https://github.com/qvacua/vimr)** — VimR — Neovim GUI for macOS in Swift  
