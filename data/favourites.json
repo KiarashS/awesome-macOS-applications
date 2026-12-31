@@ -1,0 +1,15 @@
+{
+  "_comment": [
+    "Favourite applications, committed so they are portable: they follow you to",
+    "any browser and any machine, and every visitor sees them.",
+    "",
+    "Entries are owner/repo, matched case-insensitively against the star list.",
+    "The build warns about any entry that is not in the list, and drops it.",
+    "",
+    "The site can also star things locally, in that browser only. Those are kept",
+    "as an overlay on top of this file, so a local star adds and a local unstar",
+    "removes without touching it. To promote a local set into this file, use",
+    "Go -> Copy Favourites for the Repo and paste the result here."
+  ],
+  "favourites": []
+}

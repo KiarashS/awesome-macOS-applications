@@ -81,6 +81,8 @@
   --accent-ink:  #ffffff;
   --accent-soft: rgb(0 122 255 / 0.14);
 
+  --fav:      #d70f3f;
+  --fav-soft: rgb(255 45 85 / 0.12);
   --new-ink:     #17663a;
   --new-bg:      rgb(48 209 88 / 0.17);
   --new-line:    rgb(23 102 58 / 0.26);
@@ -167,6 +169,8 @@
     --accent: #0a84ff;
     --accent-soft: rgb(10 132 255 / 0.24);
 
+    --fav:      #ff375f;
+    --fav-soft: rgb(255 55 95 / 0.18);
     --new-ink:     #7ee2a4;
     --new-bg:      rgb(48 209 88 / 0.18);
     --new-line:    rgb(126 226 164 / 0.26);
@@ -231,6 +235,8 @@
   --accent: #0a84ff;
   --accent-soft: rgb(10 132 255 / 0.24);
 
+  --fav:      #ff375f;
+  --fav-soft: rgb(255 55 95 / 0.18);
   --new-ink:     #7ee2a4;
   --new-bg:      rgb(48 209 88 / 0.18);
   --new-line:    rgb(126 226 164 / 0.26);
@@ -768,6 +774,62 @@ h1, h2, h3, p, dl, dd { margin: 0; }
   background: var(--stale-bg);
   box-shadow: inset 0 0 0 0.5px var(--stale-line);
 }
+/* A transient confirmation, bottom centre above the Dock. */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(var(--dock-h) + 14px);
+  transform: translateX(-50%) translateY(8px);
+  z-index: 60;
+  max-width: min(520px, calc(100vw - 32px));
+  padding: 9px 15px;
+  border-radius: 11px;
+  background: var(--glass-panel);
+  backdrop-filter: var(--glass-filter);
+  -webkit-backdrop-filter: var(--glass-filter);
+  box-shadow: var(--shadow-pop), var(--glass-edge);
+  color: var(--text);
+  font-size: 12.5px;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.toast.is-in { opacity: 1; transform: translateX(-50%) translateY(0); }
+@media (prefers-reduced-motion: reduce) {
+  .toast { transition: opacity 0.12s ease; transform: translateX(-50%); }
+  .toast.is-in { transform: translateX(-50%); }
+}
+
+/* The star sits with the name so list view keeps one cell for the pair. It
+   stays out of the way until the card is hovered or it is actually set. */
+.favbtn {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 20px; height: 20px;
+  margin-left: -1px;
+  border-radius: 999px;
+  color: var(--text-3);
+  background: none;
+  opacity: 0;
+  transition: opacity 0.14s, color 0.14s, background 0.14s, transform 0.12s;
+}
+.favbtn .icon { stroke-width: 1.5; }
+.app:hover .favbtn,
+.favbtn:focus-visible { opacity: 1; }
+.favbtn:hover { color: var(--fav); background: var(--fav-soft); }
+.favbtn:active { transform: scale(0.88); }
+.favbtn.is-on { opacity: 1; color: var(--fav); }
+.favbtn.is-on:hover { background: var(--fav-soft); }
+/* Touch screens have no hover, so a star that only appears on hover is a
+   star nobody can find. */
+@media (hover: none) { .favbtn { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .favbtn { transition: none; } }
+
+.favtoggle { gap: 6px; }
+.favtoggle.is-on { color: var(--fav); border-color: color-mix(in srgb, var(--fav) 40%, transparent); }
+
 .app-stale.is-new      { --stale-ink: var(--new-ink);      --stale-bg: var(--new-bg);      --stale-line: var(--new-line); }
 .app-stale.is-quiet    { --stale-ink: var(--quiet-ink);    --stale-bg: var(--quiet-bg);    --stale-line: var(--quiet-line); }
 .app-stale.is-dormant,

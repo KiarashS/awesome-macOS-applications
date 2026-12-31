@@ -116,8 +116,15 @@ jobs:
             fi
             echo "Push rejected; replaying our output on top of the remote tip."
             git fetch origin "${GITHUB_REF_NAME}"
-            # Keep the working tree, move the base: our content, their history.
-            git reset --soft "origin/${GITHUB_REF_NAME}"
+            # --mixed, NOT --soft. --soft moves HEAD but leaves the index
+            # holding this runner's checkout, which is stale for every file
+            # someone changed while the build ran. Committing that index
+            # silently reverted their work: a refresh run reverted a whole
+            # feature this way, because app.js and styles.css sat in the index
+            # at their pre-feature content even though neither is staged here.
+            # --mixed resets the index to the new tip, so the re-add below
+            # stages only the generated paths and nothing else travels with it.
+            git reset --mixed "origin/${GITHUB_REF_NAME}"
             sleep $((2 ** attempt))
           done
           echo "::error::Could not push the refreshed data after four attempts."

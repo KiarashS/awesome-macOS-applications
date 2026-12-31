@@ -43,6 +43,7 @@ SITE_DATA = SITE / "data" / "apps.json"
 INDEX_HTML = SITE / "index.html"
 LIST_CACHE = ROOT / "data" / "list-cache.json"
 FIRST_SEEN = ROOT / "data" / "first-seen.json"
+FAVOURITES = ROOT / "data" / "favourites.json"
 ICON_CACHE = ROOT / "data" / "icon-cache.json"
 README = ROOT / "README.md"
 
@@ -393,6 +394,39 @@ def stamp_asset_versions() -> str | None:
     return digest
 
 
+def load_favourites(listed: list[str]) -> set[str]:
+    """Favourites committed to the repo, so they are portable.
+
+    localStorage alone kept them in one browser. This file is the shared,
+    device-independent set; the site layers each visitor's own stars on top of
+    it. Matched case-insensitively because the scrape and the API disagree on
+    capitalisation often enough to matter.
+    """
+    if not FAVOURITES.exists():
+        return set()
+    try:
+        doc = json.loads(FAVOURITES.read_text())
+    except json.JSONDecodeError as exc:
+        print(f"favourites: {FAVOURITES.name} is not valid JSON ({exc}); ignoring",
+              file=sys.stderr)
+        return set()
+    wanted = [f for f in (doc.get("favourites") or []) if isinstance(f, str)]
+    by_lower = {n.lower(): n for n in listed}
+    kept, missing = set(), []
+    for f in wanted:
+        real = by_lower.get(f.strip().lower())
+        if real:
+            kept.add(real)
+        else:
+            missing.append(f)
+    if missing:
+        print(f"favourites: {len(missing)} not in the star list, dropped: "
+              + ", ".join(missing[:8]) + (" ..." if len(missing) > 8 else ""),
+              file=sys.stderr)
+    print(f"favourites: {len(kept)} of {len(wanted)} resolved", file=sys.stderr)
+    return kept
+
+
 def update_first_seen(names: list[str]) -> dict[str, str]:
     """When each listed repository's current run in the list began.
 
@@ -623,6 +657,7 @@ def main() -> int:
     # listed but unreachable is still something the user added.
     added_on = update_first_seen(names)
     added_lower = {k.lower(): v for k, v in added_on.items()}
+    favourites = load_favourites(names)
 
     print(f"resolving metadata for {len(names)} repositories", file=sys.stderr)
 
@@ -659,6 +694,7 @@ def main() -> int:
             # lookup is folded rather than exact.
             "added_at": added_on.get(repo["full_name"])
                         or added_lower.get(repo["full_name"].lower(), ""),
+            "favourite": repo["full_name"] in favourites,
         }
         apps.append(apply_overrides(app))
         if index % 20 == 0:
