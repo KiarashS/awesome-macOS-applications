@@ -51,7 +51,10 @@
         "app update",
         "app updates",
         "update checker",
-        "outdated"
+        "outdated",
+        "ipa",
+        "sideload",
+        "sideloading"
       ],
       "color": "#a2845e"
     },
@@ -69,7 +72,11 @@
         "emulation",
         "hypervisor",
         "container",
-        "docker"
+        "docker",
+        "virtualization",
+        "virtualisation",
+        "vms",
+        "虚拟机"
       ],
       "color": "#64d2ff"
     },
@@ -91,7 +98,9 @@
         "recording",
         "recordings",
         "loom",
-        "cleanshot"
+        "cleanshot",
+        "截图",
+        "录屏"
       ],
       "color": "#ff375f"
     },
@@ -106,7 +115,8 @@
         "download manager",
         "torrent",
         "aria2",
-        "idm"
+        "idm",
+        "下载"
       ],
       "color": "#30d158"
     },
@@ -125,7 +135,10 @@
         "epub",
         "reader",
         "read-it-later",
-        "readium"
+        "readium",
+        "wikipedia",
+        "offline wikipedia",
+        "zim"
       ],
       "color": "#ff9500"
     },
@@ -150,7 +163,9 @@
         "vocabulary",
         "course",
         "courses",
-        "quiz"
+        "quiz",
+        "词典",
+        "翻译"
       ]
     },
     {
@@ -231,7 +246,10 @@
         "slouch",
         "ergonomic",
         "ergonomics",
-        "stretch"
+        "stretch",
+        "calculator",
+        "time tracker",
+        "time tracking"
       ],
       "color": "#ff453a"
     },
@@ -271,7 +289,9 @@
         "statusbar",
         "status item",
         "tray",
-        "sketchybar"
+        "sketchybar",
+        "菜单栏",
+        "選單列"
       ],
       "color": "#8e8e93"
     },
@@ -291,7 +311,8 @@
         "command line",
         "command-line",
         "tmux",
-        "dotfiles"
+        "dotfiles",
+        "ssh client"
       ],
       "color": "#32d74b"
     },
@@ -339,7 +360,13 @@
         "2fa",
         "otp",
         "notarization",
-        "codesign"
+        "codesign",
+        "face unlock",
+        "face id",
+        "faceid",
+        "face recognition",
+        "biometric",
+        "biometrics"
       ],
       "color": "#ffd60a"
     },
@@ -364,7 +391,11 @@
         "sni",
         "hosts",
         "hosts file",
-        "host switcher"
+        "host switcher",
+        "internet",
+        "connectivity",
+        "surge",
+        "port forwarding"
       ],
       "color": "#00c7be"
     },
@@ -399,7 +430,11 @@
         "virtual screens",
         "external monitor",
         "monitor brightness",
-        "screen resolution"
+        "screen resolution",
+        "remote control",
+        "mac sharing",
+        "screen mirroring",
+        "mirroring"
       ]
     },
     {
@@ -428,7 +463,13 @@
         "scrolling",
         "click",
         "clicks",
-        "mechanical"
+        "mechanical",
+        "input method",
+        "ime",
+        "pinyin",
+        "输入法",
+        "한영",
+        "输入"
       ],
       "color": "#ff6482"
     },
@@ -451,7 +492,10 @@
         "netease",
         "lyrics",
         "teleprompter",
-        "prompter"
+        "prompter",
+        "音乐",
+        "弹幕",
+        "danmaku"
       ],
       "color": "#ff2d55"
     },
@@ -477,7 +521,13 @@
         "annotation",
         "publication",
         "publishing",
-        "workbench"
+        "workbench",
+        "notepad",
+        "neovim",
+        "vim",
+        "emacs",
+        "日记",
+        "笔记"
       ],
       "color": "#ffd426"
     },
@@ -512,9 +562,52 @@
         "file transfer",
         "file sharing",
         "file search",
-        "file searching"
+        "file searching",
+        "file automation",
+        "pdf",
+        "pdfs"
       ],
       "color": "#409cff"
+    },
+    {
+      "id": "design",
+      "label": "Design & Graphics",
+      "icon": "palette",
+      "blurb": "Image editors, 3D and CAD, motion graphics, drawing and design tools.",
+      "keywords": [
+        "photoshop",
+        "image editor",
+        "photo editor",
+        "image viewer",
+        "photo viewer",
+        "vector",
+        "illustration",
+        "illustrator",
+        "motion graphics",
+        "compositing",
+        "3d modeling",
+        "3d modelling",
+        "3d texture",
+        "3d cad",
+        "cad",
+        "parametric",
+        "texture painting",
+        "texturing",
+        "material designer",
+        "rendering",
+        "drawing",
+        "whiteboard",
+        "canvas",
+        "excalidraw",
+        "figma",
+        "ui design",
+        "prototyping",
+        "icns",
+        "colour palette",
+        "color palette",
+        "design tool"
+      ],
+      "color": "#ff7a45"
     },
     {
       "id": "web",
@@ -536,7 +629,9 @@
         "jekyll",
         "hugo",
         "nextjs",
-        "next.js"
+        "next.js",
+        "web browser",
+        "webkit"
       ],
       "color": "#66d4cf"
     },
@@ -606,6 +701,31 @@
       "color": "#ff8cc8"
     },
     {
+      "id": "disks",
+      "label": "Disks & Drives",
+      "icon": "drive",
+      "blurb": "Formatting, mounting and writing disks, drives and bootable media.",
+      "keywords": [
+        "ntfs",
+        "exfat",
+        "bootable",
+        "usb drive",
+        "usb drives",
+        "sd card",
+        "sd cards",
+        "flash drive",
+        "disk image",
+        "partition",
+        "unmount",
+        "eject",
+        "external drive",
+        "external drives",
+        "macfuse",
+        "disk utility"
+      ],
+      "color": "#7d8ea8"
+    },
+    {
       "id": "system",
       "label": "System & Maintenance",
       "icon": "gear",
@@ -633,7 +753,14 @@
         "toolbox",
         "switcher",
         "toggle",
-        "toggles"
+        "toggles",
+        "startup",
+        "login item",
+        "login items",
+        "launch at login",
+        "process explorer",
+        "task manager",
+        "activity monitor"
       ],
       "color": "#98989d"
     }
