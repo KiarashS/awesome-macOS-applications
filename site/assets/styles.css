@@ -1166,7 +1166,13 @@ h1, h2, h3, p, dl, dd { margin: 0; }
 .sheet-meta dd { font-size: 13px; font-weight: 600; margin-top: 2px; font-variant-numeric: tabular-nums; }
 
 .sheet-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 16px; }
-.sheet-actions { display: flex; gap: 8px; margin-top: 22px; }
+/* Wraps rather than overflowing once a long locale or a third button makes
+   the row too wide for a narrow sheet. */
+.sheet-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+/* The two links say "go somewhere"; the heart toggles this entry. Pushing it
+   to the far end keeps the destinations together and marks it as a different
+   kind of control, not a third place to go. */
+.sheet-actions .favtoggle { margin-left: auto; }
 
 .btn {
   display: inline-flex; align-items: center; gap: 6px;
