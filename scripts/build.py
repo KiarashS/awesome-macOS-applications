@@ -299,18 +299,42 @@ def matches(haystack: str, keywords: list[str]) -> bool:
     return False
 
 
-def build_haystack(repo: dict) -> str:
-    name = re.sub(r"[.\-_]+", " ", repo["name"])
+def words(text: str) -> str:
+    """Break an identifier into words: dots, dashes, underscores and camelCase."""
+    text = re.sub(r"[.\-_]+", " ", text)
     # Split CamelCase so "DockDoor" also reads as "dock door".
-    name = re.sub(r"(?<=[a-z0-9])(?=[A-Z])", " ", name)
-    pieces = [name, repo["description"], " ".join(repo["topics"]), repo["language"]]
+    return re.sub(r"(?<=[a-z0-9])(?=[A-Z])", " ", text)
+
+
+def build_haystack(repo: dict) -> str:
+    pieces = [words(repo["name"]), repo["description"],
+              " ".join(repo["topics"]), repo["language"]]
     return " ".join(pieces).lower()
 
 
-def categorise(repo: dict, haystack: str) -> dict:
+def _first_match(haystack: str):
     for rule in TAXONOMY["categories"]:
         if matches(haystack, rule["keywords"]):
             return rule
+    return None
+
+
+def categorise(repo: dict, haystack: str) -> dict:
+    rule = _first_match(haystack)
+    if rule is None and repo.get("owner"):
+        # Last resort: the owner. Most handles carry no signal at all, so it
+        # is consulted only once the name, description, topics and language
+        # have matched nothing — which is how PostgresGUI/postgresgui reaches
+        # Databases and mediar-ai/fazm reaches AI, both of which say nothing
+        # about themselves otherwise.
+        #
+        # Deliberately NOT part of the main haystack. Used unconditionally the
+        # owner misfiles work that was already correctly placed: an "...AI"
+        # company publishing a notation standard dragged it out of Developer
+        # Tools and into AI purely on the strength of the company's name.
+        rule = _first_match(haystack + " " + words(repo["owner"]).lower())
+    if rule is not None:
+        return rule
     fallback = TAXONOMY.get("fallback_category", "system")
     for rule in TAXONOMY["categories"]:
         if rule["id"] == fallback:
