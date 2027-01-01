@@ -82,6 +82,7 @@
   --accent-soft: rgb(0 122 255 / 0.14);
 
   --fav:      #d70f3f;
+  --fav-idle: rgb(0 0 0 / 0.50);
   --fav-soft: rgb(255 45 85 / 0.12);
   --new-ink:     #17663a;
   --new-bg:      rgb(48 209 88 / 0.17);
@@ -170,6 +171,7 @@
     --accent-soft: rgb(10 132 255 / 0.24);
 
     --fav:      #ff375f;
+    --fav-idle: rgb(255 255 255 / 0.46);
     --fav-soft: rgb(255 55 95 / 0.18);
     --new-ink:     #7ee2a4;
     --new-bg:      rgb(48 209 88 / 0.18);
@@ -236,6 +238,7 @@
   --accent-soft: rgb(10 132 255 / 0.24);
 
   --fav:      #ff375f;
+  --fav-idle: rgb(255 255 255 / 0.46);
   --fav-soft: rgb(255 55 95 / 0.18);
   --new-ink:     #7ee2a4;
   --new-bg:      rgb(48 209 88 / 0.18);
@@ -748,6 +751,27 @@ h1, h2, h3, p, dl, dd { margin: 0; }
   font-size: 13.5px; font-weight: 640; letter-spacing: -0.01em;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
+/* A list row is one line, so it has to clip. A card is not, so it should not:
+   118 of 539 names were cut at 1440px, Dynamic-Island-Sketchybar showing 60px
+   of 180. Cards wrap the name instead and grow. overflow-wrap covers the
+   single-token names like AnotherRedisDesktopManager, which have nowhere to
+   break otherwise. */
+.apps:not(.as-list) .app-name {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  overflow-wrap: anywhere;
+}
+/* On a card the title is a run of text, not a flex row, and laying it out as
+   one is what made both earlier attempts fail: with flex-wrap the name jumped
+   to a line of its own and stranded the heart above it; without it the
+   fixed-width badge squeezed the name to four and five lines. As inline flow
+   the heart, the name and any badge simply run together and wrap where they
+   run out of room, which is what they should have done all along. */
+.apps:not(.as-list) .app-title { display: block; }
+.apps:not(.as-list) .app-name  { display: inline; }
+.apps:not(.as-list) .favbtn    { vertical-align: -5px; margin: 0 3px 0 -1px; }
+.apps:not(.as-list) .app-stale { display: inline-block; vertical-align: 1px; margin-left: 4px; }
 .app-stars {
   margin-left: auto; flex: none;
   display: inline-flex; align-items: center; gap: 3px;
@@ -810,21 +834,18 @@ h1, h2, h3, p, dl, dd { margin: 0; }
   width: 20px; height: 20px;
   margin-left: -1px;
   border-radius: 999px;
-  color: var(--text-3);
+  /* Its own ink, not --text-3. The heart used to be hidden until hover; now
+     that it is always on screen it is a permanent control and owes 3:1.
+     --text-3 measured 2.67:1 against a light card. */
+  color: var(--fav-idle);
   background: none;
-  opacity: 0;
-  transition: opacity 0.14s, color 0.14s, background 0.14s, transform 0.12s;
+  transition: color 0.14s, background 0.14s, transform 0.12s;
 }
 .favbtn .icon { stroke-width: 1.5; }
-.app:hover .favbtn,
-.favbtn:focus-visible { opacity: 1; }
 .favbtn:hover { color: var(--fav); background: var(--fav-soft); }
 .favbtn:active { transform: scale(0.88); }
-.favbtn.is-on { opacity: 1; color: var(--fav); }
+.favbtn.is-on { color: var(--fav); }
 .favbtn.is-on:hover { background: var(--fav-soft); }
-/* Touch screens have no hover, so a star that only appears on hover is a
-   star nobody can find. */
-@media (hover: none) { .favbtn { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .favbtn { transition: none; } }
 
 .favtoggle { gap: 6px; }
